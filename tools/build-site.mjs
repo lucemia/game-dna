@@ -77,12 +77,14 @@ const RELEASE = {
   M14: ['grapple-swing', 'clash-cutin', 'title-menu', 'quest-log', 'world-hud', 'wfc-town-3d'],
   M15: ['seeded-replay', 'water-surface', 'loot-beams', 'keyword-tooltips', 'kart-racer-3d', 'match3-battle', 'ik-creatures', 'dungeon-floors', 'motion-inputs', 'crafting-recipes', 'shaped-inventory', 'farming-plots', 'scripted-cutscenes'],
   M17: ['on-map-skirmish', 'npc-generator'],
+  M18: ['tilt-shift', 'radial-slowmo', 'meta-progression', 'light-shafts'],
   M16: ['chip-music', 'beat-judge', 'adaptive-music', 'paper-doll', 'talking-portraits', 'sprite-stacking', 'belt-depth', 'raycast-dungeon'],
   M10: ['modern-particles', 'ribbon-trails', 'toasts', 'bark-bubbles', 'screen-distortion', 'squad-formation', 'tactic-rules', 'stamina-rest', 'squad-clash', 'normal-maps', 'normal-lighting', 'run-map', 'card-art', 'card-battle', 'cutout-characters']   // L-10 joined M10 later the same day (own What's new entry)
 };
 const STYLE_RELEASE = { 'painted-impasto': 'M10', 'glass-ui': 'M10' };   // styles added after M7 that carry a "New" mark
 const STYLE_GEN = { 'painted-impasto': true };   // styles whose look ships generated bitmaps (an L-00-locked pack)
 const CHANGELOG = [   // short, dated entries for the top of the home page (newest first); [release, date, text, label shown instead of the release]
+  ['M18', '2026-11-28', 'Four elements: a tilt-shift miniature that keeps one band of the picture sharp and blurs the rest so a top-down level reads as a tabletop model, screen-space light shafts that stream from a sun, a window or a glowing creature past whatever stands in front of it, a radial menu that opens around the hero in slow motion while the world dims, and a meta-progression hall between roguelite runs with a permanent unlock tree, a run-end summary and boons handed to the next run.'],
   ['M17', '2026-11-26', 'New element D-03 NPC generator: seeded townsfolk hand-pixelled from parts (body, skin, hair, clothes, hats, glasses, beards) with a four-direction walk, a name and a trade; they wander round the walls and props, turn to face you when you talk, and what they say opens a dialogue panel with their own pixel portrait.', 'D-03'],
   ['M17', '2026-11-26', 'One element: on-map skirmish exchanges for tactics games. The small map units fight where they stand: the attacker lunges, the target flashes white and is knocked back, counters and follow-ups play in turn and both HP bars drain at the edge of the screen. It is the alternative to the side-view clash cut-in.'],
   ['M16', '2026-11-20', 'Eight elements: chip music synthesized in the browser with loops and jingles, a beat judge that rates each press Perfect, Good or Miss after a calibration, adaptive music whose layers follow the game state, a layered paper doll with a wardrobe, talking portraits whose mouths move with the text, sprite-stacked props that keep their depth as the camera turns, street depth for brawlers, and a first-person raycast dungeon crawler with a starter game.'],
@@ -196,6 +198,15 @@ const STATUS = {
   // M17: hand-written from elements/npc-generator/checks/cold-v2/summary.json (v2.0.0) and summary-v201.json (v2.0.1)
   'npc-generator': { cold: [['Module v2.0.0 into unseen top-down and HD top-down games', '3/6; top-down 3/3, HD top-down 0/3: a module bug, not the integrations (all six wired it in correctly; on a canvas scaled by 1.5 the talk panel was laid out at the art scale but drawn at the rounded device scale, so it ran 15 px past the bottom edge)', 'solH'], ['Shipped module v2.0.1 (the panel laid out at the size it is drawn) into the HD top-down game, 3 runs', '3/3 integrated', 'solH']],
     coldNote: 'Version 2 replaced the first design (a name card floating in the world, which never passed review) with a dialogue panel and a portrait; the review rounds of both designs are listed. The top-down game draws at scale 1, where v2.0.1 lays out exactly as v2.0.0, so its 3/3 carries over.', issues: [] },
+  // M18: hand-written from elements/<id>/checks/cold/summary.json (2026-11-28, all sol-high)
+  'tilt-shift': { cold: [['Shipped module v1.0.0 (with I-08 WebGL post) into unseen tactics and top-down games', '6/6 integrated', 'solH']],
+    coldNote: 'In every run the focus band stayed sharp and the far rows blurred at each check, and no HUD panel was blurred or changed.', issues: [] },
+  'radial-slowmo': { cold: [['Shipped module v1.0.1 into unseen top-down and HD side-scroller games', '6/6 integrated', 'solH']],
+    coldNote: 'An earlier v1.0.0 batch was set aside after a visual review found two major issues; v1.0.1 was cold-tested afresh. One HD side-scroller run first read its manual check as failed (the scripted walker fell twice on a busy machine); two re-judges of the same run both passed.', issues: [] },
+  'meta-progression': { cold: [['Its horde-survival and card-battle starter games + the hall, module v1.0.0', '4/6; horde survival 3/3, card battle 1/3: a module bug, not the integrations (the spend pop overlapped a long tagline in the hall header)', 'solH'], ['Shipped module v1.0.1 (the spend pop has its own lane, long titles and labels shorten), both games, 6 runs', '6/6 integrated', 'solH']],
+    coldNote: 'Every run handed each boon to the next run exactly once, refused purchases without the currency or a prerequisite, and ended each run in the module.', issues: [] },
+  'light-shafts': { cold: [['Shipped module v1.1.0 (with I-08 WebGL post) into unseen top-down and HD side-scroller games', '6/6 integrated; WebGL on and off both pass in 6/6', 'solH']],
+    coldNote: 'Every run kept the HUD untouched and drew shafts at each check. The hit frames also show a short colour split: that is the I-08 default every run kept, not this element.', issues: [] },
   'belt-depth': { cold: [['Shipped module v1.0.3 into unseen side-scroller and HD side-scroller games', '6/6 integrated', 'solH']], issues: [] },
   'scripted-cutscenes': { cold: [['Module v1.0.0 into unseen top-down and HD top-down games', '6/6 integrated', 'solH'], ['Module v1.1.0, both hosts', '4/4 integrated', 'solH'], ['Shipped module v1.2.0, both hosts', '4/4 integrated', 'solH']],
     coldNote: 'Every run sent the lines through the game\'s own dialogue box, and a held skip landed on the play-through positions, facings and calls. The repo judge read its manual check as failed on the HD top-down runs because its scripted walker opens menus while the scene still holds control; a walker that waits for the scene to end passed all of them.', issues: [] },
@@ -710,6 +721,10 @@ const PITCH = {   // the one-sentence template: 'Add <element> to <your game>: <
   'minimap': "a corner map that fills in as you explore, with an arrow, markers and a full-map view",
   'physics-debris': "crates, barrels and rocks that shatter into pieces that tumble, bounce off walls and settle",
   'grapple-swing': "a hook you fire at rings and rock, swing from with real momentum, and wrap around corners",
+  'tilt-shift': "one band stays sharp while the rest blurs, so the level reads as a tabletop model",
+  'radial-slowmo': "hold a key and a ring of weapons and items opens around the hero while the world slows down",
+  'meta-progression': "earn currency every run and spend it in a hall of permanent unlocks between runs",
+  'light-shafts': "god rays that stream from the sun or a lamp past trees, pillars and passing creatures",
   'npc-generator': "seeded townsfolk who wander, turn to face you and talk in a dialogue panel with their own pixel portrait",
   'on-map-skirmish': "attack exchanges that play on the map itself: lunge, white flash, knock-back, counters and draining HP plates",
   'clash-cutin': "a side-view cut-in where both fighters leap, strike, counter and land criticals",

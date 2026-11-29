@@ -106,6 +106,28 @@ All of them, by category. Click **play** for the element's page with its live de
 
 </details>
 
+<a href="https://game-dna.pages.dev/site/preview/dna/damage-pop/"><img src="docs/media/og-damage-pop.jpg" width="360" alt="Modern damage numbers"></a>
+
+<details><summary><b>UI &amp; text</b> (13)</summary>
+
+| Element | What it does | Demo |
+|---|---|---|
+| **Bevelled window + pointer cursor** | A drop-in replacement for plain text boxes and menus: bevelled gradient windows that grow from their centre when they open. | [play](https://game-dna.pages.dev/site/preview/dna/window-cursor/) |
+| **Big banner text** | Phase, wave and result moments ('PLAYER PHASE', 'WAVE 2', 'STAGE CLEAR', 'VICTORY') get large chunky shaded letters that slide in over a translucent… | [play](https://game-dna.pages.dev/site/preview/dna/big-banner/) |
+| **Draining HP bar** ✦ | A hit drops the fill at once while a pale loss segment holds where the health was, then drains down; quick hits extend the hold and merge into one segment. | [play](https://game-dna.pages.dev/site/preview/dna/draining-hp-bar/) |
+| **Keyword tooltips** ✦ | Rich text whose keywords (statuses, stats, terrain, rules) open a tooltip on mouse hover, touch long-press or tap and keyboard focus: icon, title. | [play](https://game-dna.pages.dev/site/preview/dna/keyword-tooltips/) |
+| **Minimap** | A corner map of the level that the player fills in by exploring: the tile grid (or collision boxes) baked once into a cached image per zoom. | [play](https://game-dna.pages.dev/site/preview/dna/minimap/) |
+| **Modern damage numbers** ✦ | 2020s damage numbers: each hit arcs out of the target and lands, crits pop with a big overshoot, a burst and a short shake. | [play](https://game-dna.pages.dev/site/preview/dna/damage-pop/) |
+| **Pixel bitmap font** | Every letter on a low-res canvas drawn from an original 1-bit bitmap font at whole pixels, so text is as crisp as the sprites at any scale. | [play](https://game-dna.pages.dev/site/preview/dna/pixel-font/) |
+| **Radial menu with slow motion** | Hold a key, the right mouse button or a touch button (or long-press the screen) and a ring of 4-8 slots (weapons, items, spells) springs open around the hero… | [play](https://game-dna.pages.dev/site/preview/dna/radial-slowmo/) |
+| **Springy UI motion** ✦ | Motion design for the windows and menus a game already draws: panels open with an elastic pop, slide or unfold and close faster than they open. | [play](https://game-dna.pages.dev/site/preview/dna/springy-ui/) |
+| **Title screen & menu flow** | A title screen built on the game's own art (its name as a bold pixel logo with a glint, a tagline, PRESS START), a menu (continue, new game, options, quit). | [play](https://game-dna.pages.dev/site/preview/dna/title-menu/) |
+| **Toasts & unlock pop-ups** ✦ | Achievement, quest-update and item-get notices slide in from a screen edge, stack and glide, leave on a visible timer line. | [play](https://game-dna.pages.dev/site/preview/dna/toasts/) |
+| **Turn-order bar** | A strip of small portraits showing who acts next: the current actor sits first in a gold frame and bounces, the next 6-10 units follow in team-coloured frames. | [play](https://game-dna.pages.dev/site/preview/dna/turn-order-bar/) |
+| **World-space HUD** | HUD pieces that live in the world and follow the camera: a ring under every unit's feet with an HP arc whose pale loss segment drains after a hit. | [play](https://game-dna.pages.dev/site/preview/dna/world-hud/) |
+
+</details>
+
 <details><summary><b>Generated art</b> (12)</summary>
 
 | Element | What it does | Demo |
@@ -122,27 +144,6 @@ All of them, by category. Click **play** for the element's page with its live de
 | **Portrait set with expressions** ✦ | Painted bust portraits for dialogue, generated once: a neutral base per character and each expression made as an edit of that base with the base as… | [play](https://game-dna.pages.dev/site/preview/dna/painted-portraits/) |
 | **Talking portraits** | Portraits animated by the dialogue: a typewriter that owns the line (or follows the game's own). | [play](https://game-dna.pages.dev/site/preview/dna/talking-portraits/) |
 | **UI frames & icon sheet** ✦ | A generated, style-locked UI kit (nine-slice window and small frames, a selection frame, an item slot, a pointer and a 24-icon sheet). | [play](https://game-dna.pages.dev/site/preview/dna/painted-ui/) |
-
-</details>
-
-<a href="https://game-dna.pages.dev/site/preview/dna/damage-pop/"><img src="docs/media/og-damage-pop.jpg" width="360" alt="Modern damage numbers"></a>
-
-<details><summary><b>UI &amp; text</b> (12)</summary>
-
-| Element | What it does | Demo |
-|---|---|---|
-| **Bevelled window + pointer cursor** | A drop-in replacement for plain text boxes and menus: bevelled gradient windows that grow from their centre when they open. | [play](https://game-dna.pages.dev/site/preview/dna/window-cursor/) |
-| **Big banner text** | Phase, wave and result moments ('PLAYER PHASE', 'WAVE 2', 'STAGE CLEAR', 'VICTORY') get large chunky shaded letters that slide in over a translucent… | [play](https://game-dna.pages.dev/site/preview/dna/big-banner/) |
-| **Draining HP bar** ✦ | A hit drops the fill at once while a pale loss segment holds where the health was, then drains down; quick hits extend the hold and merge into one segment. | [play](https://game-dna.pages.dev/site/preview/dna/draining-hp-bar/) |
-| **Keyword tooltips** ✦ | Rich text whose keywords (statuses, stats, terrain, rules) open a tooltip on mouse hover, touch long-press or tap and keyboard focus: icon, title. | [play](https://game-dna.pages.dev/site/preview/dna/keyword-tooltips/) |
-| **Minimap** | A corner map of the level that the player fills in by exploring: the tile grid (or collision boxes) baked once into a cached image per zoom. | [play](https://game-dna.pages.dev/site/preview/dna/minimap/) |
-| **Modern damage numbers** ✦ | 2020s damage numbers: each hit arcs out of the target and lands, crits pop with a big overshoot, a burst and a short shake. | [play](https://game-dna.pages.dev/site/preview/dna/damage-pop/) |
-| **Pixel bitmap font** | Every letter on a low-res canvas drawn from an original 1-bit bitmap font at whole pixels, so text is as crisp as the sprites at any scale. | [play](https://game-dna.pages.dev/site/preview/dna/pixel-font/) |
-| **Springy UI motion** ✦ | Motion design for the windows and menus a game already draws: panels open with an elastic pop, slide or unfold and close faster than they open. | [play](https://game-dna.pages.dev/site/preview/dna/springy-ui/) |
-| **Title screen & menu flow** | A title screen built on the game's own art (its name as a bold pixel logo with a glint, a tagline, PRESS START), a menu (continue, new game, options, quit). | [play](https://game-dna.pages.dev/site/preview/dna/title-menu/) |
-| **Toasts & unlock pop-ups** ✦ | Achievement, quest-update and item-get notices slide in from a screen edge, stack and glide, leave on a visible timer line. | [play](https://game-dna.pages.dev/site/preview/dna/toasts/) |
-| **Turn-order bar** | A strip of small portraits showing who acts next: the current actor sits first in a gold frame and bounces, the next 6-10 units follow in team-coloured frames. | [play](https://game-dna.pages.dev/site/preview/dna/turn-order-bar/) |
-| **World-space HUD** | HUD pieces that live in the world and follow the camera: a ring under every unit's feet with an HP arc whose pale loss segment drains after a hit. | [play](https://game-dna.pages.dev/site/preview/dna/world-hud/) |
 
 </details>
 
@@ -184,7 +185,7 @@ All of them, by category. Click **play** for the element's page with its live de
 
 </details>
 
-<details><summary><b>Economy &amp; growth</b> (8)</summary>
+<details><summary><b>Economy &amp; growth</b> (9)</summary>
 
 | Element | What it does | Demo |
 |---|---|---|
@@ -192,10 +193,27 @@ All of them, by category. Click **play** for the element's page with its live de
 | **Crafting recipes** ✦ | A recipe book with discovery and a slot bench over the game's own inventory: learned recipes in colour (a green dot when craftable now, a sparkle when new). | [play](https://game-dna.pages.dev/site/preview/dna/crafting-recipes/) |
 | **Farming plots** | A farm loop on a tile grid: till, plant, water, crops grow one stage-step per watered night with every stage drawn, harvest once. *(starter game)* | [play](https://game-dna.pages.dev/site/preview/dna/farming-plots/) |
 | **Level-up stat growth** | Experience and levels for a party: after a fight a results window counts EXP and gold up, each unit's gauge fills and wraps with LV UP! | [play](https://game-dna.pages.dev/site/preview/dna/level-up-growth/) |
+| **Meta-progression hub** ✦ | The between-runs layer of a roguelite: currency earned every run, a hall between runs with a permanent unlock tree (nodes, glowing links, costs… | [play](https://game-dna.pages.dev/site/preview/dna/meta-progression/) |
 | **Shaped inventory packing** ✦ | A grid bag where every item takes its real shape (1x1 potions, 1x3 staves, a 5-cell axe, L, T, S and plus pieces). | [play](https://game-dna.pages.dev/site/preview/dna/shaped-inventory/) |
 | **Shop & inventory grid** | A modal shop window: buy and sell lists with icons, prices and an amount picker, a bag grid with stacks, a max stack and a capacity, tooltips. | [play](https://game-dna.pages.dev/site/preview/dna/shop-inventory/) |
 | **Stamina & outpost rest** | Squads (or a hero) spend stamina on every march and every attack; at zero they are exhausted. | [play](https://game-dna.pages.dev/site/preview/dna/stamina-rest/) |
 | **Upgrade draft (pick 1 of 3)** ✦ | The roguelite level-up choice: at a moment the game chooses (level-up, chest, wave clear) the world pauses and three upgrade cards deal in with a fan. | [play](https://game-dna.pages.dev/site/preview/dna/upgrade-draft/) |
+
+</details>
+
+<a href="https://game-dna.pages.dev/site/preview/dna/dynamic-lights/"><img src="docs/media/og-dynamic-lights.jpg" width="360" alt="Dynamic 2D lights &amp; soft shadows"></a>
+
+<details><summary><b>Light &amp; post-processing</b> (7)</summary>
+
+| Element | What it does | Demo |
+|---|---|---|
+| **Bloom & glow** ✦ | Bright areas bleed soft light: a soft-knee threshold (0..1) picks the bright pixels. | [play](https://game-dna.pages.dev/site/preview/dna/bloom-glow/) |
+| **Colour grading LUT** ✦ | The whole picture is graded through a 32x32x32 colour lookup table (a 1024x32 strip texture) on the WebGL post-process pipeline WebGL post layer. | [play](https://game-dna.pages.dev/site/preview/dna/color-grade-lut/) |
+| **Dynamic 2D lights & soft shadows** | Point lights and spotlights with soft falloff, colour and deterministic flicker; lights that ride on actors (a torch on the hero, glowing projectiles)… | [play](https://game-dna.pages.dev/site/preview/dna/dynamic-lights/) |
+| **Normal-mapped sprite lighting** ✦ | Sprites catch the light: every sprite drawn through the module writes its normals (from an Material & normal maps normal map, or derived from the drawn… | [play](https://game-dna.pages.dev/site/preview/dna/normal-lighting/) |
+| **Screen-space distortion** ✦ | The finished picture bends like hot air, water and lenses: heat haze rising over fires, a slow wobble under water. | [play](https://game-dna.pages.dev/site/preview/dna/screen-distortion/) |
+| **Screen-space light shafts** ✦ | God rays: the bright, unoccluded parts of the frame near a light (sun, window, lamp, glowing creature) are blurred radially toward it, so trees. | [play](https://game-dna.pages.dev/site/preview/dna/light-shafts/) |
+| **Tilt-shift miniature** | A horizontal band of the finished picture stays pixel-exact while the blur grows smoothly above and below it, colours lift a little. | [play](https://game-dna.pages.dev/site/preview/dna/tilt-shift/) |
 
 </details>
 
@@ -233,20 +251,6 @@ All of them, by category. Click **play** for the element's page with its live de
 | **Scripted cutscenes** | A small script plays a scene in the game's own world: characters walk to points with real walk frames that advance with the distance they cover and always… | [play](https://game-dna.pages.dev/site/preview/dna/scripted-cutscenes/) |
 | **Typewriter dialogue box** | Story text in a framed box at the bottom (or top) of the screen: each line types out letter by letter with small pauses at punctuation. | [play](https://game-dna.pages.dev/site/preview/dna/dialogue-box/) |
 | **World-space bark bubbles** ✦ | Short lines in speech bubbles above characters, in the world, while the game keeps running: guards shout "Halt!" in a yellow alarm bubble when they spot you. | [play](https://game-dna.pages.dev/site/preview/dna/bark-bubbles/) |
-
-</details>
-
-<a href="https://game-dna.pages.dev/site/preview/dna/dynamic-lights/"><img src="docs/media/og-dynamic-lights.jpg" width="360" alt="Dynamic 2D lights &amp; soft shadows"></a>
-
-<details><summary><b>Light &amp; post-processing</b> (5)</summary>
-
-| Element | What it does | Demo |
-|---|---|---|
-| **Bloom & glow** ✦ | Bright areas bleed soft light: a soft-knee threshold (0..1) picks the bright pixels. | [play](https://game-dna.pages.dev/site/preview/dna/bloom-glow/) |
-| **Colour grading LUT** ✦ | The whole picture is graded through a 32x32x32 colour lookup table (a 1024x32 strip texture) on the WebGL post-process pipeline WebGL post layer. | [play](https://game-dna.pages.dev/site/preview/dna/color-grade-lut/) |
-| **Dynamic 2D lights & soft shadows** | Point lights and spotlights with soft falloff, colour and deterministic flicker; lights that ride on actors (a torch on the hero, glowing projectiles)… | [play](https://game-dna.pages.dev/site/preview/dna/dynamic-lights/) |
-| **Normal-mapped sprite lighting** ✦ | Sprites catch the light: every sprite drawn through the module writes its normals (from an Material & normal maps normal map, or derived from the drawn… | [play](https://game-dna.pages.dev/site/preview/dna/normal-lighting/) |
-| **Screen-space distortion** ✦ | The finished picture bends like hot air, water and lenses: heat haze rising over fires, a slow wobble under water. | [play](https://game-dna.pages.dev/site/preview/dna/screen-distortion/) |
 
 </details>
 

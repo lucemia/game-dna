@@ -527,6 +527,21 @@
    }
   },
   {
+   "id": "radial-slowmo",
+   "name": "Radial menu with slow motion",
+   "description": "Hold a key, the right mouse button or a touch button (or long-press the screen) and a ring of 4-8 slots (weapons, items, spells) springs open around the hero while the world drops to slow motion and the scene dims and greys out around him; point with the arrow keys, a stick, the mouse angle or a finger drag and release to use the slot. A quick tap never opens it; Escape, a click outside or a second finger cancels. A fixed-step gate (the world runs one step in five at 0.2x) keeps autoplay and stills deterministic; the ring stays on screen and off the HUD near every edge.",
+   "line": "Hold a key, the right mouse button or a touch button (or long-press the screen) and a ring of 4-8 slots (weapons, items, spells) springs open around the hero…",
+   "category": "UI & text",
+   "kind": "add-on",
+   "aiArt": false,
+   "paths": {
+    "page": "site/preview/dna/radial-slowmo/",
+    "prompt": "site/preview/dna/radial-slowmo/prompt.md",
+    "module": "elements/radial-slowmo/module/radial-slowmo.js",
+    "demo": "elements/radial-slowmo/demo/index.html"
+   }
+  },
+  {
    "id": "toasts",
    "name": "Toasts & unlock pop-ups",
    "description": "Achievement, quest-update and item-get notices slide in from a screen edge, stack and glide, leave on a visible timer line, merge duplicates into one card with a punching ×N badge (quest progress updates one card in place), and queue behind a \"+N more\" chip when more arrive than fit. They keep to a safe area, step around every HUD rect the game reports, hide while a window covers their place and come back after, and never pause the game or take input. Glassy cards on HD canvases, a crisp pixel card with its own bitmap fonts on native pixel canvases.",
@@ -1022,6 +1037,21 @@
    }
   },
   {
+   "id": "meta-progression",
+   "name": "Meta-progression hub",
+   "description": "The between-runs layer of a roguelite: currency earned every run, a hall between runs with a permanent unlock tree (nodes, glowing links, costs, prerequisites, ranks, a lit-up animation when a boon is kindled), boons handed to the next run exactly once, a run-end summary that counts every line, the total and the wallet up, and a run-start banner of the boons. Rules are enforced by the module (no purchase without the currency and every prerequisite); progress is saved under its own checksummed storage key with an export / import code, or in the game's own save (Save & load slots save-slots). Drawn in code (framed hall, metal-rimmed medallions, painted-style icons, keycap hints), landscape or portrait; a bot spends between runs under autoplay.",
+   "line": "The between-runs layer of a roguelite: currency earned every run, a hall between runs with a permanent unlock tree (nodes, glowing links, costs…",
+   "category": "Economy & growth",
+   "kind": "add-on",
+   "aiArt": true,
+   "paths": {
+    "page": "site/preview/dna/meta-progression/",
+    "prompt": "site/preview/dna/meta-progression/prompt.md",
+    "module": "elements/meta-progression/module/meta-progression.js",
+    "demo": "elements/meta-progression/demo/index.html"
+   }
+  },
+  {
    "id": "stamina-rest",
    "name": "Stamina & outpost rest",
    "description": "Squads (or a hero) spend stamina on every march and every attack; at zero they are exhausted, so attacks are refused (or they move and swing slower) until they recover. Resting inside a camp, outpost or shrine their side holds refills the pips per phase (turn clock) or per second (real-time clock), with a warm glow, rising embers and a REST +N tag; standing alone in an empty or enemy site claims it. Pips above every unit (crisp segment strips on native pixel canvases, glassy capsules on HD), a TIRED tag, a sweat drop and a blinking strip when exhausted, a TOO TIRED shake on a refused attack, and campfire, banner and shrine markers with a capture ring. The game asks engage(id) before each attack; the module never moves units, deals damage or pauses.",
@@ -1259,6 +1289,36 @@
     "prompt": "site/preview/dna/bloom-glow/prompt.md",
     "module": "elements/bloom-glow/module/bloom-glow.js",
     "demo": "elements/bloom-glow/demo/index.html"
+   }
+  },
+  {
+   "id": "tilt-shift",
+   "name": "Tilt-shift miniature",
+   "description": "A horizontal band of the finished picture stays pixel-exact while the blur grows smoothly above and below it, colours lift a little, and a top-down level reads as a tabletop model. The band pulls focus to a point of interest or follows a moving target; an optional depth mode focuses one parallax layer. Four passes on the WebGL post-process pipeline WebGL pipeline; HUD rects are never blurred or smeared into the scene. Without WebGL, or with ?webgl=0, the game looks exactly as before.",
+   "line": "A horizontal band of the finished picture stays pixel-exact while the blur grows smoothly above and below it, colours lift a little.",
+   "category": "Light & post-processing",
+   "kind": "add-on",
+   "aiArt": false,
+   "paths": {
+    "page": "site/preview/dna/tilt-shift/",
+    "prompt": "site/preview/dna/tilt-shift/prompt.md",
+    "module": "elements/tilt-shift/module/tilt-shift.js",
+    "demo": "elements/tilt-shift/demo/index.html"
+   }
+  },
+  {
+   "id": "light-shafts",
+   "name": "Screen-space light shafts",
+   "description": "God rays: the bright, unoccluded parts of the frame near a light (sun, window, lamp, glowing creature) are blurred radially toward it, so trees, pillars and passing creatures cut visible streaks that point away from the light. The light can follow a game object or sit off-screen; a light layer the game draws marks real light sources and what hides them; dust motes drift inside the beams; a cheap quarter-resolution mode for phones. HUD rectangles never emit and stay untouched. Four passes on the WebGL post-process pipeline WebGL pipeline; without WebGL, or with ?webgl=0, the game looks exactly as before.",
+   "line": "God rays: the bright, unoccluded parts of the frame near a light (sun, window, lamp, glowing creature) are blurred radially toward it, so trees.",
+   "category": "Light & post-processing",
+   "kind": "add-on",
+   "aiArt": true,
+   "paths": {
+    "page": "site/preview/dna/light-shafts/",
+    "prompt": "site/preview/dna/light-shafts/prompt.md",
+    "module": "elements/light-shafts/module/light-shafts.js",
+    "demo": "elements/light-shafts/demo/index.html"
    }
   },
   {

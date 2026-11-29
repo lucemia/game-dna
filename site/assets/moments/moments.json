@@ -1747,6 +1747,53 @@
    "h": 400
   }
  ],
+ "light-shafts": [
+  {
+   "t": 3000,
+   "params": [
+    "scene=dusk"
+   ],
+   "state": "Dusk: shafts radiate from the setting sun, the oak cuts streaks, motes drift in the lit sky.",
+   "query": "t=3000&freeze=1&scene=dusk",
+   "img": "light-shafts-A.webp",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "t": 5500,
+   "params": [
+    "scene=dusk"
+   ],
+   "state": "The harpy flies in front of the sun: light spills round its wings in fanning streaks.",
+   "query": "t=5500&freeze=1&scene=dusk",
+   "img": "light-shafts-B.webp",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "t": 4000,
+   "params": [
+    "scene=hall",
+    "split=0.55"
+   ],
+   "state": "The window hall split in two: no shafts on the left, the three window beams on the right.",
+   "query": "t=4000&freeze=1&scene=hall&split=0.55",
+   "img": "light-shafts-C.webp",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "t": 4700,
+   "params": [
+    "scene=ruins"
+   ],
+   "state": "Moonlit ruins: the wisp peeks out from the column, streaks radiate from it past the stone.",
+   "query": "t=4700&freeze=1&scene=ruins",
+   "img": "light-shafts-D.webp",
+   "w": 640,
+   "h": 360
+  }
+ ],
  "loot-beams": [
   {
    "t": 1850,
@@ -1825,6 +1872,46 @@
    "query": "t=165470&freeze=1",
    "img": "match3-battle-D.webp",
    "page": "starter",
+   "w": 640,
+   "h": 360
+  }
+ ],
+ "meta-progression": [
+  {
+   "t": 5400,
+   "params": [],
+   "state": "Run over: the spoils counted line by line, +73 embers, the wallet 0 to 73.",
+   "query": "t=5400&freeze=1",
+   "img": "meta-progression-A.webp",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "t": 8150,
+   "params": [],
+   "state": "Hearth Oil kindled in the hall: a burst, light running down both links, -20 by the wallet.",
+   "query": "t=8150&freeze=1",
+   "img": "meta-progression-B.webp",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "t": 15300,
+   "params": [],
+   "state": "Run 2 starts with the two boons: +20 max HP and +10% speed, max HP 140 on the bar.",
+   "query": "t=15300&freeze=1",
+   "img": "meta-progression-C.webp",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "t": 1500,
+   "params": [
+    "view=tree"
+   ],
+   "state": "A grown tree: Whetstone at rank 2 of 3, the next rank too dear, every boon for the next run listed.",
+   "query": "t=1500&freeze=1&view=tree",
+   "img": "meta-progression-D.webp",
    "w": 640,
    "h": 360
   }
@@ -2675,6 +2762,44 @@
    "h": 360
   }
  ],
+ "radial-slowmo": [
+  {
+   "t": 2200,
+   "params": [],
+   "state": "Q held: the ring opens around the hero, Bow picked, the forest dimmed and greyed, the clock at 0.2x.",
+   "query": "t=2200&freeze=1",
+   "img": "radial-slowmo-A.webp",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "t": 7100,
+   "params": [],
+   "state": "The bomb picked from the ring lands between the slimes: fireball, shock ring and debris at full speed.",
+   "query": "t=7100&freeze=1",
+   "img": "radial-slowmo-B.webp",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "t": 8800,
+   "params": [],
+   "state": "A finger on the touch button drags the pick onto the Potion slot below the hero.",
+   "query": "t=8800&freeze=1",
+   "img": "radial-slowmo-C.webp",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "t": 14400,
+   "params": [],
+   "state": "At the right edge the ring opens to his left with a dotted tether, Shield picked, clear of the HUD.",
+   "query": "t=14400&freeze=1",
+   "img": "radial-slowmo-D.webp",
+   "w": 640,
+   "h": 360
+  }
+ ],
  "raycast-dungeon": [
   {
    "t": 20645,
@@ -3503,6 +3628,44 @@
    "img": "threat-range-D.webp",
    "w": 457,
    "h": 400
+  }
+ ],
+ "tilt-shift": [
+  {
+   "t": 3000,
+   "params": [],
+   "state": "The band on the market well: the plaza stays sharp, the rows above and below blur, both HUD panels crisp.",
+   "query": "t=3000&freeze=1",
+   "img": "tilt-shift-A.webp",
+   "w": 640,
+   "h": 359
+  },
+  {
+   "t": 10500,
+   "params": [],
+   "state": "The band follows the buggy round the south of the ring road; the plaza slips into the upper blur.",
+   "query": "t=10500&freeze=1",
+   "img": "tilt-shift-B.webp",
+   "w": 640,
+   "h": 359
+  },
+  {
+   "t": 16500,
+   "params": [],
+   "state": "Focus pulled to the red cottage at the top edge; the lower two thirds of the village blur away.",
+   "query": "t=16500&freeze=1",
+   "img": "tilt-shift-C.webp",
+   "w": 640,
+   "h": 359
+  },
+  {
+   "t": 28000,
+   "params": [],
+   "state": "The band on the pond and its fence at the bottom; the village above reads as a tabletop model.",
+   "query": "t=28000&freeze=1",
+   "img": "tilt-shift-D.webp",
+   "w": 640,
+   "h": 359
   }
  ],
  "time-rewind": [

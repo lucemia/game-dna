@@ -2,7 +2,7 @@
 
 Most art in Game DNA is drawn in code. Some demo art was made with an AI image generator: OpenAI image generation, used through Codex. The game code, the pixel art drawn in code and the prompts are our own. Pages whose demo shows AI pictures are marked with ✦ AI art. The element modules never call an image generator.
 
-## Elements whose demo shows AI-generated pictures (35)
+## Elements whose demo shows AI-generated pictures (37)
 
 - Art-direction lock (`art-direction-lock`)
 - World-space bark bubbles (`bark-bubbles`)
@@ -18,8 +18,10 @@ Most art in Game DNA is drawn in code. Some demo art was made with an AI image g
 - Draining HP bar (`draining-hp-bar`)
 - Horde survival auto-attacker (`horde-survival`)
 - Keyword tooltips (`keyword-tooltips`)
+- Screen-space light shafts (`light-shafts`)
 - Loot drops with rarity beams (`loot-beams`)
 - Match-3 battle board (`match3-battle`)
+- Meta-progression hub (`meta-progression`)
 - Modern particle system (`modern-particles`)
 - Normal-mapped sprite lighting (`normal-lighting`)
 - Material & normal maps (`normal-maps`)
@@ -80,7 +82,9 @@ The painted sprites, props and backgrounds in the shared demo kit are AI-generat
 - Draining HP bar (`draining-hp-bar`)
 - Horde survival auto-attacker (`horde-survival`)
 - Keyword tooltips (`keyword-tooltips`)
+- Screen-space light shafts (`light-shafts`)
 - Loot drops with rarity beams (`loot-beams`)
+- Meta-progression hub (`meta-progression`)
 - Modern particle system (`modern-particles`)
 - Normal-mapped sprite lighting (`normal-lighting`)
 - Painted parallax layers (`painted-parallax`)
