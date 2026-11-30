@@ -60,6 +60,8 @@ game** the user extends rather than something wired into their existing loop.
 
 ## Don't
 
+- Don't write your own version of an element when the download fails (no network, sandbox): stop, tell the user
+  that `get.mjs` needs to reach game-dna.pages.dev, and ask them to allow it or run the command themselves.
 - Don't edit, minify or re-type a module file, and don't copy code out of it into the game.
 - Don't name real games, characters or brands in anything you add; new art and text are original.
 - Don't pull in other libraries; the only third-party file an element may need (three.js 0.149.0 for the 3D
