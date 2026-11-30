@@ -1,0 +1,29 @@
+{
+ "name": "game-dna",
+ "owner": {
+  "url": "https://github.com/lucemia"
+ },
+ "metadata": {
+  "description": "Game DNA: 100+ browser-game elements for your coding agent.",
+  "version": "1.0.0"
+ },
+ "plugins": [
+  {
+   "name": "game-dna",
+   "source": "./plugins/game-dna",
+   "description": "Add tested browser-game elements to your game: 100+ effects, UI, audio, lighting and game systems, each a small JS module plus an integration prompt cold-tested on unseen games.",
+   "version": "1.0.0",
+   "category": "development",
+   "homepage": "https://game-dna.pages.dev",
+   "keywords": [
+    "gamedev",
+    "browser-games",
+    "game-feel",
+    "javascript"
+   ],
+   "skills": [
+    "./skills/game-dna"
+   ]
+  }
+ ]
+}
