@@ -12,11 +12,12 @@ from damage numbers to dynamic lights.**
 **Install it as a skill** (Claude Code, Codex, Cursor and most other coding agents):
 
 ```sh
-npx skills add lucemia/game-dna
+npx skills add https://game-dna.pages.dev
 ```
 
-Claude Code plugin: `/plugin marketplace add lucemia/game-dna`, then `/plugin install game-dna@game-dna`.
-Then, in your game's folder, ask: *"add damage numbers and a little hit-stop to my game"*.
+That downloads only the skill (three small files, about a second). The same skill from GitHub: `npx skills add lucemia/game-dna`
+(clones the whole repo, about 300 MB); as a Claude Code plugin: `/plugin marketplace add lucemia/game-dna`, then
+`/plugin install game-dna@game-dna`. Then, in your game's folder, ask: *"add damage numbers and a little hit-stop to my game"*.
 
 ### ▶ [Open the gallery](https://game-dna.pages.dev)
 

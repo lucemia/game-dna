@@ -11,10 +11,11 @@
 **裝成 skill**（Claude Code、Codex、Cursor 和大多數 coding agent 都能用）：
 
 ```sh
-npx skills add lucemia/game-dna
+npx skills add https://game-dna.pages.dev
 ```
 
-Claude Code plugin：`/plugin marketplace add lucemia/game-dna`，再 `/plugin install game-dna@game-dna`。
+只下載 skill 本身（三個小檔，約一秒）。也可以從 GitHub 裝：`npx skills add lucemia/game-dna`（會 clone 整個 repo，約 300 MB）；
+或裝成 Claude Code plugin：`/plugin marketplace add lucemia/game-dna`，再 `/plugin install game-dna@game-dna`。
 裝好後在遊戲資料夾裡說：*「幫我的遊戲加上傷害數字和一點 hit-stop」*。
 
 ### ▶ [打開展示館](https://game-dna.pages.dev)

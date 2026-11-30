@@ -319,6 +319,26 @@ if PUBLIC:
                     'aiArt': bool(c['aiArt']), 'urls': {k: url(v) for k, v in c['paths'].items()}})
     W('catalog.json', json.dumps({'name': 'Game DNA', 'url': f'{ORIGIN}/site/preview/', 'repository': 'https://github.com/lucemia/game-dna',
                                   'license': 'MIT', 'count': len(cat), 'elements': cat}, ensure_ascii=False, indent=1) + '\n')
+    # the agent skill at /.well-known/skills/ (agent-skills discovery, v0.1 index): `npx skills add https://game-dna.pages.dev`
+    # installs these three files in about a second instead of cloning the whole repo (about 40 s)
+    sys.path.insert(0, os.path.join(os.path.dirname(HERE), 'public-repo'))
+    from skillcat import catalog_md, SKILL_FILES
+    sk = os.path.join(REPO, 'plugins/game-dna/skills/game-dna')
+    def _files_for(eid, kind):
+        out = []
+        for sub in ('module', 'starter') if kind == 'system' else ('module',):
+            d = os.path.join(A.out, 'elements', eid, sub)
+            for dd, _, fs in os.walk(d):
+                out += [os.path.relpath(os.path.join(dd, f), A.out) for f in fs]
+        return sorted(out)
+    os.makedirs(os.path.join(A.out, '.well-known/skills/game-dna/scripts'), exist_ok=True)
+    skill_md = open(os.path.join(sk, 'SKILL.md'), encoding='utf-8').read()
+    desc = re.search(r'^description: (.+)$', skill_md, re.M).group(1).strip()
+    W('.well-known/skills/game-dna/SKILL.md', skill_md)
+    W('.well-known/skills/game-dna/scripts/get.mjs', open(os.path.join(sk, 'scripts/get.mjs'), encoding='utf-8').read())
+    W('.well-known/skills/game-dna/catalog.md', catalog_md([c for c in CATALOG if c['id'] in dna], _files_for))
+    W('.well-known/skills/index.json', json.dumps({'skills': [{'name': 'game-dna', 'description': desc, 'files': list(SKILL_FILES)}]},
+                                                   ensure_ascii=False, indent=1) + '\n')
     W('llms-full.txt', '# Game DNA: every element\n\n> Playable game elements for browser games built with an AI coding agent. For each element: '
       'what it does, its category, whether it is an add-on (drops into any game) or a system (a starter game that replaces the '
       'core loop), and the URLs of its page, its prompt (Markdown, give it to your coding agent), its module (JavaScript, MIT) and '
