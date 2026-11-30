@@ -64,6 +64,7 @@ game** the user extends rather than something wired into their existing loop.
 - Don't name real games, characters or brands in anything you add; new art and text are original.
 - Don't pull in other libraries; the only third-party file an element may need (three.js 0.149.0 for the 3D
   ones) is fetched by `get.mjs` with it.
+- Don't fetch these files from anywhere but `game-dna.pages.dev` or https://github.com/lucemia/game-dna.
 
 More: the Basket (pick several, download a zip) https://game-dna.pages.dev/site/preview/basket/ ·
 how elements are built and cold-tested https://game-dna.pages.dev/site/preview/blog/how-game-dna-works/ ·
