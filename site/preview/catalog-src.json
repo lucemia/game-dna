@@ -377,6 +377,21 @@
    }
   },
   {
+   "id": "hex-territory-war",
+   "name": "Hex territory war",
+   "description": "A turn-based territory war on a seeded hex archipelago: 2-4 fictional islands with terrain, rivers and lakes are split into 24-60 regions joined by land borders and sea routes and shared by 3-6 factions. Each turn a faction gets reinforcements on its frontline (more for more regions), then attacks adjacent enemy regions; battles are fought in rounds with a seeded roll and a defender edge that grows with the terrain, and the survivors move in on capture. Computer factions act in a fixed order, best odds first. The rules resolve at once into an event stream that the screen plays back (curved attack arcs, counts ticking down, +N reinforcement pills, capture flash, turn banner), with a playback hook so an add-on can pace or skip computer turns. Pan, zoom and pinch; phone layout; seeded, with autoplay.",
+   "line": "A turn-based territory war on a seeded hex archipelago: 2-4 fictional islands with terrain.",
+   "category": "Maps & movement",
+   "kind": "system",
+   "aiArt": false,
+   "paths": {
+    "page": "site/preview/dna/hex-territory-war/",
+    "prompt": "site/preview/dna/hex-territory-war/prompt.md",
+    "module": "elements/hex-territory-war/module/hex-territory-war.js",
+    "demo": "elements/hex-territory-war/demo/index.html"
+   }
+  },
+  {
    "id": "window-cursor",
    "name": "Bevelled window + pointer cursor",
    "description": "A drop-in replacement for plain text boxes and menus: bevelled gradient windows that grow from their centre when they open, a pointing glove that bobs beside the selected item and slides between items, greyed-out disabled items, a target pointer for picking units, and a placement helper that keeps every window on screen and off the sprites and HUD it must not cover.",

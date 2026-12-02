@@ -1395,6 +1395,47 @@
    "h": 400
   }
  ],
+ "hex-territory-war": [
+  {
+   "t": 750,
+   "params": [],
+   "state": "Turn 1 over the whole archipelago: the Amber Court banner, +4 troops, +1 pills rising on its frontline.",
+   "query": "t=750&freeze=1",
+   "img": "hex-territory-war-A.webp",
+   "w": 640,
+   "h": 371
+  },
+  {
+   "t": 13417,
+   "params": [],
+   "state": "An attack across a sea route: the arc flies over the water, crossed blades over Maransands.",
+   "query": "t=13417&freeze=1",
+   "img": "hex-territory-war-B.webp",
+   "w": 640,
+   "h": 371
+  },
+  {
+   "t": 13750,
+   "params": [],
+   "state": "Captured: Maransands flashes and turns amber, 3 troops move in, 1 left in Falagrove.",
+   "query": "t=13750&freeze=1",
+   "img": "hex-territory-war-C.webp",
+   "w": 640,
+   "h": 371
+  },
+  {
+   "t": 24617,
+   "params": [
+    "zoom=2.2",
+    "at=1"
+   ],
+   "state": "Zoomed in on turn 3: forests, hills, beaches and a river hex by hex, a sea-route arc to Dragrove.",
+   "query": "t=24617&freeze=1&zoom=2.2&at=1",
+   "img": "hex-territory-war-D.webp",
+   "w": 640,
+   "h": 371
+  }
+ ],
  "hit-sparks": [
   {
    "t": 380,

@@ -78,12 +78,14 @@ const RELEASE = {
   M15: ['seeded-replay', 'water-surface', 'loot-beams', 'keyword-tooltips', 'kart-racer-3d', 'match3-battle', 'ik-creatures', 'dungeon-floors', 'motion-inputs', 'crafting-recipes', 'shaped-inventory', 'farming-plots', 'scripted-cutscenes'],
   M17: ['on-map-skirmish', 'npc-generator'],
   M18: ['tilt-shift', 'radial-slowmo', 'meta-progression', 'light-shafts'],
+  M19: ['hex-territory-war'],
   M16: ['chip-music', 'beat-judge', 'adaptive-music', 'paper-doll', 'talking-portraits', 'sprite-stacking', 'belt-depth', 'raycast-dungeon'],
   M10: ['modern-particles', 'ribbon-trails', 'toasts', 'bark-bubbles', 'screen-distortion', 'squad-formation', 'tactic-rules', 'stamina-rest', 'squad-clash', 'normal-maps', 'normal-lighting', 'run-map', 'card-art', 'card-battle', 'cutout-characters']   // L-10 joined M10 later the same day (own What's new entry)
 };
 const STYLE_RELEASE = { 'painted-impasto': 'M10', 'glass-ui': 'M10' };   // styles added after M7 that carry a "New" mark
 const STYLE_GEN = { 'painted-impasto': true };   // styles whose look ships generated bitmaps (an L-00-locked pack)
 const CHANGELOG = [   // short, dated entries for the top of the home page (newest first); [release, date, text, label shown instead of the release]
+  ['M19', '2026-12-02', 'New element B-17 hex territory war, a system with its own starter game, The Tidebreak Isles: a turn-based war over a seeded archipelago of hex regions shared by rival houses. Reinforcements land on your frontline, attacks go to a neighbouring region or across a sea route and are fought in rounds with a terrain defender edge, and every battle plays back as an arc, counts ticking down and a capture flash. Pan, zoom and pinch, a phone layout and autoplay.', 'B-17'],
   ['M18', '2026-11-28', 'Four elements: a tilt-shift miniature that keeps one band of the picture sharp and blurs the rest so a top-down level reads as a tabletop model, screen-space light shafts that stream from a sun, a window or a glowing creature past whatever stands in front of it, a radial menu that opens around the hero in slow motion while the world dims, and a meta-progression hall between roguelite runs with a permanent unlock tree, a run-end summary and boons handed to the next run.'],
   ['M17', '2026-11-26', 'New element D-03 NPC generator: seeded townsfolk hand-pixelled from parts (body, skin, hair, clothes, hats, glasses, beards) with a four-direction walk, a name and a trade; they wander round the walls and props, turn to face you when you talk, and what they say opens a dialogue panel with their own pixel portrait.', 'D-03'],
   ['M17', '2026-11-26', 'One element: on-map skirmish exchanges for tactics games. The small map units fight where they stand: the attacker lunges, the target flashes white and is knocked back, counters and follow-ups play in turn and both HP bars drain at the edge of the screen. It is the alternative to the side-view clash cut-in.'],
@@ -198,6 +200,10 @@ const STATUS = {
   // M17: hand-written from elements/npc-generator/checks/cold-v2/summary.json (v2.0.0) and summary-v201.json (v2.0.1)
   'npc-generator': { cold: [['Module v2.0.0 into unseen top-down and HD top-down games', '3/6; top-down 3/3, HD top-down 0/3: a module bug, not the integrations (all six wired it in correctly; on a canvas scaled by 1.5 the talk panel was laid out at the art scale but drawn at the rounded device scale, so it ran 15 px past the bottom edge)', 'solH'], ['Shipped module v2.0.1 (the panel laid out at the size it is drawn) into the HD top-down game, 3 runs', '3/3 integrated', 'solH']],
     coldNote: 'Version 2 replaced the first design (a name card floating in the world, which never passed review) with a dialogue panel and a portrait; the review rounds of both designs are listed. The top-down game draws at scale 1, where v2.0.1 lays out exactly as v2.0.0, so its 3/3 carries over.', issues: [] },
+  // M19: hand-written from elements/hex-territory-war/checks/cold/summary.json (2026-12-01, sol-high); the playback add-on of the
+  // second combo is unreleased: no id, name or link here
+  'hex-territory-war': { cold: [['Its starter game + a task (a new terrain with a bigger defender edge and a new faction), shipped v1.0.0', '3/3 integrated', 'solH'], ['Its starter game + a playback add-on (unreleased), shipped v1.0.0', '3/3 integrated', 'solH']],
+    coldNote: 'Every task run added the new terrain and the new faction, and both took part in the war. In all six runs the rule checks stayed at 0: no attack between regions that do not touch, every reinforcement count as the rules give it, the screen never ahead of or behind the rules, events and turns in order, and autoplay never stalled.', issues: [] },
   // M18: hand-written from elements/<id>/checks/cold/summary.json (2026-11-28, all sol-high)
   'tilt-shift': { cold: [['Shipped module v1.0.0 (with I-08 WebGL post) into unseen tactics and top-down games', '6/6 integrated', 'solH']],
     coldNote: 'In every run the focus band stayed sharp and the far rows blurred at each check, and no HUD panel was blurred or changed.', issues: [] },
@@ -439,8 +445,9 @@ const VERIFIED_STYLES = ['grid-range-path', 'damage-numbers', 'window-cursor']; 
 
 // basket data for the browser core (same inputs combine.mjs reads)
 const BASKET_DATA = { elements: {} };
+// json without credits (B-17: MIT notices): they stay in element.json, element.md, the module header and THIRD-PARTY-LICENSE.md, not in site data
 for (const e of E) BASKET_DATA.elements[e.id] = {
-  json: e.json, md: e.hint ? '' : e.md, hint: e.hint, file: e.mod.file, global: e.mod.global, readme: e.mod.readme, readmeExists: e.readmeExists,
+  json: (({ credits, ...j }) => j)(e.json), md: e.hint ? '' : e.md, hint: e.hint, file: e.mod.file, global: e.mod.global, readme: e.mod.readme, readmeExists: e.readmeExists,
   sha: e.sha, starter: e.starterRel, starterExists: e.starterExists, starterReadme: e.starterReadme, starterReadmeExists: e.starterReadmeExists, starterFiles: e.starterFiles,
   pack: e.pack ? { manifest: e.pack.manifest, files: e.pack.files, bytes: e.pack.bytes, prompt: e.pack.packPrompt } : null   // site-only: the zip's optional art/<id>/ folder
 };
@@ -721,6 +728,7 @@ const PITCH = {   // the one-sentence template: 'Add <element> to <your game>: <
   'minimap': "a corner map that fills in as you explore, with an arrow, markers and a full-map view",
   'physics-debris': "crates, barrels and rocks that shatter into pieces that tumble, bounce off walls and settle",
   'grapple-swing': "a hook you fire at rings and rock, swing from with real momentum, and wrap around corners",
+  'hex-territory-war': "a turn-based war over a seeded hex archipelago: reinforce your frontline, attack across borders and sea routes, capture regions",
   'tilt-shift': "one band stays sharp while the rest blurs, so the level reads as a tabletop model",
   'radial-slowmo': "hold a key and a ring of weapons and items opens around the hero while the world slows down",
   'meta-progression': "earn currency every run and spend it in a hall of permanent unlocks between runs",
@@ -1303,7 +1311,10 @@ if (process.argv.includes('--verify')) {
     { ids: ['raycast-dungeon'], params: [], starter: true },
     { ids: ['raycast-dungeon', 'damage-pop'], params: [], starter: true },
     { ids: ['farming-plots'], params: [], starter: true },
-    { ids: ['farming-plots', 'toasts'], params: [], starter: true }
+    { ids: ['farming-plots', 'toasts'], params: [], starter: true },
+    // M19: the B-17 starter alone and + C-11 damage pop
+    { ids: ['hex-territory-war'], params: [], starter: true },
+    { ids: ['hex-territory-war', 'damage-pop'], params: [], starter: true }
   ];
   let bad = 0, n = 0;
   for (const c of cases) {

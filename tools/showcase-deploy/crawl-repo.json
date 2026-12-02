@@ -1,5 +1,5 @@
 {
- "base": "http://127.0.0.1:58761",
+ "base": "http://127.0.0.1:49770",
  "visited": [
   {
    "url": "/site/preview/",
@@ -127,23 +127,23 @@
    "ok": true
   },
   {
+   "url": "/site/preview/dna/belt-depth/",
+   "w": 1280,
+   "ok": true
+  },
+  {
    "url": "/site/preview/dna/beat-judge/",
    "w": 390,
    "ok": true
   },
   {
-   "url": "/site/preview/dna/belt-depth/",
+   "url": "/site/preview/dna/big-banner/",
    "w": 1280,
    "ok": true
   },
   {
    "url": "/site/preview/dna/belt-depth/",
    "w": 390,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/dna/big-banner/",
-   "w": 1280,
    "ok": true
   },
   {
@@ -297,16 +297,16 @@
    "ok": true
   },
   {
-   "url": "/site/preview/dna/dialogue-choices/",
-   "w": 1280,
-   "ok": true
-  },
-  {
    "url": "/site/preview/dna/dialogue-box/",
    "w": 390,
    "ok": true
   },
   {
+   "url": "/site/preview/dna/dialogue-choices/",
+   "w": 1280,
+   "ok": true
+  },
+  {
    "url": "/site/preview/dna/dissolve-defeat/",
    "w": 1280,
    "ok": true
@@ -317,16 +317,16 @@
    "ok": true
   },
   {
-   "url": "/site/preview/dna/draining-hp-bar/",
-   "w": 1280,
-   "ok": true
-  },
-  {
    "url": "/site/preview/dna/dissolve-defeat/",
    "w": 390,
    "ok": true
   },
   {
+   "url": "/site/preview/dna/draining-hp-bar/",
+   "w": 1280,
+   "ok": true
+  },
+  {
    "url": "/site/preview/dna/dungeon-floors/",
    "w": 1280,
    "ok": true
@@ -367,23 +367,23 @@
    "ok": true
   },
   {
+   "url": "/site/preview/dna/fog-of-war/",
+   "w": 1280,
+   "ok": true
+  },
+  {
    "url": "/site/preview/dna/farming-plots/",
    "w": 390,
    "ok": true
   },
   {
-   "url": "/site/preview/dna/fog-of-war/",
+   "url": "/site/preview/dna/four-move-battle/",
    "w": 1280,
    "ok": true
   },
   {
    "url": "/site/preview/dna/fog-of-war/",
    "w": 390,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/dna/four-move-battle/",
-   "w": 1280,
    "ok": true
   },
   {
@@ -403,6 +403,16 @@
   },
   {
    "url": "/site/preview/dna/grid-range-path/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/grid-range-path/",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/hex-territory-war/",
    "w": 1280,
    "ok": true
   },
@@ -412,7 +422,7 @@
    "ok": true
   },
   {
-   "url": "/site/preview/dna/grid-range-path/",
+   "url": "/site/preview/dna/hex-territory-war/",
    "w": 390,
    "ok": true
   },
@@ -464,16 +474,16 @@
   {
    "url": "/site/preview/dna/kart-racer-3d/",
    "w": 1280,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/dna/kart-racer-3d/",
-   "w": 390,
    "ok": true
   },
   {
    "url": "/site/preview/dna/keyword-tooltips/",
    "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/kart-racer-3d/",
+   "w": 390,
    "ok": true
   },
   {
@@ -484,16 +494,16 @@
   {
    "url": "/site/preview/dna/level-select-map/",
    "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/level-select-map/",
+   "w": 390,
    "ok": true
   },
   {
    "url": "/site/preview/dna/level-up-growth/",
    "w": 1280,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/dna/level-select-map/",
-   "w": 390,
    "ok": true
   },
   {
@@ -592,6 +602,11 @@
    "ok": true
   },
   {
+   "url": "/site/preview/dna/normal-maps/",
+   "w": 1280,
+   "ok": true
+  },
+  {
    "url": "/site/preview/dna/npc-generator/",
    "w": 390,
    "ok": true
@@ -602,11 +617,6 @@
    "ok": true
   },
   {
-   "url": "/site/preview/dna/normal-maps/",
-   "w": 1280,
-   "ok": true
-  },
-  {
    "url": "/site/preview/dna/on-map-skirmish/",
    "w": 390,
    "ok": true
@@ -623,17 +633,22 @@
   },
   {
    "url": "/site/preview/dna/painted-portraits/",
-   "w": 390,
+   "w": 1280,
    "ok": true
   },
   {
    "url": "/site/preview/dna/painted-portraits/",
-   "w": 1280,
+   "w": 390,
    "ok": true
   },
   {
    "url": "/site/preview/dna/painted-ui/",
    "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/palette-swap/",
+   "w": 1280,
    "ok": true
   },
   {
@@ -643,7 +658,7 @@
   },
   {
    "url": "/site/preview/dna/palette-swap/",
-   "w": 1280,
+   "w": 390,
    "ok": true
   },
   {
@@ -652,18 +667,13 @@
    "ok": true
   },
   {
-   "url": "/site/preview/dna/palette-swap/",
+   "url": "/site/preview/dna/paper-doll/",
    "w": 390,
    "ok": true
   },
   {
    "url": "/site/preview/dna/parallax-layers/",
    "w": 1280,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/dna/paper-doll/",
-   "w": 390,
    "ok": true
   },
   {
@@ -897,33 +907,33 @@
    "ok": true
   },
   {
+   "url": "/site/preview/dna/sword-combat/",
+   "w": 1280,
+   "ok": true
+  },
+  {
    "url": "/site/preview/dna/stamina-rest/",
    "w": 390,
    "ok": true
   },
   {
    "url": "/site/preview/dna/sword-combat/",
-   "w": 1280,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/dna/sword-combat/",
    "w": 390,
    "ok": true
   },
   {
    "url": "/site/preview/dna/tactic-rules/",
    "w": 1280,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/dna/tactic-rules/",
-   "w": 390,
    "ok": true
   },
   {
    "url": "/site/preview/dna/tactics-grid-3d/",
    "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/tactic-rules/",
+   "w": 390,
    "ok": true
   },
   {
@@ -954,16 +964,16 @@
   {
    "url": "/site/preview/dna/threat-range/",
    "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/threat-range/",
+   "w": 390,
    "ok": true
   },
   {
    "url": "/site/preview/dna/tilt-shift/",
    "w": 1280,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/dna/threat-range/",
-   "w": 390,
    "ok": true
   },
   {
@@ -1023,17 +1033,17 @@
   },
   {
    "url": "/site/preview/dna/toon-outlines-3d/",
-   "w": 390,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/dna/touch-controls/",
    "w": 390,
    "ok": true
   },
   {
    "url": "/site/preview/dna/tower-defense/",
    "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/touch-controls/",
+   "w": 390,
    "ok": true
   },
   {
@@ -1074,6 +1084,11 @@
   {
    "url": "/site/preview/dna/vision-cones/",
    "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/vision-cones/",
+   "w": 390,
    "ok": true
   },
   {
@@ -1082,18 +1097,13 @@
    "ok": true
   },
   {
-   "url": "/site/preview/dna/vision-cones/",
+   "url": "/site/preview/dna/water-surface/",
    "w": 390,
    "ok": true
   },
   {
    "url": "/site/preview/dna/weather-particles/",
    "w": 1280,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/dna/water-surface/",
-   "w": 390,
    "ok": true
   },
   {
@@ -1546,6 +1556,9 @@
    "200"
   ],
   "/elements/grid-range-path/demo/index.html": [
+   "200"
+  ],
+  "/elements/hex-territory-war/demo/index.html": [
    "200"
   ],
   "/elements/hit-sparks/demo/index.html": [
@@ -2421,6 +2434,9 @@
   "/site/assets/frames/grid-range-path.webp": [
    "200"
   ],
+  "/site/assets/frames/hex-territory-war-poster.webp": [
+   "200"
+  ],
   "/site/assets/frames/hit-sparks-poster.webp": [
    "200"
   ],
@@ -3142,6 +3158,18 @@
    "200"
   ],
   "/site/assets/moments/grid-range-path-D.webp": [
+   "200"
+  ],
+  "/site/assets/moments/hex-territory-war-A.webp": [
+   "200"
+  ],
+  "/site/assets/moments/hex-territory-war-B.webp": [
+   "200"
+  ],
+  "/site/assets/moments/hex-territory-war-C.webp": [
+   "200"
+  ],
+  "/site/assets/moments/hex-territory-war-D.webp": [
    "200"
   ],
   "/site/assets/moments/hit-sparks-A.webp": [
@@ -4234,6 +4262,9 @@
    "200"
   ],
   "/site/preview/dna/grid-range-path/": [
+   "200"
+  ],
+  "/site/preview/dna/hex-territory-war/": [
    "200"
   ],
   "/site/preview/dna/hit-sparks/": [

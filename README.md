@@ -161,6 +161,26 @@ All of them, by category. Click **play** for the element's page with its live de
 
 </details>
 
+<a href="https://game-dna.pages.dev/site/preview/dna/vision-cones/"><img src="docs/media/og-vision-cones.jpg" width="360" alt="Stealth vision cones"></a>
+
+<details><summary><b>Maps &amp; movement</b> (11)</summary>
+
+| Element | What it does | Demo |
+|---|---|---|
+| **Enemy threat range** | One key or button paints every tile any enemy could move to or strike this turn as a red tinted zone with a crisp marching outline. | [play](https://game-dna.pages.dev/site/preview/dna/threat-range/) |
+| **Fog of war** | On a tile map, everything outside your units' sight sinks under a slowly drifting, dithered fog with a soft one-tile edge; terrain stays faintly readable. | [play](https://game-dna.pages.dev/site/preview/dna/fog-of-war/) |
+| **Grappling hook & swing** | Fire a hook at iron rings (aim assist) or any rock surface, hang on a rope of fixed length and swing like a pendulum, pump with left / right, reel in and out. | [play](https://game-dna.pages.dev/site/preview/dna/grapple-swing/) |
+| **Grid movement range + path arrow** | Select a unit on a tile map to see every tile it can reach (blue, terrain-cost aware) and every tile it can strike (red). *(starter game)* | [play](https://game-dna.pages.dev/site/preview/dna/grid-range-path/) |
+| **Hex territory war** | A turn-based territory war on a seeded hex archipelago: 2-4 fictional islands with terrain. *(starter game)* | [play](https://game-dna.pages.dev/site/preview/dna/hex-territory-war/) |
+| **Isometric height & jump** | A 2:1 isometric tactics map where every tile has a height: units climb at most their jump, shoot farther from high ground, hit harder from above or behind. *(starter game)* | [play](https://game-dna.pages.dev/site/preview/dna/iso-height-map/) |
+| **Level-select path reveal** | An overworld map between levels: level, secret, castle, save-hut, shop and bonus nodes joined by paths; the hero walks node to node along the paths. *(starter game)* | [play](https://game-dna.pages.dev/site/preview/dna/level-select-map/) |
+| **Platformer movement feel** | Side-view hero movement and tile collision that feels good: acceleration curves on the ground and in the air, variable jump height, coyote time. *(starter game)* | [play](https://game-dna.pages.dev/site/preview/dna/platformer-feel/) |
+| **Procedural dungeon floors** | A turn-based dungeon crawl on seeded floors: rooms placed at random, joined by a minimum spanning tree of corridors plus a few loops, doors and arches. *(starter game)* | [play](https://game-dna.pages.dev/site/preview/dna/dungeon-floors/) |
+| **Pseudo-3D flight ground** | Call a mount on the top-down map and the ground zooms, turns and tilts into a perspective, scanline-scaled plane with a horizon sky band. *(starter game)* | [play](https://game-dna.pages.dev/site/preview/dna/pseudo3d-flight/) |
+| **Stealth vision cones** | Guards see through view cones clipped by walls (a ray-cast visibility polygon, the same rays that decide who is seen). | [play](https://game-dna.pages.dev/site/preview/dna/vision-cones/) |
+
+</details>
+
 <a href="https://game-dna.pages.dev/site/preview/dna/tactics-grid-3d/"><img src="docs/media/og-tactics-grid-3d.jpg" width="360" alt="3D tactics battlefield on a heightmap grid"></a>
 
 <details><summary><b>3D &amp; 2.5D</b> (10)</summary>
@@ -177,25 +197,6 @@ All of them, by category. Click **play** for the element's page with its live de
 | **Third-person 3D character and camera** | A low-poly adventurer on a small 3D island seen from a smooth follow camera: camera-relative movement (keys or touch stick). *(starter game)* | [play](https://game-dna.pages.dev/site/preview/dna/third-person-3d/) |
 | **Toon outlines and cel shading for a three.js scene** | One call turns an existing three.js scene cel-shaded: every lit material becomes a toon copy with 2-4 light bands, a cool shadow tint. | [play](https://game-dna.pages.dev/site/preview/dna/toon-outlines-3d/) |
 | **Wave-collapse town builder (3D)** | A cosy three.js town builder on a grid: click a cell to raise it (sea, land, a house, more storeys) and wave function collapse resolves every wall, door. *(starter game)* | [play](https://game-dna.pages.dev/site/preview/dna/wfc-town-3d/) |
-
-</details>
-
-<a href="https://game-dna.pages.dev/site/preview/dna/vision-cones/"><img src="docs/media/og-vision-cones.jpg" width="360" alt="Stealth vision cones"></a>
-
-<details><summary><b>Maps &amp; movement</b> (10)</summary>
-
-| Element | What it does | Demo |
-|---|---|---|
-| **Enemy threat range** | One key or button paints every tile any enemy could move to or strike this turn as a red tinted zone with a crisp marching outline. | [play](https://game-dna.pages.dev/site/preview/dna/threat-range/) |
-| **Fog of war** | On a tile map, everything outside your units' sight sinks under a slowly drifting, dithered fog with a soft one-tile edge; terrain stays faintly readable. | [play](https://game-dna.pages.dev/site/preview/dna/fog-of-war/) |
-| **Grappling hook & swing** | Fire a hook at iron rings (aim assist) or any rock surface, hang on a rope of fixed length and swing like a pendulum, pump with left / right, reel in and out. | [play](https://game-dna.pages.dev/site/preview/dna/grapple-swing/) |
-| **Grid movement range + path arrow** | Select a unit on a tile map to see every tile it can reach (blue, terrain-cost aware) and every tile it can strike (red). *(starter game)* | [play](https://game-dna.pages.dev/site/preview/dna/grid-range-path/) |
-| **Isometric height & jump** | A 2:1 isometric tactics map where every tile has a height: units climb at most their jump, shoot farther from high ground, hit harder from above or behind. *(starter game)* | [play](https://game-dna.pages.dev/site/preview/dna/iso-height-map/) |
-| **Level-select path reveal** | An overworld map between levels: level, secret, castle, save-hut, shop and bonus nodes joined by paths; the hero walks node to node along the paths. *(starter game)* | [play](https://game-dna.pages.dev/site/preview/dna/level-select-map/) |
-| **Platformer movement feel** | Side-view hero movement and tile collision that feels good: acceleration curves on the ground and in the air, variable jump height, coyote time. *(starter game)* | [play](https://game-dna.pages.dev/site/preview/dna/platformer-feel/) |
-| **Procedural dungeon floors** | A turn-based dungeon crawl on seeded floors: rooms placed at random, joined by a minimum spanning tree of corridors plus a few loops, doors and arches. *(starter game)* | [play](https://game-dna.pages.dev/site/preview/dna/dungeon-floors/) |
-| **Pseudo-3D flight ground** | Call a mount on the top-down map and the ground zooms, turns and tilts into a perspective, scanline-scaled plane with a horizon sky band. *(starter game)* | [play](https://game-dna.pages.dev/site/preview/dna/pseudo3d-flight/) |
-| **Stealth vision cones** | Guards see through view cones clipped by walls (a ray-cast visibility polygon, the same rays that decide who is seen). | [play](https://game-dna.pages.dev/site/preview/dna/vision-cones/) |
 
 </details>
 

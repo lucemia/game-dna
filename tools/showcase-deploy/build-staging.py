@@ -193,6 +193,11 @@ while True:
                     add(t, 'static:' + r)
                     break
 
+# third-party licence texts travel with the code they cover (MIT): elements/<id>/THIRD-PARTY-LICENSE.md ships whenever any
+# file of that element ships (B-17 hex-territory-war: its module, and the demo and starter that inline it, adapt MIT code)
+for eid in sorted({r.split('/')[1] for r in need if r.startswith('elements/')}):
+    add(f'elements/{eid}/THIRD-PARTY-LICENSE.md', 'licence')
+
 # build
 if os.path.exists(A.out):
     shutil.rmtree(A.out)
