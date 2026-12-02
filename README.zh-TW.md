@@ -78,12 +78,13 @@ Game DNA 給 agent 三樣東西，取代猜測：
 
 <a href="https://game-dna.pages.dev/site/preview/dna/horde-survival/"><img src="docs/media/og-horde-survival.jpg" width="360" alt="Horde survival auto-attacker"></a>
 
-<details><summary><b>戰鬥系統</b> Battle systems（15）</summary>
+<details><summary><b>戰鬥系統</b> Battle systems（17）</summary>
 
 | 元素 | 做什麼（英文） | 示範 |
 |---|---|---|
 | **Active-time gauge battle** | Every combatant's gauge fills in real time at a speed-based rate; a full hero gauge opens that hero's command window. *（起手遊戲）* | [試玩](https://game-dna.pages.dev/site/preview/dna/active-time-battle/) |
 | **Auto-resolved squad clash with forecast** ✦ | Two squads on 2x3 grids (front row takes melee, back row is shielded from it while the front stands) meet; before committing. *（起手遊戲）* | [試玩](https://game-dna.pages.dev/site/preview/dna/squad-clash/) |
+| **Boss telegraphs & phase bar** | A strong enemy announces every attack on the ground first: a red circle, cone or line appears. | [試玩](https://game-dna.pages.dev/site/preview/dna/boss-telegraphs/) |
 | **Bullet-pattern emitter** | Enemies cast bullet patterns described as data: fans and aimed bursts, rings, spirals, flowers whose speed dips between petals, weaving waves. | [試玩](https://game-dna.pages.dev/site/preview/dna/bullet-patterns/) |
 | **Card battle with intents** ✦ | A turn-based card battle: draw a fanned hand each turn, drag a card onto a foe (a target arrow follows; keys and taps work too) and pay its cost from a small… *（起手遊戲）* | [試玩](https://game-dna.pages.dev/site/preview/dna/card-battle/) |
 | **Combat forecast window** | Before an attack is confirmed, a two-sided window shows what will happen: both units' HP now and after, damage, hit and critical chances. | [試玩](https://game-dna.pages.dev/site/preview/dna/combat-forecast/) |
@@ -97,6 +98,7 @@ Game DNA 給 agent 三樣東西，取代猜測：
 | **Side-view clash cut-in** | When a turn or tactics battle confirms an attack, the game cuts to a staged side-view scene. | [試玩](https://game-dna.pages.dev/site/preview/dna/clash-cutin/) |
 | **Squad formation grid** | Each side fights as squads on a 2x3 grid: a front row that faces the enemy and a back row behind it. | [試玩](https://game-dna.pages.dev/site/preview/dna/squad-formation/) |
 | **Tower placement & wave spawner** | A tower-defense core: foes march along a fixed road through a grid (one or more paths from waypoint cells); towers go on the grass cells beside it. *（起手遊戲）* | [試玩](https://game-dna.pages.dev/site/preview/dna/tower-defense/) |
+| **Vertical scrolling shooter** | A vertical scrolling shooter in a fixed 360 x 640 field: the ship flies freely and fires while a key is held, three power levels from capsules. *（起手遊戲）* | [試玩](https://game-dna.pages.dev/site/preview/dna/vertical-shooter/) |
 
 </details>
 
@@ -121,6 +123,28 @@ Game DNA 給 agent 三樣東西，取代猜測：
 | **Time rewind** ✦ | Hold a key (or the touch button) and the world runs backwards: every fixed step the game's state is deep-copied into a ring buffer. | [試玩](https://game-dna.pages.dev/site/preview/dna/time-rewind/) |
 | **Verlet rope & cloth** ✦ | Capes, scarves, ribbons, hair tufts, banners, hanging ropes and chains that swing with movement and wind. | [試玩](https://game-dna.pages.dev/site/preview/dna/verlet-cloth/) |
 | **Weather & ambient particles** | Seeded weather drawn in three depth layers behind and in front of the sprites: rain that splashes on the game's own ground line, snow, drifting dust motes. | [試玩](https://game-dna.pages.dev/site/preview/dna/weather-particles/) |
+
+</details>
+
+<a href="https://game-dna.pages.dev/site/preview/dna/vision-cones/"><img src="docs/media/og-vision-cones.jpg" width="360" alt="Stealth vision cones"></a>
+
+<details><summary><b>地圖與移動</b> Maps &amp; movement（13）</summary>
+
+| 元素 | 做什麼（英文） | 示範 |
+|---|---|---|
+| **Block-push puzzle with undo** | A top-down crate-pushing puzzle on a tile grid: the hero walks one tile per key (with real walk and push frames) and pushes one crate at a time onto target… *（起手遊戲）* | [試玩](https://game-dna.pages.dev/site/preview/dna/block-push-puzzle/) |
+| **Enemy threat range** | One key or button paints every tile any enemy could move to or strike this turn as a red tinted zone with a crisp marching outline. | [試玩](https://game-dna.pages.dev/site/preview/dna/threat-range/) |
+| **Fog of war** | On a tile map, everything outside your units' sight sinks under a slowly drifting, dithered fog with a soft one-tile edge; terrain stays faintly readable. | [試玩](https://game-dna.pages.dev/site/preview/dna/fog-of-war/) |
+| **Grappling hook & swing** | Fire a hook at iron rings (aim assist) or any rock surface, hang on a rope of fixed length and swing like a pendulum, pump with left / right, reel in and out. | [試玩](https://game-dna.pages.dev/site/preview/dna/grapple-swing/) |
+| **Grid movement range + path arrow** | Select a unit on a tile map to see every tile it can reach (blue, terrain-cost aware) and every tile it can strike (red). *（起手遊戲）* | [試玩](https://game-dna.pages.dev/site/preview/dna/grid-range-path/) |
+| **Hex territory war** | A turn-based territory war on a seeded hex archipelago: 2-4 fictional islands with terrain. *（起手遊戲）* | [試玩](https://game-dna.pages.dev/site/preview/dna/hex-territory-war/) |
+| **Isometric height & jump** | A 2:1 isometric tactics map where every tile has a height: units climb at most their jump, shoot farther from high ground, hit harder from above or behind. *（起手遊戲）* | [試玩](https://game-dna.pages.dev/site/preview/dna/iso-height-map/) |
+| **Level-select path reveal** | An overworld map between levels: level, secret, castle, save-hut, shop and bonus nodes joined by paths; the hero walks node to node along the paths. *（起手遊戲）* | [試玩](https://game-dna.pages.dev/site/preview/dna/level-select-map/) |
+| **Mini golf with par holes** | Top-down mini golf: drag back from the ball to aim and set the power, with a dotted preview of the first part of the real path; the ball rebounds off rails. *（起手遊戲）* | [試玩](https://game-dna.pages.dev/site/preview/dna/mini-golf/) |
+| **Platformer movement feel** | Side-view hero movement and tile collision that feels good: acceleration curves on the ground and in the air, variable jump height, coyote time. *（起手遊戲）* | [試玩](https://game-dna.pages.dev/site/preview/dna/platformer-feel/) |
+| **Procedural dungeon floors** | A turn-based dungeon crawl on seeded floors: rooms placed at random, joined by a minimum spanning tree of corridors plus a few loops, doors and arches. *（起手遊戲）* | [試玩](https://game-dna.pages.dev/site/preview/dna/dungeon-floors/) |
+| **Pseudo-3D flight ground** | Call a mount on the top-down map and the ground zooms, turns and tilts into a perspective, scanline-scaled plane with a horizon sky band. *（起手遊戲）* | [試玩](https://game-dna.pages.dev/site/preview/dna/pseudo3d-flight/) |
+| **Stealth vision cones** | Guards see through view cones clipped by walls (a ray-cast visibility polygon, the same rays that decide who is seen). | [試玩](https://game-dna.pages.dev/site/preview/dna/vision-cones/) |
 
 </details>
 
@@ -165,29 +189,9 @@ Game DNA 給 agent 三樣東西，取代猜測：
 
 </details>
 
-<a href="https://game-dna.pages.dev/site/preview/dna/vision-cones/"><img src="docs/media/og-vision-cones.jpg" width="360" alt="Stealth vision cones"></a>
-
-<details><summary><b>地圖與移動</b> Maps &amp; movement（11）</summary>
-
-| 元素 | 做什麼（英文） | 示範 |
-|---|---|---|
-| **Enemy threat range** | One key or button paints every tile any enemy could move to or strike this turn as a red tinted zone with a crisp marching outline. | [試玩](https://game-dna.pages.dev/site/preview/dna/threat-range/) |
-| **Fog of war** | On a tile map, everything outside your units' sight sinks under a slowly drifting, dithered fog with a soft one-tile edge; terrain stays faintly readable. | [試玩](https://game-dna.pages.dev/site/preview/dna/fog-of-war/) |
-| **Grappling hook & swing** | Fire a hook at iron rings (aim assist) or any rock surface, hang on a rope of fixed length and swing like a pendulum, pump with left / right, reel in and out. | [試玩](https://game-dna.pages.dev/site/preview/dna/grapple-swing/) |
-| **Grid movement range + path arrow** | Select a unit on a tile map to see every tile it can reach (blue, terrain-cost aware) and every tile it can strike (red). *（起手遊戲）* | [試玩](https://game-dna.pages.dev/site/preview/dna/grid-range-path/) |
-| **Hex territory war** | A turn-based territory war on a seeded hex archipelago: 2-4 fictional islands with terrain. *（起手遊戲）* | [試玩](https://game-dna.pages.dev/site/preview/dna/hex-territory-war/) |
-| **Isometric height & jump** | A 2:1 isometric tactics map where every tile has a height: units climb at most their jump, shoot farther from high ground, hit harder from above or behind. *（起手遊戲）* | [試玩](https://game-dna.pages.dev/site/preview/dna/iso-height-map/) |
-| **Level-select path reveal** | An overworld map between levels: level, secret, castle, save-hut, shop and bonus nodes joined by paths; the hero walks node to node along the paths. *（起手遊戲）* | [試玩](https://game-dna.pages.dev/site/preview/dna/level-select-map/) |
-| **Platformer movement feel** | Side-view hero movement and tile collision that feels good: acceleration curves on the ground and in the air, variable jump height, coyote time. *（起手遊戲）* | [試玩](https://game-dna.pages.dev/site/preview/dna/platformer-feel/) |
-| **Procedural dungeon floors** | A turn-based dungeon crawl on seeded floors: rooms placed at random, joined by a minimum spanning tree of corridors plus a few loops, doors and arches. *（起手遊戲）* | [試玩](https://game-dna.pages.dev/site/preview/dna/dungeon-floors/) |
-| **Pseudo-3D flight ground** | Call a mount on the top-down map and the ground zooms, turns and tilts into a perspective, scanline-scaled plane with a horizon sky band. *（起手遊戲）* | [試玩](https://game-dna.pages.dev/site/preview/dna/pseudo3d-flight/) |
-| **Stealth vision cones** | Guards see through view cones clipped by walls (a ray-cast visibility polygon, the same rays that decide who is seen). | [試玩](https://game-dna.pages.dev/site/preview/dna/vision-cones/) |
-
-</details>
-
 <a href="https://game-dna.pages.dev/site/preview/dna/tactics-grid-3d/"><img src="docs/media/og-tactics-grid-3d.jpg" width="360" alt="3D tactics battlefield on a heightmap grid"></a>
 
-<details><summary><b>3D 與 2.5D</b> 3D &amp; 2.5D（10）</summary>
+<details><summary><b>3D 與 2.5D</b> 3D &amp; 2.5D（11）</summary>
 
 | 元素 | 做什麼（英文） | 示範 |
 |---|---|---|
@@ -199,6 +203,7 @@ Game DNA 給 agent 三樣東西，取代猜測：
 | **Raycast dungeon** | A first-person grid dungeon crawler drawn by raycasting: one DDA ray per screen column with the perpendicular distance (no fisheye, no gaps). *（起手遊戲）* | [試玩](https://game-dna.pages.dev/site/preview/dna/raycast-dungeon/) |
 | **Sprite stacking (pseudo-3D props from pixel slices)** | Turns props (crates, barrels, trees, rocks, houses, wells, stalls, carts, a vehicle, lamps, fences) into pseudo-3D objects made of stacked pixel slices. | [試玩](https://game-dna.pages.dev/site/preview/dna/sprite-stacking/) |
 | **Third-person 3D character and camera** | A low-poly adventurer on a small 3D island seen from a smooth follow camera: camera-relative movement (keys or touch stick). *（起手遊戲）* | [試玩](https://game-dna.pages.dev/site/preview/dna/third-person-3d/) |
+| **Tilting marble maze (3D)** | A 3D board floating in the sky that the player tilts (arrow keys, drag or device tilt) while a glass marble rolls under gravity: walls bounce it. *（起手遊戲）* | [試玩](https://game-dna.pages.dev/site/preview/dna/marble-maze-3d/) |
 | **Toon outlines and cel shading for a three.js scene** | One call turns an existing three.js scene cel-shaded: every lit material becomes a toon copy with 2-4 light bands, a cool shadow tint. | [試玩](https://game-dna.pages.dev/site/preview/dna/toon-outlines-3d/) |
 | **Wave-collapse town builder (3D)** | A cosy three.js town builder on a grid: click a cell to raise it (sea, land, a house, more storeys) and wave function collapse resolves every wall, door. *（起手遊戲）* | [試玩](https://game-dna.pages.dev/site/preview/dna/wfc-town-3d/) |
 

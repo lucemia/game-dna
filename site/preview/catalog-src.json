@@ -227,6 +227,36 @@
    }
   },
   {
+   "id": "vertical-shooter",
+   "name": "Vertical scrolling shooter",
+   "description": "A vertical scrolling shooter in a fixed 360 x 640 field: the ship flies freely and fires while a key is held, three power levels from capsules, a bomb that turns every enemy bullet on screen into a coin pulled to the ship, enemy waves that fly in as formations (line, fan, swoop, column, single), a warning and a three-phase boss after the last wave, scrolling farmland, river and coast under two layers of clouds, and a HUD around the field. Enemy bullets are fired through the Bullet-pattern emitter bullet-patterns module (required, not copied). Enemies, waves and the boss are plain data; a content checker validates them, proves every pattern leaves a gap and runs the built-in autoplayer (which dodges along its movement path) on 20 seeds, so a level made by anyone can be checked in CI.",
+   "line": "A vertical scrolling shooter in a fixed 360 x 640 field: the ship flies freely and fires while a key is held, three power levels from capsules.",
+   "category": "Battle systems",
+   "kind": "system",
+   "aiArt": false,
+   "paths": {
+    "page": "site/preview/dna/vertical-shooter/",
+    "prompt": "site/preview/dna/vertical-shooter/prompt.md",
+    "module": "elements/vertical-shooter/module/vertical-shooter.js",
+    "demo": "elements/vertical-shooter/demo/index.html"
+   }
+  },
+  {
+   "id": "boss-telegraphs",
+   "name": "Boss telegraphs & phase bar",
+   "description": "A strong enemy announces every attack on the ground first: a red circle, cone or line appears, fills up over a set time and only hits whoever still stands inside when it is full. A segmented boss bar with phase notches sits at the top; crossing a notch shows a PHASE banner, gives a beat to read it, and the pattern speeds up, never below the minimum warning time. The module only decides who is inside a shape and calls the game's own hit function: the game's damage numbers never change. Attack patterns are plain JSON, and a headless checker proves every warning lasts long enough and that a dodging player survives.",
+   "line": "A strong enemy announces every attack on the ground first: a red circle, cone or line appears.",
+   "category": "Battle systems",
+   "kind": "add-on",
+   "aiArt": false,
+   "paths": {
+    "page": "site/preview/dna/boss-telegraphs/",
+    "prompt": "site/preview/dna/boss-telegraphs/prompt.md",
+    "module": "elements/boss-telegraphs/module/boss-telegraphs.js",
+    "demo": "elements/boss-telegraphs/demo/index.html"
+   }
+  },
+  {
    "id": "grid-range-path",
    "name": "Grid movement range + path arrow",
    "description": "Select a unit on a tile map to see every tile it can reach (blue, terrain-cost aware) and every tile it can strike (red); a segmented arrow follows the cursor along the cheapest path and the unit walks it tile by tile on confirm.",
@@ -389,6 +419,21 @@
     "prompt": "site/preview/dna/hex-territory-war/prompt.md",
     "module": "elements/hex-territory-war/module/hex-territory-war.js",
     "demo": "elements/hex-territory-war/demo/index.html"
+   }
+  },
+  {
+   "id": "block-push-puzzle",
+   "name": "Block-push puzzle with undo",
+   "description": "A top-down crate-pushing puzzle on a tile grid: the hero walks one tile per key (with real walk and push frames) and pushes one crate at a time onto target plates; when the last crate lands, every plate fires a light column and the wall lanterns light. Unlimited undo plays the moves backwards on screen (a cool tint, scan bands, a REWIND pill, faster while the key is held), restart is a fast rewind to the start, a move and push counter shows the fewest possible moves, and a crate that can never reach a plate is marked. Levels are text maps and tiles are data (a tile may slide: whoever enters keeps moving until blocked); a breadth-first solver proves each level solvable and finds its minimum moves, and the same rules run the game, the bot and the checks.",
+   "line": "A top-down crate-pushing puzzle on a tile grid: the hero walks one tile per key (with real walk and push frames) and pushes one crate at a time onto target…",
+   "category": "Maps & movement",
+   "kind": "system",
+   "aiArt": false,
+   "paths": {
+    "page": "site/preview/dna/block-push-puzzle/",
+    "prompt": "site/preview/dna/block-push-puzzle/prompt.md",
+    "module": "elements/block-push-puzzle/module/block-push-puzzle.js",
+    "demo": "elements/block-push-puzzle/demo/index.html"
    }
   },
   {
@@ -1097,6 +1142,21 @@
    }
   },
   {
+   "id": "mini-golf",
+   "name": "Mini golf with par holes",
+   "description": "Top-down mini golf: drag back from the ball to aim and set the power, with a dotted preview of the first part of the real path; the ball rebounds off rails, slopes push it, sand slows it, water costs a stroke, a turning windmill blocks the gap it guards and bumpers kick it back. A round of par holes with a score card. Every hole is plain JSON and obstacle types are a small registry, so new holes and obstacles are data; the physics (circle vs. segments in fixed 60 Hz frames, written in the module) is deterministic, and a shot search proves each hole can be holed within par, headless in Node. Autoplay plays through the same search; everything is drawn in code.",
+   "line": "Top-down mini golf: drag back from the ball to aim and set the power, with a dotted preview of the first part of the real path; the ball rebounds off rails.",
+   "category": "Maps & movement",
+   "kind": "system",
+   "aiArt": false,
+   "paths": {
+    "page": "site/preview/dna/mini-golf/",
+    "prompt": "site/preview/dna/mini-golf/prompt.md",
+    "module": "elements/mini-golf/module/mini-golf.js",
+    "demo": "elements/mini-golf/demo/index.html"
+   }
+  },
+  {
    "id": "dialogue-box",
    "name": "Typewriter dialogue box",
    "description": "Story text in a framed box at the bottom (or top) of the screen: each line types out letter by letter with small pauses at punctuation, a name tag sits on the speaker's side, a blinking arrow waits for Z / Enter / tap, which first finishes the page and then advances; holding fast-forwards. Long lines wrap and page at native resolution, the box moves to the top when the speaker stands under it and never covers the HUD. Lines are a plain array of {speaker, text} the designer edits; the world pauses while it is open and the game gets onEnd back.",
@@ -1619,6 +1679,21 @@
     "prompt": "site/preview/dna/wfc-town-3d/prompt.md",
     "module": "elements/wfc-town-3d/module/wfc-town-3d.js",
     "demo": "elements/wfc-town-3d/demo/index.html"
+   }
+  },
+  {
+   "id": "marble-maze-3d",
+   "name": "Tilting marble maze (3D)",
+   "description": "A 3D board floating in the sky that the player tilts (arrow keys, drag or device tilt) while a glass marble rolls under gravity: walls bounce it, it tips over hole rims and board edges and falls, respawning at the last checkpoint; gems open the goal cup; plank platforms glide across gaps and carry it. Levels are text maps plus platform data, a fixed-step deterministic physics core (sphere on a tilted plane, walls, holes, rims, platforms, no physics library) runs the game, an autoplay route and a headless level checker; the marble always touches what holds it up (the gap is measured from the drawn meshes) and the camera leans slightly with the board.",
+   "line": "A 3D board floating in the sky that the player tilts (arrow keys, drag or device tilt) while a glass marble rolls under gravity: walls bounce it.",
+   "category": "3D & 2.5D",
+   "kind": "system",
+   "aiArt": false,
+   "paths": {
+    "page": "site/preview/dna/marble-maze-3d/",
+    "prompt": "site/preview/dna/marble-maze-3d/prompt.md",
+    "module": "elements/marble-maze-3d/module/marble-maze-3d.js",
+    "demo": "elements/marble-maze-3d/demo/index.html"
    }
   }
  ]

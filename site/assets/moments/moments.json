@@ -357,6 +357,44 @@
    "h": 360
   }
  ],
+ "block-push-puzzle": [
+  {
+   "t": 1500,
+   "params": [],
+   "state": "The keeper mid-push: both hands on the crate, dust behind it.",
+   "query": "t=1500&freeze=1",
+   "img": "block-push-puzzle-A.webp",
+   "w": 640,
+   "h": 358
+  },
+  {
+   "t": 7800,
+   "params": [],
+   "state": "A stranded crate is marked red, and the hint says to press Z to undo.",
+   "query": "t=7800&freeze=1",
+   "img": "block-push-puzzle-B.webp",
+   "w": 640,
+   "h": 358
+  },
+  {
+   "t": 8650,
+   "params": [],
+   "state": "Holding undo rewinds the moves: tint, scan bands and a REWIND counter as the keeper walks back.",
+   "query": "t=8650&freeze=1",
+   "img": "block-push-puzzle-C.webp",
+   "w": 640,
+   "h": 358
+  },
+  {
+   "t": 11800,
+   "params": [],
+   "state": "All four plates lit: light columns, lanterns on, 36 moves, the fewest possible.",
+   "query": "t=11800&freeze=1",
+   "img": "block-push-puzzle-D.webp",
+   "w": 640,
+   "h": 358
+  }
+ ],
  "bloom-glow": [
   {
    "t": 1100,
@@ -396,6 +434,44 @@
    "state": "HUD unprotected: HP bars and panel borders bloom without uiRects.",
    "query": "t=900&freeze=1&ui=0&threshold=0.5",
    "img": "bloom-glow-D.webp",
+   "w": 640,
+   "h": 360
+  }
+ ],
+ "boss-telegraphs": [
+  {
+   "t": 4800,
+   "params": [],
+   "state": "Three red cones fill up from the boss while the hero waits in the gap at their apex.",
+   "query": "t=4800&freeze=1",
+   "img": "boss-telegraphs-A.webp",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "t": 13500,
+   "params": [],
+   "state": "The first phase notch is crossed: a PHASE 2 / ENRAGED banner placed clear of the boss and the hero.",
+   "query": "t=13500&freeze=1",
+   "img": "boss-telegraphs-B.webp",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "t": 29570,
+   "params": [],
+   "state": "Phase 3, faster: four star lines filling across the arena, the hero standing between them.",
+   "query": "t=29570&freeze=1",
+   "img": "boss-telegraphs-C.webp",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "t": 33750,
+   "params": [],
+   "state": "A phase-3 fan resolves: the hero, caught inside one cone, flashes white and loses a heart.",
+   "query": "t=33750&freeze=1",
+   "img": "boss-telegraphs-D.webp",
    "w": 640,
    "h": 360
   }
@@ -1875,6 +1951,44 @@
    "h": 360
   }
  ],
+ "marble-maze-3d": [
+  {
+   "t": 3000,
+   "params": [],
+   "state": "The board tilted hard toward a hole, the glass marble rolling fast.",
+   "query": "t=3000&freeze=1",
+   "img": "marble-maze-3d-A.webp",
+   "w": 544,
+   "h": 400
+  },
+  {
+   "t": 4050,
+   "params": [],
+   "state": "The marble tips over the rim and drops into the hole.",
+   "query": "t=4050&freeze=1",
+   "img": "marble-maze-3d-B.webp",
+   "w": 544,
+   "h": 400
+  },
+  {
+   "t": 16000,
+   "params": [],
+   "state": "Riding the plank platform across the gap between two floating gardens.",
+   "query": "t=16000&freeze=1",
+   "img": "marble-maze-3d-C.webp",
+   "w": 544,
+   "h": 400
+  },
+  {
+   "t": 25300,
+   "params": [],
+   "state": "Into the open goal cup: a light beam, confetti and the clock stopped.",
+   "query": "t=25300&freeze=1",
+   "img": "marble-maze-3d-D.webp",
+   "w": 544,
+   "h": 400
+  }
+ ],
  "match3-battle": [
   {
    "t": 7900,
@@ -1953,6 +2067,44 @@
    "state": "A grown tree: Whetstone at rank 2 of 3, the next rank too dear, every boon for the next run listed.",
    "query": "t=1500&freeze=1&view=tree",
    "img": "meta-progression-D.webp",
+   "w": 640,
+   "h": 360
+  }
+ ],
+ "mini-golf": [
+  {
+   "t": 1900,
+   "params": [],
+   "state": "Mill Lane, aiming: the arrow, the power ring and the dotted preview running toward the windmill.",
+   "query": "t=1900&freeze=1",
+   "img": "mini-golf-A.webp",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "t": 2500,
+   "params": [],
+   "state": "A windmill sail swings into the putt and knocks the ball aside.",
+   "query": "t=2500&freeze=1",
+   "img": "mini-golf-B.webp",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "t": 14500,
+   "params": [],
+   "state": "Lily Pond: the ball drops into the water with droplets and rings (a penalty stroke).",
+   "query": "t=14500&freeze=1",
+   "img": "mini-golf-C.webp",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "t": 30900,
+   "params": [],
+   "state": "The score card after Bunker Run, its row just filled in.",
+   "query": "t=30900&freeze=1",
+   "img": "mini-golf-D.webp",
    "w": 640,
    "h": 360
   }
@@ -4117,6 +4269,44 @@
    "img": "verlet-cloth-D.webp",
    "w": 640,
    "h": 280
+  }
+ ],
+ "vertical-shooter": [
+  {
+   "t": 7400,
+   "params": [],
+   "state": "Six hornets swoop down in a U from the left, firing aimed triple shots at the ship.",
+   "query": "t=7400&freeze=1",
+   "img": "vertical-shooter-A.webp",
+   "w": 475,
+   "h": 400
+  },
+  {
+   "t": 11600,
+   "params": [],
+   "state": "Seven darts open into a fan; the ship answers with power-2 spread bolts, a supply pod drifting in.",
+   "query": "t=11600&freeze=1",
+   "img": "vertical-shooter-B.webp",
+   "w": 475,
+   "h": 400
+  },
+  {
+   "t": 60500,
+   "params": [],
+   "state": "Stormkeel, phase 1, over the coast: a fan and a ring of bullets, the boss bar, three turrets aimed at the ship.",
+   "query": "t=60500&freeze=1",
+   "img": "vertical-shooter-C.webp",
+   "w": 475,
+   "h": 400
+  },
+  {
+   "t": 65250,
+   "params": [],
+   "state": "The bomb: a shock ring around the ship and every enemy bullet on screen turned into a gold coin.",
+   "query": "t=65250&freeze=1",
+   "img": "vertical-shooter-D.webp",
+   "w": 475,
+   "h": 400
   }
  ],
  "vision-cones": [

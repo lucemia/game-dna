@@ -79,12 +79,14 @@ const RELEASE = {
   M17: ['on-map-skirmish', 'npc-generator'],
   M18: ['tilt-shift', 'radial-slowmo', 'meta-progression', 'light-shafts'],
   M19: ['hex-territory-war'],
+  M20: ['vertical-shooter', 'mini-golf', 'block-push-puzzle', 'marble-maze-3d', 'boss-telegraphs'],
   M16: ['chip-music', 'beat-judge', 'adaptive-music', 'paper-doll', 'talking-portraits', 'sprite-stacking', 'belt-depth', 'raycast-dungeon'],
   M10: ['modern-particles', 'ribbon-trails', 'toasts', 'bark-bubbles', 'screen-distortion', 'squad-formation', 'tactic-rules', 'stamina-rest', 'squad-clash', 'normal-maps', 'normal-lighting', 'run-map', 'card-art', 'card-battle', 'cutout-characters']   // L-10 joined M10 later the same day (own What's new entry)
 };
 const STYLE_RELEASE = { 'painted-impasto': 'M10', 'glass-ui': 'M10' };   // styles added after M7 that carry a "New" mark
 const STYLE_GEN = { 'painted-impasto': true };   // styles whose look ships generated bitmaps (an L-00-locked pack)
 const CHANGELOG = [   // short, dated entries for the top of the home page (newest first); [release, date, text, label shown instead of the release]
+  ['M20', '2026-12-02', 'Four new systems, each with its own starter game and its levels as plain data with a checker: a vertical scrolling shooter (enemy waves in formations, three power levels, a bomb that turns enemy bullets into coins, a three-phase boss), mini golf with nine par holes that a shot search proves can be holed within par, a block-push puzzle with unlimited undo played back as a rewind and a solver for every vault, and a tilting 3D marble maze with holes, gems, checkpoints and moving platforms. Plus one add-on for any game with a boss: attacks announced by red circles, cones and lines on the ground that fill up before they hit, and a segmented boss bar whose phase notches bring a PHASE banner and faster patterns.'],
   ['M19', '2026-12-02', 'New element B-17 hex territory war, a system with its own starter game, The Tidebreak Isles: a turn-based war over a seeded archipelago of hex regions shared by rival houses. Reinforcements land on your frontline, attacks go to a neighbouring region or across a sea route and are fought in rounds with a terrain defender edge, and every battle plays back as an arc, counts ticking down and a capture flash. Pan, zoom and pinch, a phone layout and autoplay.', 'B-17'],
   ['M18', '2026-11-28', 'Four elements: a tilt-shift miniature that keeps one band of the picture sharp and blurs the rest so a top-down level reads as a tabletop model, screen-space light shafts that stream from a sun, a window or a glowing creature past whatever stands in front of it, a radial menu that opens around the hero in slow motion while the world dims, and a meta-progression hall between roguelite runs with a permanent unlock tree, a run-end summary and boons handed to the next run.'],
   ['M17', '2026-11-26', 'New element D-03 NPC generator: seeded townsfolk hand-pixelled from parts (body, skin, hair, clothes, hats, glasses, beards) with a four-direction walk, a name and a trade; they wander round the walls and props, turn to face you when you talk, and what they say opens a dialogue panel with their own pixel portrait.', 'D-03'],
@@ -200,6 +202,17 @@ const STATUS = {
   // M17: hand-written from elements/npc-generator/checks/cold-v2/summary.json (v2.0.0) and summary-v201.json (v2.0.1)
   'npc-generator': { cold: [['Module v2.0.0 into unseen top-down and HD top-down games', '3/6; top-down 3/3, HD top-down 0/3: a module bug, not the integrations (all six wired it in correctly; on a canvas scaled by 1.5 the talk panel was laid out at the art scale but drawn at the rounded device scale, so it ran 15 px past the bottom edge)', 'solH'], ['Shipped module v2.0.1 (the panel laid out at the size it is drawn) into the HD top-down game, 3 runs', '3/3 integrated', 'solH']],
     coldNote: 'Version 2 replaced the first design (a name card floating in the world, which never passed review) with a dialogue panel and a portrait; the review rounds of both designs are listed. The top-down game draws at scale 1, where v2.0.1 lays out exactly as v2.0.0, so its 3/3 carries over.', issues: [] },
+  // M20: hand-written from elements/<id>/checks/cold/summary.json (2026-12-02, all sol-high)
+  'vertical-shooter': { cold: [['Its starter game + a task (a new enemy type and a new wave that uses it), shipped v1.0.0', '3/3 integrated', 'solH'], ['Its starter game + C-11 damage pop, shipped v1.0.0', '3/3 integrated', 'solH']],
+    coldNote: 'Every task run spawned the new enemy and cleared the new wave, in autoplay and by hand. In all six runs no wave named an enemy that does not exist, no enemy popped in on screen, and autoplay won the stage as in the starter.', issues: [] },
+  'mini-golf': { cold: [['Its starter game + a task (a new obstacle type and a tenth hole that uses it), shipped v1.0.0', '3/3 integrated', 'solH'], ['Its starter game + E-02 hit sparks, shipped v1.0.0', '3/3 integrated', 'solH']],
+    coldNote: 'Every new hole was played and holed in autoplay and by hand, the shot search proved it can be holed within par, and the score card gained its row. In all six runs every live shot ended where the pure physics says it would, and no ball passed through a wall.', issues: [] },
+  'block-push-puzzle': { cold: [['Its starter game + a task (an ice tile and a ninth vault), shipped v1.0.0', '3/3 integrated', 'solH'], ['Its starter game + C-10 springy UI, shipped v1.0.0', '3/3 integrated', 'solH']],
+    coldNote: 'Every task run added both: the solver proved each new vault solvable (20 to 34 moves at the fewest), it was solved in play, and crates slid on the ice. In all six runs every move followed the rules, every undo restored the exact earlier state and played as a rewind, and the move counter never drifted.', issues: [] },
+  'marble-maze-3d': { cold: [['Its starter game + a task (a new garden with a moving platform), shipped v1.0.0', '3/3 integrated', 'solH'], ['Its starter game + C-14 toasts, shipped v1.0.0', '3/3 integrated', 'solH']],
+    coldNote: 'Every new garden passed the level checker, needed its platform, and was finished by autoplay riding it. In all six runs the marble never hovered over or sank into the board (gap 0 mm) and never entered a wall; the toasts never covered the HUD.', issues: [] },
+  'boss-telegraphs': { cold: [['Shipped module v1.0.0 into unseen HD top-down and HD side-scrolling games, each with its own boss', '6/6 integrated', 'solH']],
+    coldNote: 'In every run the boss attacks were announced and filled for at least the minimum time before they hit, only a hero standing inside a shape was hit, every hit went through the game\'s own damage, and the phase bar followed the boss HP. Autoplay still beat the boss in all six.', issues: [] },
   // M19: hand-written from elements/hex-territory-war/checks/cold/summary.json (2026-12-01, sol-high); the playback add-on of the
   // second combo is unreleased: no id, name or link here
   'hex-territory-war': { cold: [['Its starter game + a task (a new terrain with a bigger defender edge and a new faction), shipped v1.0.0', '3/3 integrated', 'solH'], ['Its starter game + a playback add-on (unreleased), shipped v1.0.0', '3/3 integrated', 'solH']],
@@ -296,6 +309,8 @@ const FOCAL = {   // [x, y] or [x, y, scale]: scale 1 keeps a whole game window 
 };
 
 // ---------------------------------------------------------------- load elements
+// site category when it differs from the code letter (M20: G-12 mini golf is listed under Maps & movement, per BUILD-M20.md)
+const FAMILY_OVERRIDE = { 'mini-golf': 'B' };
 const frames = exists(path.join(SITE, 'assets/frames/frames.json')) ? JSON.parse(read(path.join(SITE, 'assets/frames/frames.json'))) : {};
 // A-D moments (tools/site-frames.py --moments): timed acceptance moments from element.md, else review screenshots without a time
 const HERO_LOOPS = exists(path.join(SITE, 'assets/hero/hero.json')) ? JSON.parse(read(path.join(SITE, 'assets/hero/hero.json'))) : {};
@@ -414,7 +429,7 @@ for (const id of ids) {
   const modSrc = mod.file && exists(path.join(dir, mod.file)) ? fs.readFileSync(path.join(dir, mod.file)) : null;
   const starterRel = json.kind === 'system' && json.starter ? json.starter : null;
   const starterReadme = starterRel ? path.posix.join(path.posix.dirname(starterRel), 'README.md') : null;
-  const fam = json.code[0];
+  const fam = FAMILY_OVERRIDE[id] || json.code[0];
   const fr = frames[id] || null;
   // asset-pack elements (FORMAT v1.6, L family): manifest files shipped as the sample pack
   let pack = null;
@@ -728,6 +743,11 @@ const PITCH = {   // the one-sentence template: 'Add <element> to <your game>: <
   'minimap': "a corner map that fills in as you explore, with an arrow, markers and a full-map view",
   'physics-debris': "crates, barrels and rocks that shatter into pieces that tumble, bounce off walls and settle",
   'grapple-swing': "a hook you fire at rings and rock, swing from with real momentum, and wrap around corners",
+  'boss-telegraphs': "red circles, cones and lines fill up on the ground before a boss attack lands, with a phase bar and banners",
+  'vertical-shooter': "enemy waves fly in as formations, power up to three levels, and a bomb turns every bullet on screen into coins",
+  'mini-golf': "a round of par holes with rails, slopes, sand, water and a windmill, every hole proven holeable within par",
+  'block-push-puzzle': "push crates onto plates, undo any move with a visible rewind, and every vault proven solvable",
+  'marble-maze-3d': "tilt a floating 3D board and roll a glass marble past holes and onto moving platforms into the goal cup",
   'hex-territory-war': "a turn-based war over a seeded hex archipelago: reinforce your frontline, attack across borders and sea routes, capture regions",
   'tilt-shift': "one band stays sharp while the rest blurs, so the level reads as a tabletop model",
   'radial-slowmo': "hold a key and a ring of weapons and items opens around the hero while the world slows down",
@@ -1314,7 +1334,16 @@ if (process.argv.includes('--verify')) {
     { ids: ['farming-plots', 'toasts'], params: [], starter: true },
     // M19: the B-17 starter alone and + C-11 damage pop
     { ids: ['hex-territory-war'], params: [], starter: true },
-    { ids: ['hex-territory-war', 'damage-pop'], params: [], starter: true }
+    { ids: ['hex-territory-war', 'damage-pop'], params: [], starter: true },
+    // M20: the four new starters alone and + the add-on each was cold-tested with
+    { ids: ['vertical-shooter'], params: [], starter: true },
+    { ids: ['vertical-shooter', 'damage-pop'], params: [], starter: true },
+    { ids: ['mini-golf'], params: [], starter: true },
+    { ids: ['mini-golf', 'hit-sparks'], params: [], starter: true },
+    { ids: ['block-push-puzzle'], params: [], starter: true },
+    { ids: ['block-push-puzzle', 'springy-ui'], params: [], starter: true },
+    { ids: ['marble-maze-3d'], params: [], starter: true },
+    { ids: ['marble-maze-3d', 'toasts'], params: [], starter: true }
   ];
   let bad = 0, n = 0;
   for (const c of cases) {
