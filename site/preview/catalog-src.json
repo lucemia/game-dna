@@ -257,6 +257,36 @@
    }
   },
   {
+   "id": "rank-positions",
+   "name": "Rank positions & skill reach",
+   "description": "Each side of a turn battle stands in one line of ranks 1 to 4, rank 1 at the front. Every skill says which ranks it can be used from and which ranks it reaches, shown as two rows of pips; a skill used from the wrong rank is greyed out and only targets in reach light up. Shoves, hooks, lunges and swaps slide fighters past each other, and when one falls the line closes up or the remains hold the rank. The game keeps its own damage and hit rules: the module only decides who may act, whom they may hit and where everyone stands. Skill rank sets are plain data with a headless checker.",
+   "line": "Each side of a turn battle stands in one line of ranks 1 to 4, rank 1 at the front.",
+   "category": "Battle systems",
+   "kind": "add-on",
+   "aiArt": true,
+   "paths": {
+    "page": "site/preview/dna/rank-positions/",
+    "prompt": "site/preview/dna/rank-positions/prompt.md",
+    "module": "elements/rank-positions/module/rank-positions.js",
+    "demo": "elements/rank-positions/demo/index.html"
+   }
+  },
+  {
+   "id": "expedition-crawl",
+   "name": "Gothic expedition crawl",
+   "description": "A party of four walks right through candle-lit corridors and rooms of a small seeded room graph: choose a path on the map, scout ahead, turn back; ambushes, traps and curios wait in the passages; a fight starts in place as a side-view turn battle in speed order where every skill is rank-limited through the Rank positions & skill reach rank-positions module (greyed skills, legal targets only, push, pull, swap, corpses that hold a rank). Torches, food and keys are bought before leaving; the light drains as you walk and darker means more surprise and more loot; hunger when the food runs out. Classes, skills, enemies, encounter packs, curios, traps and room events are plain data; a headless checker validates them and plays the built-in autoplayer on 20 seeds (win rate and flawless rate in a band, every action legal, ranks always a permutation).",
+   "line": "A party of four walks right through candle-lit corridors and rooms of a small seeded room graph: choose a path on the map, scout ahead, turn back; ambushes.",
+   "category": "Battle systems",
+   "kind": "system",
+   "aiArt": false,
+   "paths": {
+    "page": "site/preview/dna/expedition-crawl/",
+    "prompt": "site/preview/dna/expedition-crawl/prompt.md",
+    "module": "elements/expedition-crawl/module/expedition-crawl.js",
+    "demo": "elements/expedition-crawl/demo/index.html"
+   }
+  },
+  {
    "id": "grid-range-path",
    "name": "Grid movement range + path arrow",
    "description": "Select a unit on a tile map to see every tile it can reach (blue, terrain-cost aware) and every tile it can strike (red); a segmented arrow follows the cursor along the cheapest path and the unit walks it tile by tile on confirm.",
@@ -1424,6 +1454,21 @@
     "prompt": "site/preview/dna/screen-distortion/prompt.md",
     "module": "elements/screen-distortion/module/screen-distortion.js",
     "demo": "elements/screen-distortion/demo/index.html"
+   }
+  },
+  {
+   "id": "torch-meter",
+   "name": "Torchlight risk meter",
+   "description": "The party's light runs from 100 down to 0 while it walks and comes back when a torch is lit. The light falls through tiers: each darker tier draws a darker screen with a smaller pool of light around the torch and reports bigger multipliers for loot, enemy first strikes and enemy crits, so pressing on in the dark is a choice between risk and reward. The module only reports the tier's multipliers; the game applies them with its own numbers and its own dice. A meter shows the torch, the tier and the multipliers; the HUD is never darkened. The tiers are plain data with a headless checker that proves darkness and every multiplier rise tier by tier. Canvas 2D, no WebGL.",
+   "line": "The party's light runs from 100 down to 0 while it walks and comes back when a torch is lit.",
+   "category": "Light & post-processing",
+   "kind": "add-on",
+   "aiArt": true,
+   "paths": {
+    "page": "site/preview/dna/torch-meter/",
+    "prompt": "site/preview/dna/torch-meter/prompt.md",
+    "module": "elements/torch-meter/module/torch-meter.js",
+    "demo": "elements/torch-meter/demo/index.html"
    }
   },
   {

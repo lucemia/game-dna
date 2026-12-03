@@ -50,7 +50,9 @@ export default {
     builtins: { numbers: 'the starter draws no damage numbers (nothing to turn off); keep `GAME.flags.builtinFlash` and `builtinShake` unless the addon flashes or shakes itself' },
     keep: '`?auto=1`, `?t=<ms>&freeze=1`, `?seed=`, `?speed=`, keys P (autoplay), Z (fire, start), X (bomb), Shift (focus), Esc (pause), arrows / WASD through `GAME.held`, drag to fly and the touch bomb button',
     traceFrom: 'the hit site (`onHit` during an autoplay run: one bolt on a dart, one bolt on the boss)',
-    autoCheck: '`?auto=1` still plays seed 7 to STAGE CLEAR'
+    autoCheck: '`?auto=1` still plays seed 7 to STAGE CLEAR',
+    // the shooter kit (+ C-11 damage-pop + E-02 hit-sparks, combos/starter-vertical-shooter+damage-pop+hit-sparks, cold 3/3 with this rule; without it hit-stop on every bolt doubled the run)
+    comboRules: [{ when: ['damage-pop', 'hit-sparks'], text: '**Hit-stop only on kills:** this is a shooter whose bolts hit 12-14 times a second, so a freeze on every hit doubles the length of a run. Both addons ask for hit-stop (`onHitStop(ms)` in damage-pop and hit-sparks): forward a request to `GAME.hitStopMs(ms)` only while handling a hit that killed its target (`ev.killed`, including the boss\'s last hit) or is a critical; ignore every other request. Ordinary hits still get their sparks and numbers, with no freeze. Keep at most one shake source per hit (see Common mistakes). Check: with `?auto=1` a full run takes about as long as the original starter (within 10%).' }]
   },
   offers: {
     'hit-site': 'Every HP change of the stage goes through `onHit(ev)` on its frame: `{kind, target, enemy, source, amount, hpBefore, hpAfter, killed, x, y (field px), boss}`.',

@@ -74,7 +74,7 @@ All of them, by category. Click **play** for the element's page with its live de
 
 <a href="https://game-dna.pages.dev/site/preview/dna/horde-survival/"><img src="docs/media/og-horde-survival.jpg" width="360" alt="Horde survival auto-attacker"></a>
 
-<details><summary><b>Battle systems</b> (17)</summary>
+<details><summary><b>Battle systems</b> (19)</summary>
 
 | Element | What it does | Demo |
 |---|---|---|
@@ -86,10 +86,12 @@ All of them, by category. Click **play** for the element's page with its live de
 | **Combat forecast window** | Before an attack is confirmed, a two-sided window shows what will happen: both units' HP now and after, damage, hit and critical chances. | [play](https://game-dna.pages.dev/site/preview/dna/combat-forecast/) |
 | **Conditional tactic rules** ✦ | Every unit decides with an ordered list of rules, "condition → action (target)": ally HP under a threshold, a flying or armoured foe, a back-row target. | [play](https://game-dna.pages.dev/site/preview/dna/tactic-rules/) |
 | **Four-move menu battle with type matchups** | Turn-based creature battle, one on one (or two on two): each creature has up to four moves with uses left and a type; a type chart doubles. *(starter game)* | [play](https://game-dna.pages.dev/site/preview/dna/four-move-battle/) |
+| **Gothic expedition crawl** | A party of four walks right through candle-lit corridors and rooms of a small seeded room graph: choose a path on the map, scout ahead, turn back; ambushes. *(starter game)* | [play](https://game-dna.pages.dev/site/preview/dna/expedition-crawl/) |
 | **Horde survival auto-attacker** ✦ | The hero only walks (keys, WASD or a touch stick); weapons fire by themselves on timers: orbiting blades, a bolt at the nearest foe. *(starter game)* | [play](https://game-dna.pages.dev/site/preview/dna/horde-survival/) |
 | **Match-3 battle board** ✦ | A puzzle battle on an 8 x 8 gem board: swap two neighbours to line up 3 or more; matches clear, gems fall and cascades chain (each step worth more). *(starter game)* | [play](https://game-dna.pages.dev/site/preview/dna/match3-battle/) |
 | **Motion-input special moves** | Reads the stick and buttons once per fixed step into a short input buffer and recognises special-move motions written relative to the way the hero faces. | [play](https://game-dna.pages.dev/site/preview/dna/motion-inputs/) |
 | **On-map skirmish exchange** | The attack exchange plays on the map itself instead of cutting to a side-view scene (the alternative to Side-view clash cut-in clash-cutin). | [play](https://game-dna.pages.dev/site/preview/dna/on-map-skirmish/) |
+| **Rank positions & skill reach** ✦ | Each side of a turn battle stands in one line of ranks 1 to 4, rank 1 at the front. | [play](https://game-dna.pages.dev/site/preview/dna/rank-positions/) |
 | **Real-time sword combat** | Top-down real-time melee on the map: a 4- or 8-way sword swing with anticipation, active and recovery frames and a sweeping arc hitbox. *(starter game)* | [play](https://game-dna.pages.dev/site/preview/dna/sword-combat/) |
 | **Side-view clash cut-in** | When a turn or tactics battle confirms an attack, the game cuts to a staged side-view scene. | [play](https://game-dna.pages.dev/site/preview/dna/clash-cutin/) |
 | **Squad formation grid** | Each side fights as squads on a 2x3 grid: a front row that faces the enemy and a back row behind it. | [play](https://game-dna.pages.dev/site/preview/dna/squad-formation/) |
@@ -223,7 +225,7 @@ All of them, by category. Click **play** for the element's page with its live de
 
 <a href="https://game-dna.pages.dev/site/preview/dna/dynamic-lights/"><img src="docs/media/og-dynamic-lights.jpg" width="360" alt="Dynamic 2D lights &amp; soft shadows"></a>
 
-<details><summary><b>Light &amp; post-processing</b> (7)</summary>
+<details><summary><b>Light &amp; post-processing</b> (8)</summary>
 
 | Element | What it does | Demo |
 |---|---|---|
@@ -234,6 +236,7 @@ All of them, by category. Click **play** for the element's page with its live de
 | **Screen-space distortion** ✦ | The finished picture bends like hot air, water and lenses: heat haze rising over fires, a slow wobble under water. | [play](https://game-dna.pages.dev/site/preview/dna/screen-distortion/) |
 | **Screen-space light shafts** ✦ | God rays: the bright, unoccluded parts of the frame near a light (sun, window, lamp, glowing creature) are blurred radially toward it, so trees. | [play](https://game-dna.pages.dev/site/preview/dna/light-shafts/) |
 | **Tilt-shift miniature** | A horizontal band of the finished picture stays pixel-exact while the blur grows smoothly above and below it, colours lift a little. | [play](https://game-dna.pages.dev/site/preview/dna/tilt-shift/) |
+| **Torchlight risk meter** ✦ | The party's light runs from 100 down to 0 while it walks and comes back when a torch is lit. | [play](https://game-dna.pages.dev/site/preview/dna/torch-meter/) |
 
 </details>
 

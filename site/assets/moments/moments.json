@@ -1213,6 +1213,48 @@
    "h": 360
   }
  ],
+ "expedition-crawl": [
+  {
+   "t": 4500,
+   "params": [],
+   "state": "A wayside lantern in the corridor: search it or leave it, the room map and the torchlight below.",
+   "query": "t=4500&freeze=1",
+   "img": "expedition-crawl-A.webp",
+   "w": 615,
+   "h": 400
+  },
+  {
+   "t": 2700,
+   "params": [
+    "start=battle"
+   ],
+   "state": "Isolde's turn at rank 2: Lunge is greyed (wrong rank), the legal targets carry chevrons.",
+   "query": "t=2700&freeze=1&start=battle",
+   "img": "expedition-crawl-B.webp",
+   "w": 615,
+   "h": 400
+  },
+  {
+   "t": 5250,
+   "params": [
+    "start=boss"
+   ],
+   "state": "The Stone Colossus raises both fists for a Ground Slam on the party in the sunken nave.",
+   "query": "t=5250&freeze=1&start=boss",
+   "img": "expedition-crawl-C.webp",
+   "w": 615,
+   "h": 400
+  },
+  {
+   "t": 14200,
+   "params": [],
+   "state": "Scouting at a room end: the passages ahead are revealed and the party chooses a path.",
+   "query": "t=14200&freeze=1",
+   "img": "expedition-crawl-D.webp",
+   "w": 615,
+   "h": 400
+  }
+ ],
  "expressive-portraits": [
   {
    "t": 1000,
@@ -2993,6 +3035,46 @@
    "h": 360
   }
  ],
+ "rank-positions": [
+  {
+   "t": 2000,
+   "params": [],
+   "state": "Blade aims Shield Bash from rank 1: only enemy ranks 1 and 2 light up, and the pips show use 1-2, hits 1-2.",
+   "query": "t=2000&freeze=1",
+   "img": "rank-positions-A.webp",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "t": 2560,
+   "params": [],
+   "state": "The bash lands: the Bone Ghoul is pushed from rank 1 to rank 2 (red arrow) and the Cultist steps forward.",
+   "query": "t=2560&freeze=1",
+   "img": "rank-positions-B.webp",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "t": 8420,
+   "params": [],
+   "state": "The Grave Wolf pounces from rank 4 to rank 2; the foes in between step back around it.",
+   "query": "t=8420&freeze=1",
+   "img": "rank-positions-C.webp",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "t": 20900,
+   "params": [
+    "fallen=corpse"
+   ],
+   "state": "Corpse mode: remains hold ranks 1 and 4, so the Wolf's Bite still reaches only party ranks 1 and 2.",
+   "query": "t=20900&freeze=1&fallen=corpse",
+   "img": "rank-positions-D.webp",
+   "w": 640,
+   "h": 360
+  }
+ ],
  "raycast-dungeon": [
   {
    "t": 20645,
@@ -4060,6 +4142,44 @@
    "img": "toon-outlines-3d-D.webp",
    "w": 640,
    "h": 360
+  }
+ ],
+ "torch-meter": [
+  {
+   "t": 17250,
+   "params": [],
+   "state": "Dim (43 %): a lurker is spotted in time and the sword hero strikes first.",
+   "query": "t=17250&freeze=1",
+   "img": "torch-meter-A.webp",
+   "w": 640,
+   "h": 359
+  },
+  {
+   "t": 26800,
+   "params": [],
+   "state": "Gloom (15 %): an ambush, first strike 50 %, and a crit of 14 on the lead hero.",
+   "query": "t=26800&freeze=1",
+   "img": "torch-meter-B.webp",
+   "w": 640,
+   "h": 359
+  },
+  {
+   "t": 33500,
+   "params": [],
+   "state": "Dark (0 %): a small pool of light, eyes in the dark, and a chest that pays loot x1.75.",
+   "query": "t=33500&freeze=1",
+   "img": "torch-meter-C.webp",
+   "w": 640,
+   "h": 359
+  },
+  {
+   "t": 37700,
+   "params": [],
+   "state": "A fresh torch: the light floods back to Lit (60 %) and the multipliers drop.",
+   "query": "t=37700&freeze=1",
+   "img": "torch-meter-D.webp",
+   "w": 640,
+   "h": 359
   }
  ],
  "touch-controls": [

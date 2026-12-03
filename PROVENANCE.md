@@ -2,7 +2,7 @@
 
 Most art in Game DNA is drawn in code. Some demo art was made with an AI image generator: OpenAI image generation, used through Codex. The game code, the pixel art drawn in code and the prompts are our own. Pages whose demo shows AI pictures are marked with ✦ AI art. The element modules never call an image generator.
 
-## Elements whose demo shows AI-generated pictures (37)
+## Elements whose demo shows AI-generated pictures (39)
 
 - Art-direction lock (`art-direction-lock`)
 - World-space bark bubbles (`bark-bubbles`)
@@ -29,6 +29,7 @@ Most art in Game DNA is drawn in code. Some demo art was made with an AI image g
 - Portrait set with expressions (`painted-portraits`)
 - UI frames & icon sheet (`painted-ui`)
 - Physics debris & breakables (`physics-debris`)
+- Rank positions & skill reach (`rank-positions`)
 - Ribbon trails (`ribbon-trails`)
 - Branching run map (`run-map`)
 - Screen-space distortion (`screen-distortion`)
@@ -38,6 +39,7 @@ Most art in Game DNA is drawn in code. Some demo art was made with an AI image g
 - Conditional tactic rules (`tactic-rules`)
 - Time rewind (`time-rewind`)
 - Toasts & unlock pop-ups (`toasts`)
+- Torchlight risk meter (`torch-meter`)
 - Upgrade draft (pick 1 of 3) (`upgrade-draft`)
 - Verlet rope & cloth (`verlet-cloth`)
 - Spring water surface and splashes (`water-surface`)
@@ -57,6 +59,7 @@ Demos that draw these heroes:
 - Draining HP bar (`draining-hp-bar`)
 - Modern particle system (`modern-particles`)
 - Painted parallax layers (`painted-parallax`)
+- Rank positions & skill reach (`rank-positions`)
 - Ribbon trails (`ribbon-trails`)
 - Branching run map (`run-map`)
 - Screen-space distortion (`screen-distortion`)
@@ -64,6 +67,7 @@ Demos that draw these heroes:
 - Conditional tactic rules (`tactic-rules`)
 - Time rewind (`time-rewind`)
 - Toasts & unlock pop-ups (`toasts`)
+- Torchlight risk meter (`torch-meter`)
 - Upgrade draft (pick 1 of 3) (`upgrade-draft`)
 - Verlet rope & cloth (`verlet-cloth`)
 
@@ -89,6 +93,7 @@ The painted sprites, props and backgrounds in the shared demo kit are AI-generat
 - Normal-mapped sprite lighting (`normal-lighting`)
 - Painted parallax layers (`painted-parallax`)
 - Physics debris & breakables (`physics-debris`)
+- Rank positions & skill reach (`rank-positions`)
 - Ribbon trails (`ribbon-trails`)
 - Branching run map (`run-map`)
 - Screen-space distortion (`screen-distortion`)
@@ -97,6 +102,7 @@ The painted sprites, props and backgrounds in the shared demo kit are AI-generat
 - Conditional tactic rules (`tactic-rules`)
 - Time rewind (`time-rewind`)
 - Toasts & unlock pop-ups (`toasts`)
+- Torchlight risk meter (`torch-meter`)
 - Upgrade draft (pick 1 of 3) (`upgrade-draft`)
 - Verlet rope & cloth (`verlet-cloth`)
 - Spring water surface and splashes (`water-surface`)

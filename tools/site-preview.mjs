@@ -25,7 +25,7 @@ const HERO_IDS = ['damage-pop', 'card-battle', 'grapple-swing', 'kart-racer-3d',
 const FEATURED = ['damage-pop', 'card-battle', 'grapple-swing', 'kart-racer-3d', 'tower-defense', 'billboard-sprites-3d', 'tactics-grid-3d', 'modern-particles', 'loot-beams', 'horde-survival', 'bullet-patterns', 'dynamic-lights',
   'bloom-glow', 'weather-particles', 'verlet-cloth', 'physics-debris', 'water-surface', 'ribbon-trails', 'timing-bar', 'dialogue-box', 'grid-range-path', 'battle-transition', 'wfc-town-3d', 'match3-battle',
   'on-map-skirmish'];   // M17
-const KITS = ['modern-lighting-kit', 'roguelite-run-kit', 'party-battle-kit', 'tactics-map-kit'];
+const KITS = ['modern-lighting-kit', 'roguelite-run-kit', 'party-battle-kit', 'tactics-map-kit', 'gothic-crawl-kit', 'shooter-kit'];   // M21: the two starter kits added
 // per showcase element: small tested baskets shown under "Works well with" (each is a --verify case or a cold-tested pairing)
 const TRY_WITH = {
   'damage-pop': [

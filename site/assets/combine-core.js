@@ -278,7 +278,10 @@
       var builtins = addons.map(function (e) { return e.hint && e.hint.addon && e.hint.addon.builtin; }).filter(function (b) { return b && SH.builtins && SH.builtins[b]; });
       L.push("3. **Turn off the starter's built-in equivalent** of each addon" + (builtins.length ? ': ' + builtins.map(function (b) { return SH.builtins[b]; }).join('; ') : ' (check its README flags)') + '; otherwise both draw.');
       L.push('4. **Keep everything working:** ' + (SH.keep || 'autoplay, URL parameters and shortcuts') + '. Addons advance only in the `update` hook (never on real time)' + (SH.freezeLimit ? '' : ', so `?t=` fast-forward shows them') + '; consume no game key.' + (SH.freezeLimit ? ' ' + SH.freezeLimit + '.' : ''));
-      L.push('5. Keep the native resolution' + (elements.some(function (e) { return e.id === 'pixel-scaler'; }) ? ' (screen scaling is set by the pixel scaler addon)' : ' and integer scaling') + '; anything new you draw or name is original (no real game, character, place or brand names).', '');
+      L.push('5. Keep the native resolution' + (elements.some(function (e) { return e.id === 'pixel-scaler'; }) ? ' (screen scaling is set by the pixel scaler addon)' : ' and integer scaling') + '; anything new you draw or name is original (no real game, character, place or brand names).');
+      var ruleN = 6;   // starter.comboRules: extra numbered rules for one addon mix (as tools/combine.mjs)
+      (SH.comboRules || []).forEach(function (r) { if ((r.when || []).every(function (id) { return addons.some(function (e) { return e.id === id; }); })) L.push((ruleN++) + '. ' + r.text); });
+      L.push('');
       var checks = [], selfs = [];
       addons.forEach(function (e) {
         var A = (e.hint && e.hint.addon) || {}, W = (A.with && A.with[sys.id]) || {};

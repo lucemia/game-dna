@@ -344,7 +344,11 @@ function writeStarterCombo() {
   const builtins = addons.map(e => e.hint && e.hint.addon && e.hint.addon.builtin).filter(b => b && SH.builtins && SH.builtins[b]);
   L.push(`3. **Turn off the starter's built-in equivalent** of each addon${builtins.length ? ': ' + builtins.map(b => SH.builtins[b]).join('; ') : ' (check its README flags)'}; otherwise both draw.`);
   L.push(`4. **Keep everything working:** ${SH.keep || 'autoplay, URL parameters and shortcuts'}. Addons advance only in the \`update\` hook (never on real time)${SH.freezeLimit ? '' : ', so \`?t=\` fast-forward shows them'}; consume no game key.${SH.freezeLimit ? ' ' + SH.freezeLimit + '.' : ''}`);
-  L.push(`5. Keep the native resolution${elements.some(e => e.id === 'pixel-scaler') ? ' (screen scaling is set by the pixel scaler addon)' : ' and integer scaling'}; anything new you draw or name is original (no real game, character, place or brand names).`, '');
+  L.push(`5. Keep the native resolution${elements.some(e => e.id === 'pixel-scaler') ? ' (screen scaling is set by the pixel scaler addon)' : ' and integer scaling'}; anything new you draw or name is original (no real game, character, place or brand names).`);
+  // starter.comboRules: [{when: [addon ids], text}]: extra numbered rules for one addon mix (cold-tested kits, e.g. the shooter kit's hit-stop rule)
+  let ruleN = 6;
+  for (const r of SH.comboRules || []) if ((r.when || []).every(id => addons.some(e => e.id === id))) L.push(`${ruleN++}. ${r.text}`);
+  L.push('');
   const checks = [], selfs = [];
   for (const e of addons) {
     const A = (e.hint && e.hint.addon) || {}, W = (A.with && A.with[sys.id]) || {};
