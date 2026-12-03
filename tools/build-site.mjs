@@ -43,7 +43,8 @@ const FAMILIES = {
   J: { name: 'Light & post-processing', blurb: 'Real-time lights, glow and colour grading on top of a 2D game.' },
   K: { name: '2.5D, 3D & camera', blurb: 'A camera that frames the action: lead, zoom, shake and arena locks.' },
   L: { name: 'Generated art', blurb: 'Bitmap art generated once at build time in one locked style, with a sample pack.' },
-  N: { name: '3D', blurb: 'Real 3D scenes on three.js: a third-person character and camera, painted billboard characters, a 3D tactics grid, toon outlines and cel shading.' }
+  N: { name: '3D', blurb: 'Real 3D scenes on three.js: a third-person character and camera, painted billboard characters, a 3D tactics grid, toon outlines and cel shading.' },
+  P: { name: 'Playable ad hooks', blurb: 'Interactive ad mini-games and the shell that turns any small game into an honest playable ad.' }
 };
 // Family colours, re-picked for M9 (12 families) as ONE categorical palette per theme (2026-11-16). Method: the dataviz
 // colour formula; slots searched in OKLCH (L in the mode's band, C >= 0.105, in sRGB gamut), maximising the worst
@@ -67,6 +68,12 @@ const FAMILY_COLOURS = {
 // 2.7 at best), so N is a neutral slate (dark #8a94a6, light #5b6475; contrast >= 3:1 on both surfaces) and relies on the
 // family letter that every chip and code tag shows.
 FAMILY_COLOURS.dark.N = '#8a94a6';
+// P (playable ad hooks, M23, 2026-12-04): picked the same way (OKLCH search, L in each mode's band, sRGB gamut, contrast
+// >= 3:1, maximising the worst all-pairs normal-vision OKLab distance to A..N): a 14th hue can't pass every gate either.
+// Best: magenta, dark #e42ef6 (h 324; worst normal pair 14.9 to C) and light #cc21f6 (h 318, within 12 deg; worst 15.6 to
+// B); all-pairs CVD fails against E / J blue (2.9 dark, 2.4 light), so P relies on its family letter like N.
+FAMILY_COLOURS.dark.P = '#e42ef6';
+FAMILY_COLOURS.light.P = '#cc21f6';
 // release of each element (badge "New" on M8 and M9 elements) and the dated changelog on the home page
 const RELEASE = {
   M8: ['dialogue-box', 'dialogue-choices', 'expressive-portraits', 'hit-stop-shake', 'level-up-growth', 'palette-swap', 'platformer-feel', 'save-slots', 'shop-inventory', 'sword-combat', 'weather-particles'],
@@ -81,13 +88,15 @@ const RELEASE = {
   M19: ['hex-territory-war'],
   M20: ['vertical-shooter', 'mini-golf', 'block-push-puzzle', 'marble-maze-3d', 'boss-telegraphs'],
   M21: ['expedition-crawl', 'rank-positions', 'torch-meter'],
-  M22: ['rhythm-stage', 'call-response', 'rhythm-grade', 'beat-pose'],   // batch 6 "rhythm core"   // batch 5 "gothic core" (its fourth element is unreleased: no id, name or link here)
+  M22: ['rhythm-stage', 'call-response', 'rhythm-grade', 'beat-pose'],
+  M23: ['ad-shell', 'drop-sort', 'pick-door'],   // batch 7 "playable ad hooks" (its fourth element is on hold: no id, name or link here)   // batch 6 "rhythm core"   // batch 5 "gothic core" (its fourth element is unreleased: no id, name or link here)
   M16: ['chip-music', 'beat-judge', 'adaptive-music', 'paper-doll', 'talking-portraits', 'sprite-stacking', 'belt-depth', 'raycast-dungeon'],
   M10: ['modern-particles', 'ribbon-trails', 'toasts', 'bark-bubbles', 'screen-distortion', 'squad-formation', 'tactic-rules', 'stamina-rest', 'squad-clash', 'normal-maps', 'normal-lighting', 'run-map', 'card-art', 'card-battle', 'cutout-characters']   // L-10 joined M10 later the same day (own What's new entry)
 };
 const STYLE_RELEASE = { 'painted-impasto': 'M10', 'glass-ui': 'M10' };   // styles added after M7 that carry a "New" mark
 const STYLE_GEN = { 'painted-impasto': true };   // styles whose look ships generated bitmaps (an L-00-locked pack)
 const CHANGELOG = [   // short, dated entries for the top of the home page (newest first); [release, date, text, label shown instead of the release]
+  ['M23', '2026-12-04', 'Playable ad hooks, a new category. An ad shell that turns a small game into an honest playable ad: it starts only when the ad container is ready and in view, shows a tutorial hand within five seconds, plays an attract demo that fails once and then wins, pauses while the ad is hidden, and ends on a card with one call to action that never opens the store on the first tap. A falling-item sort, a system with its own starter game, Sort Rush: items slide out in lanes and you swipe each into the right bin, streaks speed the fall up, a wrong bin spits the item back out, and a 30 to 45 second round ends on a score card; items, bins and brand are a skin of plain data (a neutral market and two invented brands). And pick a door, an add-on for any game: between stages the player picks one of three doors, with a funny fail, a trap or the reward behind them. New kit: the Brand playable kit.'],
   ['M22', '2026-12-03', 'Rhythm core: a new system with its own starter game, The Night Forge, a one-button rhythm game where a master smith calls a pattern on her anvil and the apprentice answers it a bar later, with heavy held blows, swing and triplet parts, a funny miss that never stops the song, and a results card. Three add-ons that also go into other games: call-and-response cues, where an enemy shows its attack on the beat and the player blocks or dodges on the answer beats; rhythm grades, with a BARELY tier at the edge of the window, a results card with one comment from the worst section, a perfect challenge and a hidden skill star; and beat-synced animation, where characters and props bob, lean in before the beat and squash on it. Every cue has a visual tell a beat ahead, so it reads with the sound off. New kit: the Rhythm kit.'],
   ['M21', '2026-12-03', 'A gothic party crawl: a new system with its own starter game, The Sunken Abbey, where a party of four walks candle-lit corridors, picks its path room by room, meets traps, curios and ambushes, and fights side-view turn battles in speed order. Two add-ons that also go into other games: rank positions, where each side stands in ranks 1 to 4 and every skill says which ranks it works from and reaches, with shoves, hooks and lunges that move the line; and a torchlight risk meter, where the light runs down as you walk and each darker tier pays more loot but lets enemies strike first and crit more. Two new kits: the Gothic crawl kit and the Shooter kit.'],
   ['M20', '2026-12-02', 'Four new systems, each with its own starter game and its levels as plain data with a checker: a vertical scrolling shooter (enemy waves in formations, three power levels, a bomb that turns enemy bullets into coins, a three-phase boss), mini golf with nine par holes that a shot search proves can be holed within par, a block-push puzzle with unlimited undo played back as a rewind and a solver for every vault, and a tilting 3D marble maze with holes, gems, checkpoints and moving platforms. Plus one add-on for any game with a boss: attacks announced by red circles, cones and lines on the ground that fill up before they hit, and a segmented boss bar whose phase notches bring a PHASE banner and faster patterns.'],
@@ -217,6 +226,13 @@ const STATUS = {
     coldNote: 'Every new garden passed the level checker, needed its platform, and was finished by autoplay riding it. In all six runs the marble never hovered over or sank into the board (gap 0 mm) and never entered a wall; the toasts never covered the HUD.', issues: [] },
   'boss-telegraphs': { cold: [['Shipped module v1.0.0 into unseen HD top-down and HD side-scrolling games, each with its own boss', '6/6 integrated', 'solH']],
     coldNote: 'In every run the boss attacks were announced and filled for at least the minimum time before they hit, only a hero standing inside a shape was hit, every hit went through the game\'s own damage, and the phase bar followed the boss HP. Autoplay still beat the boss in all six.', issues: [] },
+  // M23: hand-written from elements/<id>/checks/cold/summary.json (drop-sort's includes the Brand playable kit; 2026-12-03 / 04): first round and rerun
+  'ad-shell': { cold: [['Shipped module v1.0.0 into an unseen side-scroller, first round', '0/3; every run dropped the keys pressed during the pre-roll, so a held arrow did nothing until pressed again (one run also played the fail demo under the game\'s own autoplay)', 'solH'], ['Shipped module v1.0.0 into an unseen top-down game, first round', '3/3 integrated (the same dropped keys, hidden there because the ad end card ends the manual session by design)', 'solH'], ['The same module after three prompt fixes (keep the game\'s input as it is, no fail demo under the game\'s autoplay, one call to action plus the small Replay link), side-scroller + top-down', '4/4 integrated (side-scroller 3/3, top-down 1/1)', 'solH'], ['Into the sorting starter (the Brand playable kit)', '3/3 integrated', 'solH']],
+    coldNote: 'In every passing run the game started only when the mock ad container was ready, the hand came at 2 s, the game stood still while the ad was hidden, the store never opened before the second tap and the end card showed after the win. The side-scroller runs raised the demo length to fit a real fail-and-win demo (a documented setting). In the first round most runs also turned the Replay link off, reading "one button" too strictly; the fixed text keeps it.', issues: [] },
+  'drop-sort': { cold: [['Its starter game + a task (a fourth bin with two items), shipped v1.0.0', '3/3 integrated', 'solH'], ['Its starter game + C-11 modern damage numbers, shipped v1.0.0', '3/3 integrated', 'solH'], ['Its starter game + P-00 ad shell (the Brand playable kit)', '3/3 integrated', 'solH']],
+    coldNote: 'Every task run added its bin and items through the starter\'s content call only, and autoplay sorted them right and still won with three stars. First round only, no rerun needed: after it, the damage-numbers text gained a mapping (score pops on a right sort, a miss on a wrong one), since all three runs had invented elemental damage types for the bins, and the kit text now keeps the Replay link and the round timer as the only clock, since the kit runs turned Replay off and two drew their own timer strip. The ad end card holds the game after a round, so the kit\'s scripted manual player cannot start a second one: by design.', issues: [] },
+  'pick-door': { cold: [['Shipped module v1.0.0 into an unseen side-view battle game', '3/3 integrated', 'solH'], ['Shipped module v1.0.0 into an unseen top-down game, first round', '3/3 integrated; every run opened the doors at each scene change (6 halls per run, also before fights)', 'solH'], ['The top-down game after a fix to the "when" text (after a win, before the next stage; module unchanged)', '3/3 integrated (4 halls per run: after won fights and quest stages only)', 'solH']],
+    coldNote: 'Every outcome matched the opened door, each pick had one outcome, the game applied it with its own code and moved on when the hall closed. Neither game had gold, so every run added the smallest gold counter (allowed). The battle runs also open the doors after the last wave, which the fixed text now says.', issues: [] },
   // M22: hand-written from elements/<id>/checks/cold/summary.json and combos/starter-rhythm-stage+rhythm-kit/cold/summary.json (2026-12-03, all sol-high): first round and rerun
   'rhythm-stage': { cold: [['Its starter game + a task (a new cue type and an 8-bar part that uses it), shipped v1.0.0', '3/3 integrated (first round 3/3, rerun after a starter fix 3/3)', 'solH'], ['Its starter game + E-03 hit sparks, first round', '2/3; one run followed the starter docs, which named the update hook arguments in the wrong order, and its sparks never advanced', 'solH'], ['Its starter game + E-03 hit sparks, after the starter and doc fix', '3/3 integrated', 'solH'], ['Its starter game + F-07, C-18 and E-21 (the Rhythm kit), first round', '1/3; two runs faded the beat animation in at the song start, so the first beat was off', 'solH'], ['The Rhythm kit after a fix to the kit text (modules unchanged)', '3/3 integrated', 'solH']],
     coldNote: 'Every new cue type was called, answered and rated by the beat judge, every tell came at least a beat ahead, and the grade matched the hits. In the hit-sparks reruns all three agents also added a fifth part with spell cues to give the bursts something to fire on: allowed, but invented content.', issues: [] },
@@ -279,6 +295,7 @@ const COMBOS = [
   { slug: 'painted-art-kit', name: 'Painted art kit', blurb: 'One locked painted style for backdrops, talking portraits and window frames. Sample art pack included; your own set needs image generation.', ids: ['painted-parallax', 'art-direction-lock', 'painted-portraits', 'painted-ui'] },
   { slug: 'shooter-kit', name: 'Shooter kit', blurb: 'A vertical scrolling shooter with enemy waves in formation, numbers that arc out of every hit and sparks on each bolt; the freeze is kept for kills so the stage keeps its pace.', ids: ['vertical-shooter', 'damage-pop', 'hit-sparks'], starter: true },   // M20 kit (combos/starter-vertical-shooter+damage-pop+hit-sparks, cold 3/3 sol-high); its hit-stop rule comes from the vertical-shooter hint's starter.comboRules
   { slug: 'gothic-crawl-kit', name: 'Gothic crawl kit', blurb: 'A party crawl through a candle-lit abbey: rank-limited turn battles (the rank rules come built into the starter) and a torch that runs down as you walk, each darker tier paying more loot for more danger.', ids: ['expedition-crawl', 'torch-meter'], starter: true },   // M21 kit (combos/starter-expedition-crawl+gothic-core, A-24 built into the A-25 starter; cold r2 3/3 sol-high after the kit-text fix)
+  { slug: 'brand-playable-kit', name: 'Brand playable kit', blurb: 'The sorting starter inside the ad shell: it waits for the ad container, shows a tutorial hand and idle hints, pauses while the ad is hidden and ends on one call to action; its autoplay demo fails once and then wins. Swap the skin to change the brand.', ids: ['drop-sort', 'ad-shell'], starter: true },   // M23 kit (combos/starter-drop-sort+brand-kit, cold 3/3)
   { slug: 'rhythm-kit', name: 'Rhythm kit', blurb: 'A one-button rhythm game at a night forge: the master calls, you answer a bar later. Cues with a visible tell, BARELY grades with a results card and a comment, and smiths who groove on every beat, all on one clock.', ids: ['rhythm-stage', 'call-response', 'rhythm-grade', 'beat-pose'], starter: true },   // M22 kit (combos/starter-rhythm-stage+rhythm-kit, F-04 built into the F-06 starter; cold r2 3/3 sol-high after the kit-text fix)
 ];
 // home hero: captured loops of the M9 modern-look elements (tools/site-frames.py --hero -> site/assets/hero/), rotating
@@ -327,6 +344,7 @@ const FOCAL = {   // [x, y] or [x, y, scale]: scale 1 keeps a whole game window 
   // site critic r2: cards whose UI text was cut at the edges show the whole frame, letterboxed ('contain', site.js)
   'keyword-tooltips': [192, 108, 'contain'], 'motion-inputs': [160, 90, 'contain'], 'shaped-inventory': [240, 135, 'contain'], 'crafting-recipes': [240, 135, 'contain'], 'farming-plots': [240, 158, 'contain'], 'scripted-cutscenes': [240, 135, 'contain'],
   // M16: the music panels whole; beat-judge low enough to keep the beat track, talking-portraits on the dialogue box
+  'ad-shell': [240, 620], 'drop-sort': [240, 700],   // M23 portrait frames (480 wide): the layer sliding off and the splat; the thrown item, the bins and Nope!
   'npc-generator': [160, 90, 1],   // M17 D-03: the whole frame, so the talk panel at the bottom stays in the card
   'chip-music': [240, 143, 'contain'], 'adaptive-music': [240, 146, 'contain'], 'beat-judge': [128, 100, 'contain'], 'talking-portraits': [128, 112, 'contain'], 'paper-doll': [160, 90, 'contain'], 'raycast-dungeon': [240, 144, 'contain'],   // site critic m16 r1: posters whole (no cut UI text) 'water-surface': [160, 140]
 };
@@ -768,6 +786,9 @@ const PITCH = {   // the one-sentence template: 'Add <element> to <your game>: <
   'grapple-swing': "a hook you fire at rings and rock, swing from with real momentum, and wrap around corners",
   'rank-positions': "each side stands in ranks 1 to 4, every skill says which ranks it works from and reaches, and shoves, hooks and lunges move the line",
   'expedition-crawl': "a party of four walks candle-lit corridors, picks its path room by room and fights side-view turn battles where rank decides every skill",
+  'ad-shell': "it waits for the ad container, shows a hand within five seconds, plays a demo that fails once and then wins, pauses while hidden and ends on one call to action",
+  'drop-sort': "items slide out in lanes, you swipe each into the right bin, streaks speed the fall up, and a wrong bin spits the item back out",
+  'pick-door': "between stages the player picks one of three doors, with a funny fail, a trap or the reward behind them",
   'torch-meter': "the light runs down as the party walks, and each darker tier pays more loot but lets enemies strike first and crit more",
   'rhythm-stage': "a master calls a pattern on her anvil, you answer it a bar later with one button, and misses get a funny stumble while the song plays on",
   'call-response': "an enemy shows its attack on the beat with a visible tell, and the player blocks or dodges on the answer beats",
@@ -1374,6 +1395,12 @@ if (process.argv.includes('--verify')) {
     { ids: ['expedition-crawl', 'damage-pop'], params: [], starter: true },
     { ids: ['expedition-crawl', 'torch-meter'], params: [], starter: true },
     { ids: ['active-time-battle', 'rank-positions'], params: [], starter: true },
+    // M23: the P-02 starter alone, + C-11 and + P-00 (the Brand playable kit, as cold-tested), and P-00 / P-03 as generic baskets
+    { ids: ['drop-sort'], params: [], starter: true },
+    { ids: ['drop-sort', 'damage-pop'], params: [], starter: true },
+    { ids: ['drop-sort', 'ad-shell'], params: [], starter: true },
+    { ids: ['ad-shell'], params: [] },
+    { ids: ['pick-door'], params: [] },
     // M22: the F-06 starter alone, + E-03 and the Rhythm kit (as cold-tested), and the three add-ons as generic baskets
     { ids: ['rhythm-stage'], params: [], starter: true },
     { ids: ['rhythm-stage', 'hit-sparks'], params: [], starter: true },

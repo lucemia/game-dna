@@ -1,0 +1,1 @@
+{ "expect": "oneCta", "params": {}, "cta": [ { "label": "Order your cake", "url": "https://example.com/x" }, { "label": "Visit us", "url": "https://example.com/y" } ] }

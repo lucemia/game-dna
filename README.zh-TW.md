@@ -285,6 +285,16 @@ Game DNA 給 agent 三樣東西，取代猜測：
 
 </details>
 
+<details><summary><b>互動廣告小遊戲</b> Playable ad hooks（3）</summary>
+
+| 元素 | 做什麼（英文） | 示範 |
+|---|---|---|
+| **Ad playable shell** | Turns any small game into an interactive ad without touching its rules: a brand frame (portrait first, landscape side panels), a short brand pre-roll. | [試玩](https://game-dna.pages.dev/site/preview/dna/ad-shell/) |
+| **Falling-item sort** | A one-screen sorting mini-game of the kind used as a playable ad hook: items fall in lanes toward 2-4 bins, swipe or tap to send each into the right bin. *（起手遊戲）* | [試玩](https://game-dna.pages.dev/site/preview/dna/drop-sort/) |
+| **Pick a door (playable ad hook)** ✦ | An interactive ad mini-game you can put between two scenes of any game: two or three doors stand in a lantern-lit stone hall. | [試玩](https://game-dna.pages.dev/site/preview/dna/pick-door/) |
+
+</details>
+
 ## 交給你的 agent
 
 任何 coding agent 都可以用：Claude Code、Codex、Cursor 或類似工具。你需要一個網頁遊戲（一個 HTML 檔就夠）。

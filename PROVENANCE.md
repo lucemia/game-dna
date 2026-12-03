@@ -2,7 +2,7 @@
 
 Most art in Game DNA is drawn in code. Some demo art was made with an AI image generator: OpenAI image generation, used through Codex. The game code, the pixel art drawn in code and the prompts are our own. Pages whose demo shows AI pictures are marked with ✦ AI art. The element modules never call an image generator.
 
-## Elements whose demo shows AI-generated pictures (42)
+## Elements whose demo shows AI-generated pictures (43)
 
 - Art-direction lock (`art-direction-lock`)
 - World-space bark bubbles (`bark-bubbles`)
@@ -31,6 +31,7 @@ Most art in Game DNA is drawn in code. Some demo art was made with an AI image g
 - Portrait set with expressions (`painted-portraits`)
 - UI frames & icon sheet (`painted-ui`)
 - Physics debris & breakables (`physics-debris`)
+- Pick a door (playable ad hook) (`pick-door`)
 - Rank positions & skill reach (`rank-positions`)
 - Rhythm grade & barely feedback (`rhythm-grade`)
 - Ribbon trails (`ribbon-trails`)
@@ -63,6 +64,7 @@ Demos that draw these heroes:
 - Draining HP bar (`draining-hp-bar`)
 - Modern particle system (`modern-particles`)
 - Painted parallax layers (`painted-parallax`)
+- Pick a door (playable ad hook) (`pick-door`)
 - Rank positions & skill reach (`rank-positions`)
 - Rhythm grade & barely feedback (`rhythm-grade`)
 - Ribbon trails (`ribbon-trails`)
@@ -100,6 +102,7 @@ The painted sprites, props and backgrounds in the shared demo kit are AI-generat
 - Normal-mapped sprite lighting (`normal-lighting`)
 - Painted parallax layers (`painted-parallax`)
 - Physics debris & breakables (`physics-debris`)
+- Pick a door (playable ad hook) (`pick-door`)
 - Rank positions & skill reach (`rank-positions`)
 - Rhythm grade & barely feedback (`rhythm-grade`)
 - Ribbon trails (`ribbon-trails`)

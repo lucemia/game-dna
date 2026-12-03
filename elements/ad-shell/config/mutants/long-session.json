@@ -1,0 +1,1 @@
+{ "expect": "session", "params": { "sessionMs": 90000 }, "cta": { "label": "Order your cake", "url": "https://example.com/x" } }

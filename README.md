@@ -281,6 +281,16 @@ All of them, by category. Click **play** for the element's page with its live de
 
 </details>
 
+<details><summary><b>Playable ad hooks</b> (3)</summary>
+
+| Element | What it does | Demo |
+|---|---|---|
+| **Ad playable shell** | Turns any small game into an interactive ad without touching its rules: a brand frame (portrait first, landscape side panels), a short brand pre-roll. | [play](https://game-dna.pages.dev/site/preview/dna/ad-shell/) |
+| **Falling-item sort** | A one-screen sorting mini-game of the kind used as a playable ad hook: items fall in lanes toward 2-4 bins, swipe or tap to send each into the right bin. *(starter game)* | [play](https://game-dna.pages.dev/site/preview/dna/drop-sort/) |
+| **Pick a door (playable ad hook)** ✦ | An interactive ad mini-game you can put between two scenes of any game: two or three doors stand in a lantern-lit stone hall. | [play](https://game-dna.pages.dev/site/preview/dna/pick-door/) |
+
+</details>
+
 ## Give one to your agent
 
 Works with any coding agent: Claude Code, Codex, Cursor or similar. You need a browser game (one HTML file is enough).

@@ -2470,6 +2470,66 @@
    "url": "/elements/rhythm-stage/demo/index.html",
    "w": 390,
    "ok": true
+  },
+  {
+   "url": "/site/preview/dna/ad-shell/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/ad-shell/",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/drop-sort/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/drop-sort/",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/pick-door/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/pick-door/",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/elements/ad-shell/demo/index.html",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/elements/ad-shell/demo/index.html",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/elements/drop-sort/demo/index.html",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/elements/drop-sort/demo/index.html",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/elements/pick-door/demo/index.html",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/elements/pick-door/demo/index.html",
+   "w": 390,
+   "ok": true
   }
  ],
  "requests": {
@@ -2486,6 +2546,12 @@
    "200"
   ],
   "/elements/active-time-battle/demo/index.html": [
+   "200"
+  ],
+  "/elements/ad-shell/demo/ad.html": [
+   "200"
+  ],
+  "/elements/ad-shell/demo/index.html": [
    "200"
   ],
   "/elements/adaptive-music/demo/index.html": [
@@ -2864,6 +2930,21 @@
    "200"
   ],
   "/elements/draining-hp-bar/module/draining-hp-bar.js": [
+   "200"
+  ],
+  "/elements/drop-sort/demo/index.html": [
+   "200"
+  ],
+  "/elements/drop-sort/starter/art/juice-art.js": [
+   "200"
+  ],
+  "/elements/drop-sort/starter/art/market-art.js": [
+   "200"
+  ],
+  "/elements/drop-sort/starter/art/recycle-art.js": [
+   "200"
+  ],
+  "/elements/drop-sort/starter/skins.js": [
    "200"
   ],
   "/elements/dungeon-floors/demo/index.html": [
@@ -3301,6 +3382,12 @@
   "/elements/physics-debris/module/physics-debris.js": [
    "200"
   ],
+  "/elements/pick-door/demo/index.html": [
+   "200"
+  ],
+  "/elements/pick-door/module/pick-door.js": [
+   "200"
+  ],
   "/elements/pixel-font/demo/index.html": [
    "200"
   ],
@@ -3676,6 +3763,12 @@
   "/site/assets/frames/active-time-battle.webp": [
    "200"
   ],
+  "/site/assets/frames/ad-shell-poster.webp": [
+   "200"
+  ],
+  "/site/assets/frames/ad-shell.webp": [
+   "200"
+  ],
   "/site/assets/frames/adaptive-music-poster.webp": [
    "200"
   ],
@@ -3809,6 +3902,12 @@
    "200"
   ],
   "/site/assets/frames/draining-hp-bar-poster.webp": [
+   "200"
+  ],
+  "/site/assets/frames/drop-sort-poster.webp": [
+   "200"
+  ],
+  "/site/assets/frames/drop-sort.webp": [
    "200"
   ],
   "/site/assets/frames/dungeon-floors-poster.webp": [
@@ -4207,6 +4306,18 @@
   "/site/assets/moments/active-time-battle-D.webp": [
    "200"
   ],
+  "/site/assets/moments/ad-shell-A.webp": [
+   "200"
+  ],
+  "/site/assets/moments/ad-shell-B.webp": [
+   "200"
+  ],
+  "/site/assets/moments/ad-shell-C.webp": [
+   "200"
+  ],
+  "/site/assets/moments/ad-shell-D.webp": [
+   "200"
+  ],
   "/site/assets/moments/adaptive-music-A.webp": [
    "200"
   ],
@@ -4553,6 +4664,18 @@
    "200"
   ],
   "/site/assets/moments/draining-hp-bar-D.webp": [
+   "200"
+  ],
+  "/site/assets/moments/drop-sort-A.webp": [
+   "200"
+  ],
+  "/site/assets/moments/drop-sort-B.webp": [
+   "200"
+  ],
+  "/site/assets/moments/drop-sort-C.webp": [
+   "200"
+  ],
+  "/site/assets/moments/drop-sort-D.webp": [
    "200"
   ],
   "/site/assets/moments/dungeon-floors-A.webp": [
@@ -5021,6 +5144,18 @@
    "200"
   ],
   "/site/assets/moments/physics-debris-D.webp": [
+   "200"
+  ],
+  "/site/assets/moments/pick-door-A.webp": [
+   "200"
+  ],
+  "/site/assets/moments/pick-door-B.webp": [
+   "200"
+  ],
+  "/site/assets/moments/pick-door-C.webp": [
+   "200"
+  ],
+  "/site/assets/moments/pick-door-D.webp": [
    "200"
   ],
   "/site/assets/moments/pixel-font-A.webp": [
@@ -5752,6 +5887,9 @@
   "/site/preview/dna/active-time-battle/": [
    "200"
   ],
+  "/site/preview/dna/ad-shell/": [
+   "200"
+  ],
   "/site/preview/dna/adaptive-music/": [
    "200"
   ],
@@ -5837,6 +5975,9 @@
    "200"
   ],
   "/site/preview/dna/draining-hp-bar/": [
+   "200"
+  ],
+  "/site/preview/dna/drop-sort/": [
    "200"
   ],
   "/site/preview/dna/dungeon-floors/": [
@@ -5954,6 +6095,9 @@
    "200"
   ],
   "/site/preview/dna/physics-debris/": [
+   "200"
+  ],
+  "/site/preview/dna/pick-door/": [
    "200"
   ],
   "/site/preview/dna/pixel-font/": [

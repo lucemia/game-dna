@@ -17,6 +17,7 @@ import path from 'node:path';
 // showcase-only category merge: family letter -> the family it is shown under (colour, chips, breadcrumbs)
 const MERGE_SMALL_FAMILIES = true;   // false = show every family as it is (the merge may be dropped once new elements land)
 const SHOWCASE_FAMILY = MERGE_SMALL_FAMILIES ? { K: 'N', D: 'L' } : {};   // 2.5D -> 3D, characters & portraits -> generated art; audio & rhythm has its own category since M16 (5 elements)
+const SMALL_OK = { P: true };   // M23: playable ad hooks is its own category from its first three elements (batch 7 brief)
 const SHOWCASE_FAMILY_NAME = MERGE_SMALL_FAMILIES ? { N: '3D & 2.5D' } : {};
 const CHOSEN = 'damage-pop';   // the worked example on the home page and the target of every "Play a demo" button
 // hero loops, in turn (site/assets/hero/<id>.webp); the chosen element first
@@ -25,7 +26,7 @@ const HERO_IDS = ['damage-pop', 'card-battle', 'grapple-swing', 'kart-racer-3d',
 const FEATURED = ['damage-pop', 'card-battle', 'grapple-swing', 'kart-racer-3d', 'tower-defense', 'billboard-sprites-3d', 'tactics-grid-3d', 'modern-particles', 'loot-beams', 'horde-survival', 'bullet-patterns', 'dynamic-lights',
   'bloom-glow', 'weather-particles', 'verlet-cloth', 'physics-debris', 'water-surface', 'ribbon-trails', 'timing-bar', 'dialogue-box', 'grid-range-path', 'battle-transition', 'wfc-town-3d', 'match3-battle',
   'on-map-skirmish'];   // M17
-const KITS = ['modern-lighting-kit', 'roguelite-run-kit', 'party-battle-kit', 'tactics-map-kit', 'gothic-crawl-kit', 'shooter-kit', 'rhythm-kit'];   // M21: the two starter kits added; M22: the Rhythm kit
+const KITS = ['modern-lighting-kit', 'roguelite-run-kit', 'party-battle-kit', 'tactics-map-kit', 'gothic-crawl-kit', 'shooter-kit', 'rhythm-kit', 'brand-playable-kit'];   // M21: the two starter kits added; M22: the Rhythm kit; M23: the Brand playable kit
 // per showcase element: small tested baskets shown under "Works well with" (each is a --verify case or a cold-tested pairing)
 const TRY_WITH = {
   'damage-pop': [
@@ -142,6 +143,7 @@ export function buildPreview(X) {
   const SFAM_NAME = Object.fromEntries(Object.entries(FAMILIES).filter(([k]) => !SHOWCASE_FAMILY[k]).map(([k, f]) => [k, SHOWCASE_FAMILY_NAME[k] || f.name]));
   const sfamCount = {}; for (const e of E) sfamCount[e.sfam] = (sfamCount[e.sfam] || 0) + 1;
   const small = Object.entries(sfamCount).filter(([, n]) => n < 5);
+  for (let k = small.length - 1; k >= 0; k--) if (SMALL_OK[small[k][0]]) small.splice(k, 1);
   if (small.length && MERGE_SMALL_FAMILIES) throw new Error('showcase category below 5 elements: ' + small.map(([k, n]) => `${SFAM_NAME[k]} (${n})`).join(', ') + ' (edit SHOWCASE_FAMILY in tools/site-preview.mjs)');
   console.log('showcase categories: ' + Object.entries(sfamCount).sort((a, b) => b[1] - a[1]).map(([k, n]) => `${SFAM_NAME[k]} ${n}`).join(', '));
   fs.rmSync(OUT, { recursive: true, force: true });

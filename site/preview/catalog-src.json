@@ -1800,6 +1800,51 @@
     "module": "elements/marble-maze-3d/module/marble-maze-3d.js",
     "demo": "elements/marble-maze-3d/demo/index.html"
    }
+  },
+  {
+   "id": "ad-shell",
+   "name": "Ad playable shell",
+   "description": "Turns any small game into an interactive ad without touching its rules: a brand frame (portrait first, landscape side panels), a short brand pre-roll, a tutorial hand on the core action within 5 s, an idle hint 3 s after the last input, an optional fail-first attract demo (the game's autoplayer loses once in a funny way, then wins), a session timer with tries left, an \"Oops!\" banner with instant retry, and an end card with ONE call to action. It follows the ad container: starts only after MRAID ready and while viewable, pauses the game when hidden, opens the CTA through mraid.open and never on the session's first tap; no close button of its own. Config is data with a checker; a size report holds the single file under 5 MB.",
+   "line": "Turns any small game into an interactive ad without touching its rules: a brand frame (portrait first, landscape side panels), a short brand pre-roll.",
+   "category": "Playable ad hooks",
+   "kind": "add-on",
+   "aiArt": false,
+   "paths": {
+    "page": "site/preview/dna/ad-shell/",
+    "prompt": "site/preview/dna/ad-shell/prompt.md",
+    "module": "elements/ad-shell/module/ad-shell.js",
+    "demo": "elements/ad-shell/demo/index.html"
+   }
+  },
+  {
+   "id": "drop-sort",
+   "name": "Falling-item sort",
+   "description": "A one-screen sorting mini-game of the kind used as a playable ad hook: items fall in lanes toward 2-4 bins, swipe or tap to send each into the right bin; right bins bounce and score with a streak multiplier, wrong bins buzz, show a red X and spit the item back out (three wrong sorts end the round), and streaks speed the fall up along a speed curve. A 30-45 s round ends with a score card (0-3 stars) and an instant replay. Items, bins, labels, colours, brand and art are a skin of plain data: the starter ships a neutral market skin and two invented brands (a juice stand and a recycling drive) that play the identical round. A headless checker proves perfect play earns three stars and random swipes none; the ad demo fails once in a funny way, then wins.",
+   "line": "A one-screen sorting mini-game of the kind used as a playable ad hook: items fall in lanes toward 2-4 bins, swipe or tap to send each into the right bin.",
+   "category": "Playable ad hooks",
+   "kind": "system",
+   "aiArt": false,
+   "paths": {
+    "page": "site/preview/dna/drop-sort/",
+    "prompt": "site/preview/dna/drop-sort/prompt.md",
+    "module": "elements/drop-sort/module/drop-sort.js",
+    "demo": "elements/drop-sort/demo/index.html"
+   }
+  },
+  {
+   "id": "pick-door",
+   "name": "Pick a door (playable ad hook)",
+   "description": "An interactive ad mini-game you can put between two scenes of any game: two or three doors stand in a lantern-lit stone hall, each hiding an outcome from plain data (a reward, a trap or a funny fail). One tap opens a door, the outcome plays out (a chest of gold, a tonic, the way out; spikes, a flame jet, falling rocks; a boxing glove on a spring, a bucket of water, a broom closet), and the game applies it with its own heal, gold and damage code. A wrong door is boarded up and the player picks again; the right door goes on to the next scene. A hand points at a door after 3 s without input, and the autoplayer fails once in a funny way before it picks the right door.",
+   "line": "An interactive ad mini-game you can put between two scenes of any game: two or three doors stand in a lantern-lit stone hall.",
+   "category": "Playable ad hooks",
+   "kind": "add-on",
+   "aiArt": true,
+   "paths": {
+    "page": "site/preview/dna/pick-door/",
+    "prompt": "site/preview/dna/pick-door/prompt.md",
+    "module": "elements/pick-door/module/pick-door.js",
+    "demo": "elements/pick-door/demo/index.html"
+   }
   }
  ]
 }

@@ -2,32 +2,12 @@
  "base": "http://127.0.0.1:53920",
  "visited": [
   {
-   "url": "/site/preview/about/",
-   "w": 1280,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/about/",
-   "w": 390,
-   "ok": true
-  },
-  {
    "url": "/site/preview/styles/",
    "w": 1280,
    "ok": true
   },
   {
    "url": "/site/preview/styles/",
-   "w": 390,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/start/",
-   "w": 1280,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/start/",
    "w": 390,
    "ok": true
   },
@@ -387,17 +367,7 @@
    "ok": true
   },
   {
-   "url": "/site/preview/dna/grapple-swing/",
-   "w": 1280,
-   "ok": true
-  },
-  {
    "url": "/site/preview/dna/four-move-battle/",
-   "w": 390,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/dna/grapple-swing/",
    "w": 390,
    "ok": true
   },
@@ -1192,36 +1162,6 @@
    "ok": true
   },
   {
-   "url": "/site/preview/",
-   "w": 1280,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/",
-   "w": 390,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/basket/",
-   "w": 1280,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/basket/",
-   "w": 390,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/tests/",
-   "w": 1280,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/tests/",
-   "w": 390,
-   "ok": true
-  },
-  {
    "url": "/site/preview/dna/beat-pose/",
    "w": 1280,
    "ok": true
@@ -1268,6 +1208,96 @@
   },
   {
    "url": "/site/preview/dna/rhythm-stage/",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/about/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/about/",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/basket/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/basket/",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/start/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/start/",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/tests/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/tests/",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/ad-shell/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/ad-shell/",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/drop-sort/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/drop-sort/",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/grapple-swing/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/grapple-swing/",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/pick-door/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/pick-door/",
    "w": 390,
    "ok": true
   }
@@ -1286,6 +1316,12 @@
    "200"
   ],
   "/elements/active-time-battle/demo/index.html": [
+   "200"
+  ],
+  "/elements/ad-shell/demo/ad.html": [
+   "200"
+  ],
+  "/elements/ad-shell/demo/index.html": [
    "200"
   ],
   "/elements/adaptive-music/demo/index.html": [
@@ -1664,6 +1700,21 @@
    "200"
   ],
   "/elements/draining-hp-bar/module/draining-hp-bar.js": [
+   "200"
+  ],
+  "/elements/drop-sort/demo/index.html": [
+   "200"
+  ],
+  "/elements/drop-sort/starter/art/juice-art.js": [
+   "200"
+  ],
+  "/elements/drop-sort/starter/art/market-art.js": [
+   "200"
+  ],
+  "/elements/drop-sort/starter/art/recycle-art.js": [
+   "200"
+  ],
+  "/elements/drop-sort/starter/skins.js": [
    "200"
   ],
   "/elements/dungeon-floors/demo/index.html": [
@@ -2101,6 +2152,12 @@
   "/elements/physics-debris/module/physics-debris.js": [
    "200"
   ],
+  "/elements/pick-door/demo/index.html": [
+   "200"
+  ],
+  "/elements/pick-door/module/pick-door.js": [
+   "200"
+  ],
   "/elements/pixel-font/demo/index.html": [
    "200"
   ],
@@ -2476,6 +2533,12 @@
   "/site/assets/frames/active-time-battle.webp": [
    "200"
   ],
+  "/site/assets/frames/ad-shell-poster.webp": [
+   "200"
+  ],
+  "/site/assets/frames/ad-shell.webp": [
+   "200"
+  ],
   "/site/assets/frames/adaptive-music-poster.webp": [
    "200"
   ],
@@ -2609,6 +2672,12 @@
    "200"
   ],
   "/site/assets/frames/draining-hp-bar-poster.webp": [
+   "200"
+  ],
+  "/site/assets/frames/drop-sort-poster.webp": [
+   "200"
+  ],
+  "/site/assets/frames/drop-sort.webp": [
    "200"
   ],
   "/site/assets/frames/dungeon-floors-poster.webp": [
@@ -2771,6 +2840,9 @@
    "200"
   ],
   "/site/assets/frames/physics-debris-poster.webp": [
+   "200"
+  ],
+  "/site/assets/frames/pick-door-poster.webp": [
    "200"
   ],
   "/site/assets/frames/pixel-font-poster.webp": [
@@ -3011,6 +3083,18 @@
    "200"
   ],
   "/site/assets/moments/active-time-battle-D.webp": [
+   "200"
+  ],
+  "/site/assets/moments/ad-shell-A.webp": [
+   "200"
+  ],
+  "/site/assets/moments/ad-shell-B.webp": [
+   "200"
+  ],
+  "/site/assets/moments/ad-shell-C.webp": [
+   "200"
+  ],
+  "/site/assets/moments/ad-shell-D.webp": [
    "200"
   ],
   "/site/assets/moments/adaptive-music-A.webp": [
@@ -3359,6 +3443,18 @@
    "200"
   ],
   "/site/assets/moments/draining-hp-bar-D.webp": [
+   "200"
+  ],
+  "/site/assets/moments/drop-sort-A.webp": [
+   "200"
+  ],
+  "/site/assets/moments/drop-sort-B.webp": [
+   "200"
+  ],
+  "/site/assets/moments/drop-sort-C.webp": [
+   "200"
+  ],
+  "/site/assets/moments/drop-sort-D.webp": [
    "200"
   ],
   "/site/assets/moments/dungeon-floors-A.webp": [
@@ -3827,6 +3923,18 @@
    "200"
   ],
   "/site/assets/moments/physics-debris-D.webp": [
+   "200"
+  ],
+  "/site/assets/moments/pick-door-A.webp": [
+   "200"
+  ],
+  "/site/assets/moments/pick-door-B.webp": [
+   "200"
+  ],
+  "/site/assets/moments/pick-door-C.webp": [
+   "200"
+  ],
+  "/site/assets/moments/pick-door-D.webp": [
    "200"
   ],
   "/site/assets/moments/pixel-font-A.webp": [
@@ -4558,6 +4666,9 @@
   "/site/preview/dna/active-time-battle/": [
    "200"
   ],
+  "/site/preview/dna/ad-shell/": [
+   "200"
+  ],
   "/site/preview/dna/adaptive-music/": [
    "200"
   ],
@@ -4643,6 +4754,9 @@
    "200"
   ],
   "/site/preview/dna/draining-hp-bar/": [
+   "200"
+  ],
+  "/site/preview/dna/drop-sort/": [
    "200"
   ],
   "/site/preview/dna/dungeon-floors/": [
@@ -4760,6 +4874,9 @@
    "200"
   ],
   "/site/preview/dna/physics-debris/": [
+   "200"
+  ],
+  "/site/preview/dna/pick-door/": [
    "200"
   ],
   "/site/preview/dna/pixel-font/": [
@@ -4957,20 +5074,6 @@
  },
  "visible": [
   {
-   "page": "/site/preview/start/",
-   "w": 1280,
-   "frame": "/site/preview/start/",
-   "hit": "Codex",
-   "ctx": " need a browser game (one HTML file is enough) and a coding agent: Claude Code, Codex, Cursor or similar.  1 Pick an element  Play a few demos and choose one that fi"
-  },
-  {
-   "page": "/site/preview/start/",
-   "w": 390,
-   "frame": "/site/preview/start/",
-   "hit": "Codex",
-   "ctx": " need a browser game (one HTML file is enough) and a coding agent: Claude Code, Codex, Cursor or similar.  1 Pick an element  Play a few demos and choose one that fi"
-  },
-  {
    "page": "/site/preview/blog/how-game-dna-works/",
    "w": 1280,
    "frame": "/site/preview/blog/how-game-dna-works/",
@@ -5153,48 +5256,6 @@
    "ctx": "ame post with its lantern out, so a game can show an inactive lamp) is a single Codex edit of the lamppost. Regenerating means: make your own sprite with the style l"
   },
   {
-   "page": "/site/preview/",
-   "w": 1280,
-   "frame": "/site/preview/",
-   "hit": "Codex",
-   "ctx": "glish, written for a game your agent has never seen. Paste it into Claude Code, Codex, Cursor or any coding agent.  JS damage-pop.js 56 KB \u00b7 one file \u00b7 no dependenci"
-  },
-  {
-   "page": "/site/preview/",
-   "w": 390,
-   "frame": "/site/preview/",
-   "hit": "Codex",
-   "ctx": "glish, written for a game your agent has never seen. Paste it into Claude Code, Codex, Cursor or any coding agent.  JS damage-pop.js 56 KB \u00b7 one file \u00b7 no dependenci"
-  },
-  {
-   "page": "/site/preview/basket/",
-   "w": 1280,
-   "frame": "/site/preview/basket/",
-   "hit": "judge",
-   "ctx": "ming-bar minigame Add-on Procedural sound effects Add-on Chip music Add-on Beat judge Add-on Adaptive music Add-on One-button rhythm stage Starter game Call-and-resp"
-  },
-  {
-   "page": "/site/preview/basket/",
-   "w": 390,
-   "frame": "/site/preview/basket/",
-   "hit": "judge",
-   "ctx": "ming-bar minigame Add-on Procedural sound effects Add-on Chip music Add-on Beat judge Add-on Adaptive music Add-on One-button rhythm stage Starter game Call-and-resp"
-  },
-  {
-   "page": "/site/preview/tests/",
-   "w": 1280,
-   "frame": "/site/preview/tests/",
-   "hit": "judge",
-   "ctx": " effects\t7.8 1 round\t6/6\t 2 rounds  Chip music\t7.6 4 rounds\t6/9\t 2 rounds  Beat judge\t7.7 2 rounds\t6/6\t 1 round  Adaptive music\t7.8 2 rounds\t6/9\t 2 rounds  One-butto"
-  },
-  {
-   "page": "/site/preview/tests/",
-   "w": 390,
-   "frame": "/site/preview/tests/",
-   "hit": "judge",
-   "ctx": " effects\t7.8 1 round\t6/6\t 2 rounds  Chip music\t7.6 4 rounds\t6/9\t 2 rounds  Beat judge\t7.7 2 rounds\t6/6\t 1 round  Adaptive music\t7.8 2 rounds\t6/9\t 2 rounds  One-butto"
-  },
-  {
    "page": "/site/preview/dna/beat-pose/",
    "w": 1280,
    "frame": "/elements/beat-pose/demo/index.html",
@@ -5249,6 +5310,62 @@
    "frame": "/site/preview/dna/rhythm-grade/",
    "hit": "judge",
    "ctx": "ions) turn-based or action games that already judge an action on the beat (Beat judge) any level, wave or song that should end on a short, readable verdict  Tested: "
+  },
+  {
+   "page": "/site/preview/",
+   "w": 1280,
+   "frame": "/site/preview/",
+   "hit": "Codex",
+   "ctx": "glish, written for a game your agent has never seen. Paste it into Claude Code, Codex, Cursor or any coding agent.  JS damage-pop.js 56 KB \u00b7 one file \u00b7 no dependenci"
+  },
+  {
+   "page": "/site/preview/",
+   "w": 390,
+   "frame": "/site/preview/",
+   "hit": "Codex",
+   "ctx": "glish, written for a game your agent has never seen. Paste it into Claude Code, Codex, Cursor or any coding agent.  JS damage-pop.js 56 KB \u00b7 one file \u00b7 no dependenci"
+  },
+  {
+   "page": "/site/preview/basket/",
+   "w": 1280,
+   "frame": "/site/preview/basket/",
+   "hit": "judge",
+   "ctx": "ming-bar minigame Add-on Procedural sound effects Add-on Chip music Add-on Beat judge Add-on Adaptive music Add-on One-button rhythm stage Starter game Call-and-resp"
+  },
+  {
+   "page": "/site/preview/basket/",
+   "w": 390,
+   "frame": "/site/preview/basket/",
+   "hit": "judge",
+   "ctx": "ming-bar minigame Add-on Procedural sound effects Add-on Chip music Add-on Beat judge Add-on Adaptive music Add-on One-button rhythm stage Starter game Call-and-resp"
+  },
+  {
+   "page": "/site/preview/start/",
+   "w": 1280,
+   "frame": "/site/preview/start/",
+   "hit": "Codex",
+   "ctx": " need a browser game (one HTML file is enough) and a coding agent: Claude Code, Codex, Cursor or similar.  1 Pick an element  Play a few demos and choose one that fi"
+  },
+  {
+   "page": "/site/preview/start/",
+   "w": 390,
+   "frame": "/site/preview/start/",
+   "hit": "Codex",
+   "ctx": " need a browser game (one HTML file is enough) and a coding agent: Claude Code, Codex, Cursor or similar.  1 Pick an element  Play a few demos and choose one that fi"
+  },
+  {
+   "page": "/site/preview/tests/",
+   "w": 1280,
+   "frame": "/site/preview/tests/",
+   "hit": "judge",
+   "ctx": " effects\t7.8 1 round\t6/6\t 2 rounds  Chip music\t7.6 4 rounds\t6/9\t 2 rounds  Beat judge\t7.7 2 rounds\t6/6\t 1 round  Adaptive music\t7.8 2 rounds\t6/9\t 2 rounds  One-butto"
+  },
+  {
+   "page": "/site/preview/tests/",
+   "w": 390,
+   "frame": "/site/preview/tests/",
+   "hit": "judge",
+   "ctx": " effects\t7.8 1 round\t6/6\t 2 rounds  Chip music\t7.6 4 rounds\t6/9\t 2 rounds  Beat judge\t7.7 2 rounds\t6/6\t 1 round  Adaptive music\t7.8 2 rounds\t6/9\t 2 rounds  One-butto"
   }
  ],
  "external": [],

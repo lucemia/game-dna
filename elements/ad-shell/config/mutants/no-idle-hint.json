@@ -1,0 +1,1 @@
+{ "expect": "idle", "params": { "idleMs": 0 }, "cta": { "label": "Order your cake", "url": "https://example.com/x" } }

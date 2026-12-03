@@ -44,6 +44,46 @@
    "h": 400
   }
  ],
+ "ad-shell": [
+  {
+   "t": 2400,
+   "params": [],
+   "state": "The attract demo: \"Watch!\" and the hand point at the swinging cake layer before the player has touched anything.",
+   "query": "t=2400&freeze=1",
+   "img": "ad-shell-A.webp",
+   "w": 185,
+   "h": 400
+  },
+  {
+   "t": 6400,
+   "params": [],
+   "state": "The demo fails on purpose: the layer misses, \"Oops!\" and a cake splat on the counter.",
+   "query": "t=6400&freeze=1",
+   "img": "ad-shell-B.webp",
+   "w": 185,
+   "h": 400
+  },
+  {
+   "t": 17000,
+   "params": [],
+   "state": "End card after the win: \"Sweet stack!\", ONE call-to-action button and a small Replay link (an invented bakery).",
+   "query": "t=17000&freeze=1",
+   "img": "ad-shell-C.webp",
+   "w": 185,
+   "h": 400
+  },
+  {
+   "t": 17000,
+   "params": [
+    "brand=kettlebloom"
+   ],
+   "state": "The same ad under a second invented brand: its colours, name and its own call to action.",
+   "query": "t=17000&freeze=1&brand=kettlebloom",
+   "img": "ad-shell-D.webp",
+   "w": 185,
+   "h": 400
+  }
+ ],
  "adaptive-music": [
   {
    "t": 7700,
@@ -1203,6 +1243,48 @@
    "img": "draining-hp-bar-D.webp",
    "w": 640,
    "h": 360
+  }
+ ],
+ "drop-sort": [
+  {
+   "t": 4300,
+   "params": [],
+   "state": "The funny fail: the bread thrown into the Fruit crate, \"Nope!\", a red X, the bread spat back out and a heart lost.",
+   "query": "t=4300&freeze=1",
+   "img": "drop-sort-A.webp",
+   "w": 225,
+   "h": 400
+  },
+  {
+   "t": 30000,
+   "params": [
+    "skin=juice"
+   ],
+   "state": "The invented juice brand skin mid-round on a long streak (x4, +400 pops): the same round, other items and bins.",
+   "query": "t=30000&freeze=1&skin=juice",
+   "img": "drop-sort-B.webp",
+   "w": 225,
+   "h": 400
+  },
+  {
+   "t": 30000,
+   "params": [
+    "skin=recycle"
+   ],
+   "state": "The invented recycling skin with four wheelie bins.",
+   "query": "t=30000&freeze=1&skin=recycle",
+   "img": "drop-sort-C.webp",
+   "w": 225,
+   "h": 400
+  },
+  {
+   "t": 44200,
+   "params": [],
+   "state": "The score card: \"Stall stocked!\", three stars and the score, with an instant replay.",
+   "query": "t=44200&freeze=1",
+   "img": "drop-sort-D.webp",
+   "w": 225,
+   "h": 400
   }
  ],
  "dungeon-floors": [
@@ -2829,6 +2911,46 @@
    "state": "Top-down: the slime, knocked through crates, bumps the boulder ring.",
    "query": "t=3817&freeze=1&view=top",
    "img": "physics-debris-D.webp",
+   "w": 640,
+   "h": 360
+  }
+ ],
+ "pick-door": [
+  {
+   "t": 2700,
+   "params": [],
+   "state": "Which door? Three doors in the moonlit ruins, the cursor door glowing and the hint hand tapping it.",
+   "query": "t=2700&freeze=1",
+   "img": "pick-door-A.webp",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "t": 4450,
+   "params": [],
+   "state": "The funny fail: a boxing glove on a spring bursts out of door III, BONK!.",
+   "query": "t=4450&freeze=1",
+   "img": "pick-door-B.webp",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "t": 8700,
+   "params": [],
+   "state": "The right door: a chest with a gold glow, coins flying, +30 GOLD and the gold counter climbing; the boxing-glove door is boarded up.",
+   "query": "t=8700&freeze=1",
+   "img": "pick-door-C.webp",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "t": 12250,
+   "params": [
+    "autoPick=first"
+   ],
+   "state": "A trap in the lantern market: fire bursts from the crimson door, -8 HP, the hall flashes red.",
+   "query": "t=12250&freeze=1&autoPick=first",
+   "img": "pick-door-D.webp",
    "w": 640,
    "h": 360
   }
