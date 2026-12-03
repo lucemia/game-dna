@@ -2,16 +2,6 @@
  "base": "http://127.0.0.1:53920",
  "visited": [
   {
-   "url": "/site/preview/",
-   "w": 1280,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/",
-   "w": 390,
-   "ok": true
-  },
-  {
    "url": "/site/preview/about/",
    "w": 1280,
    "ok": true
@@ -32,32 +22,12 @@
    "ok": true
   },
   {
-   "url": "/site/preview/basket/",
-   "w": 1280,
-   "ok": true
-  },
-  {
    "url": "/site/preview/start/",
    "w": 1280,
    "ok": true
   },
   {
-   "url": "/site/preview/basket/",
-   "w": 390,
-   "ok": true
-  },
-  {
    "url": "/site/preview/start/",
-   "w": 390,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/tests/",
-   "w": 1280,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/tests/",
    "w": 390,
    "ok": true
   },
@@ -802,16 +772,6 @@
    "ok": true
   },
   {
-   "url": "/site/preview/dna/radial-slowmo/",
-   "w": 1280,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/dna/radial-slowmo/",
-   "w": 390,
-   "ok": true
-  },
-  {
    "url": "/site/preview/dna/rank-positions/",
    "w": 1280,
    "ok": true
@@ -1228,6 +1188,86 @@
   },
   {
    "url": "/site/preview/dna/world-hud/",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/basket/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/basket/",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/tests/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/tests/",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/beat-pose/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/beat-pose/",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/call-response/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/call-response/",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/radial-slowmo/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/radial-slowmo/",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/rhythm-grade/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/rhythm-grade/",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/rhythm-stage/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/rhythm-stage/",
    "w": 390,
    "ok": true
   }
@@ -1446,6 +1486,15 @@
   "/elements/beat-judge/demo/index.html": [
    "200"
   ],
+  "/elements/beat-judge/module/beat-judge.js": [
+   "200"
+  ],
+  "/elements/beat-pose/demo/art.js": [
+   "200"
+  ],
+  "/elements/beat-pose/demo/index.html": [
+   "200"
+  ],
   "/elements/belt-depth/demo/index.html": [
    "200"
   ],
@@ -1483,6 +1532,12 @@
    "200"
   ],
   "/elements/bullet-patterns/module/bullet-patterns.js": [
+   "200"
+  ],
+  "/elements/call-response/demo/art.js": [
+   "200"
+  ],
+  "/elements/call-response/demo/index.html": [
    "200"
   ],
   "/elements/camera-director/demo/index.html": [
@@ -1546,6 +1601,9 @@
    "200"
   ],
   "/elements/chip-music/demo/index.html": [
+   "200"
+  ],
+  "/elements/chip-music/module/chip-music.js": [
    "200"
   ],
   "/elements/clash-cutin/demo/index.html": [
@@ -2100,6 +2158,18 @@
   "/elements/raycast-dungeon/demo/index.html": [
    "200"
   ],
+  "/elements/rhythm-grade/demo/art.js": [
+   "200"
+  ],
+  "/elements/rhythm-grade/demo/index.html": [
+   "200"
+  ],
+  "/elements/rhythm-stage/demo/index.html": [
+   "200"
+  ],
+  "/elements/rhythm-stage/starter/art/forge-art.js": [
+   "200"
+  ],
   "/elements/ribbon-trails/demo/index.html": [
    "200"
   ],
@@ -2424,6 +2494,12 @@
   "/site/assets/frames/beat-judge-poster.webp": [
    "200"
   ],
+  "/site/assets/frames/beat-pose-poster.webp": [
+   "200"
+  ],
+  "/site/assets/frames/beat-pose.webp": [
+   "200"
+  ],
   "/site/assets/frames/belt-depth-poster.webp": [
    "200"
   ],
@@ -2449,6 +2525,12 @@
    "200"
   ],
   "/site/assets/frames/bullet-patterns-poster.webp": [
+   "200"
+  ],
+  "/site/assets/frames/call-response-poster.webp": [
+   "200"
+  ],
+  "/site/assets/frames/call-response.webp": [
    "200"
   ],
   "/site/assets/frames/camera-director-poster.webp": [
@@ -2718,6 +2800,18 @@
   "/site/assets/frames/raycast-dungeon-poster.webp": [
    "200"
   ],
+  "/site/assets/frames/rhythm-grade-poster.webp": [
+   "200"
+  ],
+  "/site/assets/frames/rhythm-grade.webp": [
+   "200"
+  ],
+  "/site/assets/frames/rhythm-stage-poster.webp": [
+   "200"
+  ],
+  "/site/assets/frames/rhythm-stage.webp": [
+   "200"
+  ],
   "/site/assets/frames/ribbon-trails-poster.webp": [
    "200"
   ],
@@ -2979,6 +3073,18 @@
   "/site/assets/moments/beat-judge-D.webp": [
    "200"
   ],
+  "/site/assets/moments/beat-pose-A.webp": [
+   "200"
+  ],
+  "/site/assets/moments/beat-pose-B.webp": [
+   "200"
+  ],
+  "/site/assets/moments/beat-pose-C.webp": [
+   "200"
+  ],
+  "/site/assets/moments/beat-pose-D.webp": [
+   "200"
+  ],
   "/site/assets/moments/belt-depth-A.webp": [
    "200"
   ],
@@ -3061,6 +3167,18 @@
    "200"
   ],
   "/site/assets/moments/bullet-patterns-D.webp": [
+   "200"
+  ],
+  "/site/assets/moments/call-response-A.webp": [
+   "200"
+  ],
+  "/site/assets/moments/call-response-B.webp": [
+   "200"
+  ],
+  "/site/assets/moments/call-response-C.webp": [
+   "200"
+  ],
+  "/site/assets/moments/call-response-D.webp": [
    "200"
   ],
   "/site/assets/moments/camera-director-A.webp": [
@@ -3819,6 +3937,30 @@
   "/site/assets/moments/raycast-dungeon-D.webp": [
    "200"
   ],
+  "/site/assets/moments/rhythm-grade-A.webp": [
+   "200"
+  ],
+  "/site/assets/moments/rhythm-grade-B.webp": [
+   "200"
+  ],
+  "/site/assets/moments/rhythm-grade-C.webp": [
+   "200"
+  ],
+  "/site/assets/moments/rhythm-grade-D.webp": [
+   "200"
+  ],
+  "/site/assets/moments/rhythm-stage-A.webp": [
+   "200"
+  ],
+  "/site/assets/moments/rhythm-stage-B.webp": [
+   "200"
+  ],
+  "/site/assets/moments/rhythm-stage-C.webp": [
+   "200"
+  ],
+  "/site/assets/moments/rhythm-stage-D.webp": [
+   "200"
+  ],
   "/site/assets/moments/ribbon-trails-A.webp": [
    "200"
   ],
@@ -4431,6 +4573,9 @@
   "/site/preview/dna/beat-judge/": [
    "200"
   ],
+  "/site/preview/dna/beat-pose/": [
+   "200"
+  ],
   "/site/preview/dna/belt-depth/": [
    "200"
   ],
@@ -4450,6 +4595,9 @@
    "200"
   ],
   "/site/preview/dna/bullet-patterns/": [
+   "200"
+  ],
+  "/site/preview/dna/call-response/": [
    "200"
   ],
   "/site/preview/dna/camera-director/": [
@@ -4641,6 +4789,12 @@
   "/site/preview/dna/raycast-dungeon/": [
    "200"
   ],
+  "/site/preview/dna/rhythm-grade/": [
+   "200"
+  ],
+  "/site/preview/dna/rhythm-stage/": [
+   "200"
+  ],
   "/site/preview/dna/ribbon-trails/": [
    "200"
   ],
@@ -4803,27 +4957,6 @@
  },
  "visible": [
   {
-   "page": "/site/preview/",
-   "w": 1280,
-   "frame": "/site/preview/",
-   "hit": "Codex",
-   "ctx": "glish, written for a game your agent has never seen. Paste it into Claude Code, Codex, Cursor or any coding agent.  JS damage-pop.js 56 KB \u00b7 one file \u00b7 no dependenci"
-  },
-  {
-   "page": "/site/preview/",
-   "w": 390,
-   "frame": "/site/preview/",
-   "hit": "Codex",
-   "ctx": "glish, written for a game your agent has never seen. Paste it into Claude Code, Codex, Cursor or any coding agent.  JS damage-pop.js 56 KB \u00b7 one file \u00b7 no dependenci"
-  },
-  {
-   "page": "/site/preview/basket/",
-   "w": 1280,
-   "frame": "/site/preview/basket/",
-   "hit": "judge",
-   "ctx": "ming-bar minigame Add-on Procedural sound effects Add-on Chip music Add-on Beat judge Add-on Adaptive music Add-on Shop & inventory grid Add-on Level-up stat growth "
-  },
-  {
    "page": "/site/preview/start/",
    "w": 1280,
    "frame": "/site/preview/start/",
@@ -4831,32 +4964,11 @@
    "ctx": " need a browser game (one HTML file is enough) and a coding agent: Claude Code, Codex, Cursor or similar.  1 Pick an element  Play a few demos and choose one that fi"
   },
   {
-   "page": "/site/preview/basket/",
-   "w": 390,
-   "frame": "/site/preview/basket/",
-   "hit": "judge",
-   "ctx": "ming-bar minigame Add-on Procedural sound effects Add-on Chip music Add-on Beat judge Add-on Adaptive music Add-on Shop & inventory grid Add-on Level-up stat growth "
-  },
-  {
    "page": "/site/preview/start/",
    "w": 390,
    "frame": "/site/preview/start/",
    "hit": "Codex",
    "ctx": " need a browser game (one HTML file is enough) and a coding agent: Claude Code, Codex, Cursor or similar.  1 Pick an element  Play a few demos and choose one that fi"
-  },
-  {
-   "page": "/site/preview/tests/",
-   "w": 1280,
-   "frame": "/site/preview/tests/",
-   "hit": "judge",
-   "ctx": " effects\t7.8 1 round\t6/6\t 2 rounds  Chip music\t7.6 4 rounds\t6/9\t 2 rounds  Beat judge\t7.7 2 rounds\t6/6\t 1 round  Adaptive music\t7.8 2 rounds\t6/9\t 2 rounds  Shop & in"
-  },
-  {
-   "page": "/site/preview/tests/",
-   "w": 390,
-   "frame": "/site/preview/tests/",
-   "hit": "judge",
-   "ctx": " effects\t7.8 1 round\t6/6\t 2 rounds  Chip music\t7.6 4 rounds\t6/9\t 2 rounds  Beat judge\t7.7 2 rounds\t6/6\t 1 round  Adaptive music\t7.8 2 rounds\t6/9\t 2 rounds  Shop & in"
   },
   {
    "page": "/site/preview/blog/how-game-dna-works/",
@@ -5039,6 +5151,104 @@
    "frame": "/elements/normal-maps/demo/index.html",
    "hit": "Codex",
    "ctx": "ame post with its lantern out, so a game can show an inactive lamp) is a single Codex edit of the lamppost. Regenerating means: make your own sprite with the style l"
+  },
+  {
+   "page": "/site/preview/",
+   "w": 1280,
+   "frame": "/site/preview/",
+   "hit": "Codex",
+   "ctx": "glish, written for a game your agent has never seen. Paste it into Claude Code, Codex, Cursor or any coding agent.  JS damage-pop.js 56 KB \u00b7 one file \u00b7 no dependenci"
+  },
+  {
+   "page": "/site/preview/",
+   "w": 390,
+   "frame": "/site/preview/",
+   "hit": "Codex",
+   "ctx": "glish, written for a game your agent has never seen. Paste it into Claude Code, Codex, Cursor or any coding agent.  JS damage-pop.js 56 KB \u00b7 one file \u00b7 no dependenci"
+  },
+  {
+   "page": "/site/preview/basket/",
+   "w": 1280,
+   "frame": "/site/preview/basket/",
+   "hit": "judge",
+   "ctx": "ming-bar minigame Add-on Procedural sound effects Add-on Chip music Add-on Beat judge Add-on Adaptive music Add-on One-button rhythm stage Starter game Call-and-resp"
+  },
+  {
+   "page": "/site/preview/basket/",
+   "w": 390,
+   "frame": "/site/preview/basket/",
+   "hit": "judge",
+   "ctx": "ming-bar minigame Add-on Procedural sound effects Add-on Chip music Add-on Beat judge Add-on Adaptive music Add-on One-button rhythm stage Starter game Call-and-resp"
+  },
+  {
+   "page": "/site/preview/tests/",
+   "w": 1280,
+   "frame": "/site/preview/tests/",
+   "hit": "judge",
+   "ctx": " effects\t7.8 1 round\t6/6\t 2 rounds  Chip music\t7.6 4 rounds\t6/9\t 2 rounds  Beat judge\t7.7 2 rounds\t6/6\t 1 round  Adaptive music\t7.8 2 rounds\t6/9\t 2 rounds  One-butto"
+  },
+  {
+   "page": "/site/preview/tests/",
+   "w": 390,
+   "frame": "/site/preview/tests/",
+   "hit": "judge",
+   "ctx": " effects\t7.8 1 round\t6/6\t 2 rounds  Chip music\t7.6 4 rounds\t6/9\t 2 rounds  Beat judge\t7.7 2 rounds\t6/6\t 1 round  Adaptive music\t7.8 2 rounds\t6/9\t 2 rounds  One-butto"
+  },
+  {
+   "page": "/site/preview/dna/beat-pose/",
+   "w": 1280,
+   "frame": "/elements/beat-pose/demo/index.html",
+   "hit": "judge",
+   "ctx": "to start Autoplay: on Stop the music Fumble a beat (X) BEAT SOURCE Band music + judge Own tempo clock Tempo (own clock) 116 bpm GROOVE Amount 1.00 Squash on the beat"
+  },
+  {
+   "page": "/site/preview/dna/beat-pose/",
+   "w": 390,
+   "frame": "/elements/beat-pose/demo/index.html",
+   "hit": "judge",
+   "ctx": "to start Autoplay: on Stop the music Fumble a beat (X) BEAT SOURCE Band music + judge Own tempo clock Tempo (own clock) 116 bpm GROOVE Amount 1.00 Squash on the beat"
+  },
+  {
+   "page": "/site/preview/dna/rhythm-grade/",
+   "w": 1280,
+   "frame": "/site/preview/dna/rhythm-grade/",
+   "hit": "judge",
+   "ctx": "hing generated. About the art  WHAT IT DOES  A grading layer on top of the beat judge: a fourth tier, Barely, at the outer edge of the Good window.  MADE FOR rhythm "
+  },
+  {
+   "page": "/site/preview/dna/rhythm-grade/",
+   "w": 1280,
+   "frame": "/site/preview/dna/rhythm-grade/",
+   "hit": "judge",
+   "ctx": "ini-games (a graded song with sections) turn-based or action games that already judge an action on the beat (Beat judge) any level, wave or song that should end on a"
+  },
+  {
+   "page": "/site/preview/dna/rhythm-grade/",
+   "w": 1280,
+   "frame": "/site/preview/dna/rhythm-grade/",
+   "hit": "judge",
+   "ctx": "ions) turn-based or action games that already judge an action on the beat (Beat judge) any level, wave or song that should end on a short, readable verdict  Tested: "
+  },
+  {
+   "page": "/site/preview/dna/rhythm-grade/",
+   "w": 390,
+   "frame": "/site/preview/dna/rhythm-grade/",
+   "hit": "judge",
+   "ctx": "hing generated. About the art  WHAT IT DOES  A grading layer on top of the beat judge: a fourth tier, Barely, at the outer edge of the Good window.  MADE FOR rhythm "
+  },
+  {
+   "page": "/site/preview/dna/rhythm-grade/",
+   "w": 390,
+   "frame": "/site/preview/dna/rhythm-grade/",
+   "hit": "judge",
+   "ctx": "ini-games (a graded song with sections) turn-based or action games that already judge an action on the beat (Beat judge) any level, wave or song that should end on a"
+  },
+  {
+   "page": "/site/preview/dna/rhythm-grade/",
+   "w": 390,
+   "frame": "/site/preview/dna/rhythm-grade/",
+   "hit": "judge",
+   "ctx": "ions) turn-based or action games that already judge an action on the beat (Beat judge) any level, wave or song that should end on a short, readable verdict  Tested: "
   }
  ],
  "external": [],

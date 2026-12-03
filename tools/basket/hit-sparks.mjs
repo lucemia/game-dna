@@ -65,6 +65,12 @@ export default {
         feedback: '`onHitStop: ms => game.hitStop(ms)`, `onShake: (px, ms) => game.shake(px, ms)`.',
         clock: 'In `update(game, {dt, frozen})`: `fx.update(frozen ? 0 : dt * 1000)` (dt is in seconds).',
         draw: '`fx.draw(g, -cam.x, -cam.y)` in the effects slot'
+      },
+      'rhythm-stage': {
+        hitMap: 'In `onHit(hit, game)`: `fx.hit(hit.x, hit.y, {kind: hit.heavy ? \'ring\' : \'auto\', dir: hit.dir, crit: hit.crit, target: hit.target, from: hit.from})`, once per call.',
+        feedback: '`onHitStop: () => {}` (a rhythm stage never pauses: the song and the judge run on the music clock; or pass `hitstop: 0`), `onShake: (px, ms) => GAME.shake(px, Math.ceil(ms * 60 / 1000))`. On this starter leave `view` out of `create` (create keeps a copy and the field changes with the window); the Draw step clips to the live field instead.',
+        clock: 'In `update(game, info)`: `fx.update(info.dt)`.',
+        draw: 'when `layer === \'fx\'`: `const f = GAME.fieldRect(); g.save(); g.beginPath(); g.rect(f.x, f.y, f.w, f.h); g.clip(); fx.draw(g); g.restore();` (the live field every frame; the hit points are CSS px)'
       }
     }
   },

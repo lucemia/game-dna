@@ -241,6 +241,44 @@
    "h": 400
   }
  ],
+ "beat-pose": [
+  {
+   "t": 4170,
+   "params": [],
+   "state": "Downbeat: the whole band dips together on bar 3 beat 1, the first beat lamp lit, PERFECT for the drummer.",
+   "query": "t=4170&freeze=1",
+   "img": "beat-pose-A.webp",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "t": 5115,
+   "params": [],
+   "state": "Just before a beat: mallets, tambourine and strumming hand raised, bodies rising (the tell).",
+   "query": "t=5115&freeze=1",
+   "img": "beat-pose-B.webp",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "t": 7200,
+   "params": [],
+   "state": "A press 190 ms late: MISS, the drummer stumbles while the band keeps the groove.",
+   "query": "t=7200&freeze=1",
+   "img": "beat-pose-C.webp",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "t": 23000,
+   "params": [],
+   "state": "Music stopped: everyone at rest, the beat lamps dark.",
+   "query": "t=23000&freeze=1",
+   "img": "beat-pose-D.webp",
+   "w": 640,
+   "h": 360
+  }
+ ],
  "belt-depth": [
   {
    "t": 1990,
@@ -514,6 +552,44 @@
    "state": "Hit: the hero flashes white and nearby bullets fade into sparks.",
    "query": "t=1250&freeze=1&auto=0",
    "img": "bullet-patterns-D.webp",
+   "w": 640,
+   "h": 360
+  }
+ ],
+ "call-response": [
+  {
+   "t": 2250,
+   "params": [],
+   "state": "The tell: the golem raises its fist and the plate reads READY one beat before the first call note.",
+   "query": "t=2250&freeze=1",
+   "img": "call-response-A.webp",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "t": 6040,
+   "params": [],
+   "state": "A block on the answer beat: the punch meets the raised shield, a spark and BLOCK! over gold sockets.",
+   "query": "t=6040&freeze=1",
+   "img": "call-response-B.webp",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "t": 15380,
+   "params": [],
+   "state": "No press: the fist lands, a heart empties, and the socket shows a red cross and MISS.",
+   "query": "t=15380&freeze=1",
+   "img": "call-response-C.webp",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "t": 19560,
+   "params": [],
+   "state": "A feint ends on a purple diamond: the hero hops back, DODGE!.",
+   "query": "t=19560&freeze=1",
+   "img": "call-response-D.webp",
    "w": 640,
    "h": 360
   }
@@ -3115,6 +3191,90 @@
    "page": "starter",
    "w": 640,
    "h": 384
+  }
+ ],
+ "rhythm-grade": [
+  {
+   "t": 4600,
+   "params": [],
+   "state": "The tell: the drill master raises his sword one beat before the first cue; its note on the cue strip.",
+   "query": "t=4600&freeze=1",
+   "img": "rhythm-grade-A.webp",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "t": 11800,
+   "params": [],
+   "state": "BARELY: a press at the edge of the window, a wobbling word and a small jolt.",
+   "query": "t=11800&freeze=1",
+   "img": "rhythm-grade-B.webp",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "t": 24500,
+   "params": [
+    "challenge=1"
+   ],
+   "state": "Perfect challenge: one slip in Steady ends it; TRY AGAIN with the comment from that section.",
+   "query": "t=24500&freeze=1&challenge=1",
+   "img": "rhythm-grade-C.webp",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "t": 46000,
+   "params": [],
+   "state": "Results: SUPERB at 89 %, the skill star struck, and the comment names the weakest section.",
+   "query": "t=46000&freeze=1",
+   "img": "rhythm-grade-D.webp",
+   "w": 640,
+   "h": 360
+  }
+ ],
+ "rhythm-stage": [
+  {
+   "t": 9300,
+   "params": [],
+   "state": "The master raises her hammer one beat before her blow (the tell); its ring is already on the rail.",
+   "query": "t=9300&freeze=1",
+   "img": "rhythm-stage-A.webp",
+   "page": "starter",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "t": 6300,
+   "params": [],
+   "state": "The answer bar is lit: the apprentice struck on the beat, the ring fills gold and PERFECT rises.",
+   "query": "t=6300&freeze=1",
+   "img": "rhythm-stage-B.webp",
+   "page": "starter",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "t": 7420,
+   "params": [
+    "automode=beat1"
+   ],
+   "state": "A missed note: a red X on the rail and MISS; the apprentice hops shaking his hand, the master holds her brow.",
+   "query": "t=7420&freeze=1&automode=beat1",
+   "img": "rhythm-stage-C.webp",
+   "page": "starter",
+   "w": 640,
+   "h": 360
+  },
+  {
+   "t": 82500,
+   "params": [],
+   "state": "Results: Superb!, the finished sword, a comment and a bar per part; both smiths celebrate.",
+   "query": "t=82500&freeze=1",
+   "img": "rhythm-stage-D.webp",
+   "page": "starter",
+   "w": 640,
+   "h": 360
   }
  ],
  "ribbon-trails": [

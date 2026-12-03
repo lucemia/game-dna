@@ -31,6 +31,16 @@ export default {
     '`press(` appears once, inside the action\'s function, guarded by a stored real input event.',
     '`update(` is reached in every scene, also while `busy()`; `create` runs once; the module file is unchanged.'
   ],
+  // Starter basket (FORMAT v1.2): how this addon plugs into a system starter's extension points ({{with.*}}).
+  addon: {
+    steps: [['In this starter', '{{with.have}}']],
+    checks: ['Every strike is judged once, by the one beat-judge instance (no second beat track, no second calibration window).'],
+    with: {
+      'rhythm-stage': {
+        have: 'Already there: the starter loads `beat-judge.js` and creates the one F-04 instance as `GAME.beat`; every strike goes through it inside `GAME.stage.press(ev)`, and C opens its calibration. Do not load it again, create a second instance or call `press()` yourself; give `GAME.beat` to the other addons as their beat source and judge.'
+      }
+    }
+  },
   offers: {
     'ui-rects': { title: 'beat track rect', text: '`beat.lastDrawn()` lists the track and calibration window rects; add them to the other element\'s UI rects so toasts or numbers never land on them.' },
     'events': { title: 'ratings and beats for other elements', text: '`onRate(r)`: a Perfect can trigger a hit-stop, sparks or a damage-number style; `onBeat(b)`: pulse lights or bob sprites on the beat (`b.down` = bar start).' }

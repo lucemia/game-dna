@@ -662,6 +662,21 @@
    }
   },
   {
+   "id": "rhythm-grade",
+   "name": "Rhythm grade & barely feedback",
+   "description": "A grading layer on top of the beat reviewer: a fourth tier, Barely, at the outer edge of the Good window; a sound for every tier scheduled on the beat it answered (a late press sounds at its press) and a small animation for every tier above the player (Perfect bursts, Good settles, Barely teeters with a sweat drop, Miss drops with a puff); and when the song or level ends, a results card with three grades, a bar per section and one comment picked from the worst section and what cost it the most. Optional perfect challenge (the first miss ends the run) and one hidden skill-star beat. Grades, weights, the barely edge and the comment rules are plain data with a checker.",
+   "line": "A grading layer on top of the beat reviewer: a fourth tier, Barely, at the outer edge of the Good window.",
+   "category": "UI & text",
+   "kind": "add-on",
+   "aiArt": true,
+   "paths": {
+    "page": "site/preview/dna/rhythm-grade/",
+    "prompt": "site/preview/dna/rhythm-grade/prompt.md",
+    "module": "elements/rhythm-grade/module/rhythm-grade.js",
+    "demo": "elements/rhythm-grade/demo/index.html"
+   }
+  },
+  {
    "id": "palette-swap",
    "name": "Palette-swap variants",
    "description": "One sprite, many looks without new art: the module finds the sprite's colour ramps (clothing, body, skin, steel, outline) and maps them dark-to-light onto new ramps, giving team colours (blue, red, green, yellow), elite and rare foes, poison, stone, frozen, a pulsing low-HP tint and a greyed 'already acted' look, combinable with '+'. Every (sprite, variant) is built once and cached; the game only changes the image it passes to drawImage.",
@@ -962,6 +977,21 @@
    }
   },
   {
+   "id": "beat-pose",
+   "name": "Beat-synced animation",
+   "description": "Every character and prop the game already draws moves on the beat: a rise and a lean back just before each beat (the tell), a squash right on it (deeper on the bar's first beat), then a bounce, sway, hop, float or glow, an accent when the player lands a beat and a stumble when they miss one. It reads only the beat phase (from the game's chip music or beat reviewer, or its own tempo clock with a soft woodblock tick scheduled on the audio clock) and transforms each sprite about its feet, so hit boxes and rules never change; games with frames get pose names (rest, ready, hit, stumble) to pick them. With the sound off you can still see the beat. Groove styles are plain data with a headless checker.",
+   "line": "Every character and prop the game already draws moves on the beat: a rise and a lean back just before each beat (the tell).",
+   "category": "Effects & feel",
+   "kind": "add-on",
+   "aiArt": true,
+   "paths": {
+    "page": "site/preview/dna/beat-pose/",
+    "prompt": "site/preview/dna/beat-pose/prompt.md",
+    "module": "elements/beat-pose/module/beat-pose.js",
+    "demo": "elements/beat-pose/demo/index.html"
+   }
+  },
+  {
    "id": "timing-bar",
    "name": "Timing-bar minigame",
    "description": "Any 'skill check' moment (picking a lock, a timed attack bonus, forging, reeling in a fish) opens a small window with a bar: a marker sweeps across bevelled miss / good / great / perfect zones and the player stops it with one press; a grade word pops, the window closes, and the game gets {grade, offset} back. Optional multi-press sequences, difficulty presets, an assist mode, and an autoplay hook that resolves at a fixed grade so ?auto=1 runs end the same.",
@@ -1034,6 +1064,36 @@
     "prompt": "site/preview/dna/adaptive-music/prompt.md",
     "module": "elements/adaptive-music/module/adaptive-music.js",
     "demo": "elements/adaptive-music/demo/index.html"
+   }
+  },
+  {
+   "id": "rhythm-stage",
+   "name": "One-button rhythm stage",
+   "description": "A call-and-response rhythm mini-game on one key: a character calls a rhythm in one bar and the player answers it on the same beats one bar later; a held key is a second action (press on one beat, release on a later one). Every cue has a visible tell at least a beat ahead (the caller raises the hammer, the answer rings appear on a call / answer rail the moment she calls), every press is judged through Beat reviewer beat-reviewer at its event time against the chart note, and the sounds are scheduled on the beat on the audio clock, never at the key press. Misses play a comic fumble and the song never stops; the results card gives one of three grades with a comment picked from the weakest part. Charts (bars, cue types, off-beats, swing, triplets, holds) are plain data with a headless checker. The starter is The Night Forge: a master smith and her apprentice in a painted village forge.",
+   "line": "A call-and-response rhythm mini-game on one key: a character calls a rhythm in one bar and the player answers it on the same beats one bar later.",
+   "category": "Audio & rhythm",
+   "kind": "system",
+   "aiArt": false,
+   "paths": {
+    "page": "site/preview/dna/rhythm-stage/",
+    "prompt": "site/preview/dna/rhythm-stage/prompt.md",
+    "module": "elements/rhythm-stage/module/rhythm-stage.js",
+    "demo": "elements/rhythm-stage/demo/index.html"
+   }
+  },
+  {
+   "id": "call-response",
+   "name": "Call-and-response cues",
+   "description": "A cue engine for rhythm moments: a caller shows a rhythm on the beat and the player repeats it a set number of beats later. Every cue reads with the sound off: a tell icon (raised fist, lantern, eye or a 3-2-1 count) at least one beat before the first call note, a lamp per call note on its beat, and an answer socket with a sweeping ring for every press that is due, filled with Perfect, Good or Miss. Sounds are scheduled on the beat on the audio clock, presses are judged at the key event, and a press with nothing due is left to the game. Patterns are plain data with a headless checker; the game keeps its own damage and only learns when a cue shows and when each press is due.",
+   "line": "A cue engine for rhythm moments: a caller shows a rhythm on the beat and the player repeats it a set number of beats later.",
+   "category": "Audio & rhythm",
+   "kind": "add-on",
+   "aiArt": true,
+   "paths": {
+    "page": "site/preview/dna/call-response/",
+    "prompt": "site/preview/dna/call-response/prompt.md",
+    "module": "elements/call-response/module/call-response.js",
+    "demo": "elements/call-response/demo/index.html"
    }
   },
   {

@@ -2,12 +2,14 @@
 
 Most art in Game DNA is drawn in code. Some demo art was made with an AI image generator: OpenAI image generation, used through Codex. The game code, the pixel art drawn in code and the prompts are our own. Pages whose demo shows AI pictures are marked with ✦ AI art. The element modules never call an image generator.
 
-## Elements whose demo shows AI-generated pictures (39)
+## Elements whose demo shows AI-generated pictures (42)
 
 - Art-direction lock (`art-direction-lock`)
 - World-space bark bubbles (`bark-bubbles`)
+- Beat-synced animation (`beat-pose`)
 - Painted billboard sprites in a 3D diorama (`billboard-sprites-3d`)
 - Bloom & glow (`bloom-glow`)
+- Call-and-response cues (`call-response`)
 - Camera director (`camera-director`)
 - Card illustrations (`card-art`)
 - Card battle with intents (`card-battle`)
@@ -30,6 +32,7 @@ Most art in Game DNA is drawn in code. Some demo art was made with an AI image g
 - UI frames & icon sheet (`painted-ui`)
 - Physics debris & breakables (`physics-debris`)
 - Rank positions & skill reach (`rank-positions`)
+- Rhythm grade & barely feedback (`rhythm-grade`)
 - Ribbon trails (`ribbon-trails`)
 - Branching run map (`run-map`)
 - Screen-space distortion (`screen-distortion`)
@@ -52,6 +55,7 @@ Demos that draw these heroes:
 
 - Painted billboard sprites in a 3D diorama (`billboard-sprites-3d`)
 - Bloom & glow (`bloom-glow`)
+- Call-and-response cues (`call-response`)
 - Camera director (`camera-director`)
 - Card illustrations (`card-art`)
 - Colour grading LUT (`color-grade-lut`)
@@ -60,6 +64,7 @@ Demos that draw these heroes:
 - Modern particle system (`modern-particles`)
 - Painted parallax layers (`painted-parallax`)
 - Rank positions & skill reach (`rank-positions`)
+- Rhythm grade & barely feedback (`rhythm-grade`)
 - Ribbon trails (`ribbon-trails`)
 - Branching run map (`run-map`)
 - Screen-space distortion (`screen-distortion`)
@@ -75,8 +80,10 @@ Demos that draw these heroes:
 
 The painted sprites, props and backgrounds in the shared demo kit are AI-generated. Demos that use the kit:
 
+- Beat-synced animation (`beat-pose`)
 - Painted billboard sprites in a 3D diorama (`billboard-sprites-3d`)
 - Bloom & glow (`bloom-glow`)
+- Call-and-response cues (`call-response`)
 - Camera director (`camera-director`)
 - Card illustrations (`card-art`)
 - Colour grading LUT (`color-grade-lut`)
@@ -94,6 +101,7 @@ The painted sprites, props and backgrounds in the shared demo kit are AI-generat
 - Painted parallax layers (`painted-parallax`)
 - Physics debris & breakables (`physics-debris`)
 - Rank positions & skill reach (`rank-positions`)
+- Rhythm grade & barely feedback (`rhythm-grade`)
 - Ribbon trails (`ribbon-trails`)
 - Branching run map (`run-map`)
 - Screen-space distortion (`screen-distortion`)

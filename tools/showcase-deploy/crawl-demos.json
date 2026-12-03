@@ -2390,6 +2390,86 @@
    "url": "/elements/torch-meter/demo/index.html",
    "w": 390,
    "ok": true
+  },
+  {
+   "url": "/site/preview/dna/beat-pose/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/beat-pose/",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/call-response/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/call-response/",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/rhythm-grade/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/rhythm-grade/",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/rhythm-stage/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/rhythm-stage/",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/elements/beat-pose/demo/index.html",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/elements/beat-pose/demo/index.html",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/elements/call-response/demo/index.html",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/elements/call-response/demo/index.html",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/elements/rhythm-grade/demo/index.html",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/elements/rhythm-grade/demo/index.html",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/elements/rhythm-stage/demo/index.html",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/elements/rhythm-stage/demo/index.html",
+   "w": 390,
+   "ok": true
   }
  ],
  "requests": {
@@ -2606,6 +2686,15 @@
   "/elements/beat-judge/demo/index.html": [
    "200"
   ],
+  "/elements/beat-judge/module/beat-judge.js": [
+   "200"
+  ],
+  "/elements/beat-pose/demo/art.js": [
+   "200"
+  ],
+  "/elements/beat-pose/demo/index.html": [
+   "200"
+  ],
   "/elements/belt-depth/demo/index.html": [
    "200"
   ],
@@ -2643,6 +2732,12 @@
    "200"
   ],
   "/elements/bullet-patterns/module/bullet-patterns.js": [
+   "200"
+  ],
+  "/elements/call-response/demo/art.js": [
+   "200"
+  ],
+  "/elements/call-response/demo/index.html": [
    "200"
   ],
   "/elements/camera-director/demo/index.html": [
@@ -2706,6 +2801,9 @@
    "200"
   ],
   "/elements/chip-music/demo/index.html": [
+   "200"
+  ],
+  "/elements/chip-music/module/chip-music.js": [
    "200"
   ],
   "/elements/clash-cutin/demo/index.html": [
@@ -3260,6 +3358,18 @@
   "/elements/raycast-dungeon/demo/index.html": [
    "200"
   ],
+  "/elements/rhythm-grade/demo/art.js": [
+   "200"
+  ],
+  "/elements/rhythm-grade/demo/index.html": [
+   "200"
+  ],
+  "/elements/rhythm-stage/demo/index.html": [
+   "200"
+  ],
+  "/elements/rhythm-stage/starter/art/forge-art.js": [
+   "200"
+  ],
   "/elements/ribbon-trails/demo/index.html": [
    "200"
   ],
@@ -3584,6 +3694,12 @@
   "/site/assets/frames/beat-judge-poster.webp": [
    "200"
   ],
+  "/site/assets/frames/beat-pose-poster.webp": [
+   "200"
+  ],
+  "/site/assets/frames/beat-pose.webp": [
+   "200"
+  ],
   "/site/assets/frames/belt-depth-poster.webp": [
    "200"
   ],
@@ -3609,6 +3725,12 @@
    "200"
   ],
   "/site/assets/frames/bullet-patterns-poster.webp": [
+   "200"
+  ],
+  "/site/assets/frames/call-response-poster.webp": [
+   "200"
+  ],
+  "/site/assets/frames/call-response.webp": [
    "200"
   ],
   "/site/assets/frames/camera-director-poster.webp": [
@@ -3875,6 +3997,18 @@
   "/site/assets/frames/raycast-dungeon-poster.webp": [
    "200"
   ],
+  "/site/assets/frames/rhythm-grade-poster.webp": [
+   "200"
+  ],
+  "/site/assets/frames/rhythm-grade.webp": [
+   "200"
+  ],
+  "/site/assets/frames/rhythm-stage-poster.webp": [
+   "200"
+  ],
+  "/site/assets/frames/rhythm-stage.webp": [
+   "200"
+  ],
   "/site/assets/frames/ribbon-trails-poster.webp": [
    "200"
   ],
@@ -4133,6 +4267,18 @@
   "/site/assets/moments/beat-judge-D.webp": [
    "200"
   ],
+  "/site/assets/moments/beat-pose-A.webp": [
+   "200"
+  ],
+  "/site/assets/moments/beat-pose-B.webp": [
+   "200"
+  ],
+  "/site/assets/moments/beat-pose-C.webp": [
+   "200"
+  ],
+  "/site/assets/moments/beat-pose-D.webp": [
+   "200"
+  ],
   "/site/assets/moments/belt-depth-A.webp": [
    "200"
   ],
@@ -4215,6 +4361,18 @@
    "200"
   ],
   "/site/assets/moments/bullet-patterns-D.webp": [
+   "200"
+  ],
+  "/site/assets/moments/call-response-A.webp": [
+   "200"
+  ],
+  "/site/assets/moments/call-response-B.webp": [
+   "200"
+  ],
+  "/site/assets/moments/call-response-C.webp": [
+   "200"
+  ],
+  "/site/assets/moments/call-response-D.webp": [
    "200"
   ],
   "/site/assets/moments/camera-director-A.webp": [
@@ -4973,6 +5131,30 @@
   "/site/assets/moments/raycast-dungeon-D.webp": [
    "200"
   ],
+  "/site/assets/moments/rhythm-grade-A.webp": [
+   "200"
+  ],
+  "/site/assets/moments/rhythm-grade-B.webp": [
+   "200"
+  ],
+  "/site/assets/moments/rhythm-grade-C.webp": [
+   "200"
+  ],
+  "/site/assets/moments/rhythm-grade-D.webp": [
+   "200"
+  ],
+  "/site/assets/moments/rhythm-stage-A.webp": [
+   "200"
+  ],
+  "/site/assets/moments/rhythm-stage-B.webp": [
+   "200"
+  ],
+  "/site/assets/moments/rhythm-stage-C.webp": [
+   "200"
+  ],
+  "/site/assets/moments/rhythm-stage-D.webp": [
+   "200"
+  ],
   "/site/assets/moments/ribbon-trails-A.webp": [
    "200"
   ],
@@ -5585,6 +5767,9 @@
   "/site/preview/dna/beat-judge/": [
    "200"
   ],
+  "/site/preview/dna/beat-pose/": [
+   "200"
+  ],
   "/site/preview/dna/belt-depth/": [
    "200"
   ],
@@ -5604,6 +5789,9 @@
    "200"
   ],
   "/site/preview/dna/bullet-patterns/": [
+   "200"
+  ],
+  "/site/preview/dna/call-response/": [
    "200"
   ],
   "/site/preview/dna/camera-director/": [
@@ -5793,6 +5981,12 @@
    "200"
   ],
   "/site/preview/dna/raycast-dungeon/": [
+   "200"
+  ],
+  "/site/preview/dna/rhythm-grade/": [
+   "200"
+  ],
+  "/site/preview/dna/rhythm-stage/": [
    "200"
   ],
   "/site/preview/dna/ribbon-trails/": [
@@ -6655,6 +6849,146 @@
    "frame": "/elements/painted-ui/demo/index.html",
    "hit": "Codex",
    "ctx": "+ painted kit attached What ships: files and their record  Every file lists the Codex run it came from (prompt, GEN.md, model and effort read back from the session, "
+  },
+  {
+   "page": "/site/preview/dna/beat-pose/",
+   "w": 1280,
+   "frame": "/elements/beat-pose/demo/index.html",
+   "hit": "judge",
+   "ctx": "to start Autoplay: on Stop the music Fumble a beat (X) BEAT SOURCE Band music + judge Own tempo clock Tempo (own clock) 116 bpm GROOVE Amount 1.00 Squash on the beat"
+  },
+  {
+   "page": "/site/preview/dna/beat-pose/",
+   "w": 390,
+   "frame": "/elements/beat-pose/demo/index.html",
+   "hit": "judge",
+   "ctx": "to start Autoplay: on Stop the music Fumble a beat (X) BEAT SOURCE Band music + judge Own tempo clock Tempo (own clock) 116 bpm GROOVE Amount 1.00 Squash on the beat"
+  },
+  {
+   "page": "/site/preview/dna/rhythm-grade/",
+   "w": 1280,
+   "frame": "/site/preview/dna/rhythm-grade/",
+   "hit": "judge",
+   "ctx": "hing generated. About the art  WHAT IT DOES  A grading layer on top of the beat judge: a fourth tier, Barely, at the outer edge of the Good window.  MADE FOR rhythm "
+  },
+  {
+   "page": "/site/preview/dna/rhythm-grade/",
+   "w": 1280,
+   "frame": "/site/preview/dna/rhythm-grade/",
+   "hit": "judge",
+   "ctx": "ini-games (a graded song with sections) turn-based or action games that already judge an action on the beat (Beat judge) any level, wave or song that should end on a"
+  },
+  {
+   "page": "/site/preview/dna/rhythm-grade/",
+   "w": 1280,
+   "frame": "/site/preview/dna/rhythm-grade/",
+   "hit": "judge",
+   "ctx": "ions) turn-based or action games that already judge an action on the beat (Beat judge) any level, wave or song that should end on a short, readable verdict  Tested: "
+  },
+  {
+   "page": "/site/preview/dna/rhythm-grade/",
+   "w": 390,
+   "frame": "/site/preview/dna/rhythm-grade/",
+   "hit": "judge",
+   "ctx": "hing generated. About the art  WHAT IT DOES  A grading layer on top of the beat judge: a fourth tier, Barely, at the outer edge of the Good window.  MADE FOR rhythm "
+  },
+  {
+   "page": "/site/preview/dna/rhythm-grade/",
+   "w": 390,
+   "frame": "/site/preview/dna/rhythm-grade/",
+   "hit": "judge",
+   "ctx": "ini-games (a graded song with sections) turn-based or action games that already judge an action on the beat (Beat judge) any level, wave or song that should end on a"
+  },
+  {
+   "page": "/site/preview/dna/rhythm-grade/",
+   "w": 390,
+   "frame": "/site/preview/dna/rhythm-grade/",
+   "hit": "judge",
+   "ctx": "ions) turn-based or action games that already judge an action on the beat (Beat judge) any level, wave or song that should end on a short, readable verdict  Tested: "
+  },
+  {
+   "page": "/elements/beat-pose/demo/index.html",
+   "w": 1280,
+   "frame": "/elements/beat-pose/demo/index.html",
+   "hit": "judge",
+   "ctx": "e on a missed beat. It only reads the beat phase (from the game's music or beat judge, or its own tempo clock) and transforms each sprite about its feet, so hit boxe"
+  },
+  {
+   "page": "/elements/beat-pose/demo/index.html",
+   "w": 1280,
+   "frame": "/elements/beat-pose/demo/index.html",
+   "hit": "judge",
+   "ctx": "re every beat (the tell), he strikes when you press, and he trips when the beat judge rates a press a miss. The band and the crowd always groove. Stop the music and "
+  },
+  {
+   "page": "/elements/beat-pose/demo/index.html",
+   "w": 1280,
+   "frame": "/elements/beat-pose/demo/index.html",
+   "hit": "judge",
+   "ctx": " groove. Stop the music and everyone settles to rest.  BEAT SOURCE Band music + judge Own tempo clock  Beats come from the band's chip tune; the beat judge rates you"
+  },
+  {
+   "page": "/elements/beat-pose/demo/index.html",
+   "w": 1280,
+   "frame": "/elements/beat-pose/demo/index.html",
+   "hit": "judge",
+   "ctx": "d music + judge Own tempo clock  Beats come from the band's chip tune; the beat judge rates your presses (perfect, good, miss).  Tempo (own clock) 116 bpm GROOVE Amo"
+  },
+  {
+   "page": "/elements/beat-pose/demo/index.html",
+   "w": 390,
+   "frame": "/elements/beat-pose/demo/index.html",
+   "hit": "judge",
+   "ctx": "e on a missed beat. It only reads the beat phase (from the game's music or beat judge, or its own tempo clock) and transforms each sprite about its feet, so hit boxe"
+  },
+  {
+   "page": "/elements/beat-pose/demo/index.html",
+   "w": 390,
+   "frame": "/elements/beat-pose/demo/index.html",
+   "hit": "judge",
+   "ctx": "re every beat (the tell), he strikes when you press, and he trips when the beat judge rates a press a miss. The band and the crowd always groove. Stop the music and "
+  },
+  {
+   "page": "/elements/beat-pose/demo/index.html",
+   "w": 390,
+   "frame": "/elements/beat-pose/demo/index.html",
+   "hit": "judge",
+   "ctx": " groove. Stop the music and everyone settles to rest.  BEAT SOURCE Band music + judge Own tempo clock  Beats come from the band's chip tune; the beat judge rates you"
+  },
+  {
+   "page": "/elements/beat-pose/demo/index.html",
+   "w": 390,
+   "frame": "/elements/beat-pose/demo/index.html",
+   "hit": "judge",
+   "ctx": "d music + judge Own tempo clock  Beats come from the band's chip tune; the beat judge rates your presses (perfect, good, miss).  Tempo (own clock) 116 bpm GROOVE Amo"
+  },
+  {
+   "page": "/elements/call-response/demo/index.html",
+   "w": 1280,
+   "frame": "/elements/call-response/demo/index.html",
+   "hit": "judge",
+   "ctx": "eps its timing). The music and the beat clock come from the chip-music and beat-judge elements.  EVENTS 4.0s Cue: double (tell raise) CALL 3.5s Blocked (+5 ms) PERFE"
+  },
+  {
+   "page": "/elements/call-response/demo/index.html",
+   "w": 390,
+   "frame": "/elements/call-response/demo/index.html",
+   "hit": "judge",
+   "ctx": "eps its timing). The music and the beat clock come from the chip-music and beat-judge elements.  EVENTS 4.0s Cue: double (tell raise) CALL 3.5s Blocked (+5 ms) PERFE"
+  },
+  {
+   "page": "/elements/rhythm-grade/demo/index.html",
+   "w": 1280,
+   "frame": "/elements/rhythm-grade/demo/index.html",
+   "hit": "judge",
+   "ctx": "C-18 Rhythm grade & \"barely\" feedback  A beat judge says Perfect, Good or Miss; this layer adds a fourth answer, Barely, at the edg"
+  },
+  {
+   "page": "/elements/rhythm-grade/demo/index.html",
+   "w": 390,
+   "frame": "/elements/rhythm-grade/demo/index.html",
+   "hit": "judge",
+   "ctx": "C-18 Rhythm grade & \"barely\" feedback  A beat judge says Perfect, Good or Miss; this layer adds a fourth answer, Barely, at the edg"
   }
  ],
  "external": [],

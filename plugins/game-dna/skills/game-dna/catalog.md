@@ -27,6 +27,7 @@ Every published element: `id` (use it with `scripts/get.mjs`), kind, name and wh
 ## Effects & feel
 
 - `battle-transition` (add-on) **Shatter battle transition**: When a battle starts, the current frame is captured, cracks from the point of contact and breaks into shards that spin and fall (or swirls, pixelates… Files: elements/battle-transition/module/README.md, elements/battle-transition/module/battle-transition.js
+- `beat-pose` (add-on) **Beat-synced animation**: Every character and prop the game already draws moves on the beat: a rise and a lean back just before each beat (the tell). Files: elements/beat-pose/module/README.md, elements/beat-pose/module/beat-pose.js
 - `damage-numbers` (add-on) **Bouncing damage numbers**: On the frame a hit lands, the amount pops above the target, each digit bouncing in turn with a small overshoot, holds, then fades; heals, criticals, misses. Files: elements/damage-numbers/module/README.md, elements/damage-numbers/module/damage-numbers.js
 - `dissolve-defeat` (add-on) **Dissolve-out defeat**: A defeated unit blinks white and dissolves from a snapshot of its sprite (dither-noise fade, horizontal slice wipe, pixel crumble with gravity,… Files: elements/dissolve-defeat/module/README.md, elements/dissolve-defeat/module/dissolve-defeat.js
 - `hit-sparks` (add-on) **Hit sparks & spell bursts**: On the frame a blow lands, a few frames of impact at the contact point (slash streak, star burst, cross spark or ring shockwave) with pooled pixel sparks… Files: elements/hit-sparks/module/README.md, elements/hit-sparks/module/hit-sparks.js
@@ -41,6 +42,23 @@ Every published element: `id` (use it with `scripts/get.mjs`), kind, name and wh
 - `verlet-cloth` (add-on) **Verlet rope & cloth**: Capes, scarves, ribbons, hair tufts, banners, hanging ropes and chains that swing with movement and wind. Files: elements/verlet-cloth/module/README.md, elements/verlet-cloth/module/verlet-cloth.js
 - `water-surface` (add-on) **Spring water surface and splashes**: Pits, ponds and lakes of a side-view game get a surface made of springs: anything that falls in throws a crown of droplets and a curved splash sheet… Files: elements/water-surface/module/README.md, elements/water-surface/module/water-surface.js
 - `weather-particles` (add-on) **Weather & ambient particles**: Seeded weather drawn in three depth layers behind and in front of the sprites: rain that splashes on the game's own ground line, snow, drifting dust motes. Files: elements/weather-particles/module/README.md, elements/weather-particles/module/weather-particles.js
+
+## UI & text
+
+- `big-banner` (add-on) **Big banner text**: Phase, wave and result moments ('PLAYER PHASE', 'WAVE 2', 'STAGE CLEAR', 'VICTORY') get large chunky shaded letters that slide in over a translucent… Files: elements/big-banner/module/README.md, elements/big-banner/module/big-banner.js
+- `damage-pop` (add-on) **Modern damage numbers**: 2020s damage numbers: each hit arcs out of the target and lands, crits pop with a big overshoot, a burst and a short shake. Files: elements/damage-pop/module/README.md, elements/damage-pop/module/damage-pop.js
+- `draining-hp-bar` (add-on) **Draining HP bar**: A hit drops the fill at once while a pale loss segment holds where the health was, then drains down; quick hits extend the hold and merge into one segment. Files: elements/draining-hp-bar/module/README.md, elements/draining-hp-bar/module/draining-hp-bar.js
+- `keyword-tooltips` (add-on) **Keyword tooltips**: Rich text whose keywords (statuses, stats, terrain, rules) open a tooltip on mouse hover, touch long-press or tap and keyboard focus: icon, title. Files: elements/keyword-tooltips/module/README.md, elements/keyword-tooltips/module/keyword-tooltips.js
+- `minimap` (add-on) **Minimap**: A corner map of the level that the player fills in by exploring: the tile grid (or collision boxes) baked once into a cached image per zoom. Files: elements/minimap/module/README.md, elements/minimap/module/minimap.js
+- `pixel-font` (add-on) **Pixel bitmap font**: Every letter on a low-res canvas drawn from an original 1-bit bitmap font at whole pixels, so text is as crisp as the sprites at any scale. Files: elements/pixel-font/module/README.md, elements/pixel-font/module/pixel-font.js
+- `radial-slowmo` (add-on) **Radial menu with slow motion**: Hold a key, the right mouse button or a touch button (or long-press the screen) and a ring of 4-8 slots (weapons, items, spells) springs open around the hero… Files: elements/radial-slowmo/module/README.md, elements/radial-slowmo/module/radial-slowmo.js
+- `rhythm-grade` (add-on) **Rhythm grade & barely feedback**: A grading layer on top of the beat reviewer: a fourth tier, Barely, at the outer edge of the Good window. Files: elements/rhythm-grade/module/README.md, elements/rhythm-grade/module/rhythm-grade.js
+- `springy-ui` (add-on) **Springy UI motion**: Motion design for the windows and menus a game already draws: panels open with an elastic pop, slide or unfold and close faster than they open. Files: elements/springy-ui/module/README.md, elements/springy-ui/module/springy-ui.js
+- `title-menu` (add-on) **Title screen & menu flow**: A title screen built on the game's own art (its name as a bold pixel logo with a glint, a tagline, PRESS START), a menu (continue, new game, options, quit). Files: elements/title-menu/module/README.md, elements/title-menu/module/title-menu.js
+- `toasts` (add-on) **Toasts & unlock pop-ups**: Achievement, quest-update and item-get notices slide in from a screen edge, stack and glide, leave on a visible timer line. Files: elements/toasts/module/README.md, elements/toasts/module/toasts.js
+- `turn-order-bar` (add-on) **Turn-order bar**: A strip of small portraits showing who acts next: the current actor sits first in a gold frame and bounces, the next 6-10 units follow in team-coloured frames. Files: elements/turn-order-bar/module/README.md, elements/turn-order-bar/module/turn-order-bar.js
+- `window-cursor` (add-on) **Bevelled window + pointer cursor**: A drop-in replacement for plain text boxes and menus: bevelled gradient windows that grow from their centre when they open. Files: elements/window-cursor/module/README.md, elements/window-cursor/module/window-cursor.js
+- `world-hud` (add-on) **World-space HUD**: HUD pieces that live in the world and follow the camera: a ring under every unit's feet with an HP arc whose pale loss segment drains after a hit. Files: elements/world-hud/module/README.md, elements/world-hud/module/world-hud.js
 
 ## Maps & movement
 
@@ -57,22 +75,6 @@ Every published element: `id` (use it with `scripts/get.mjs`), kind, name and wh
 - `pseudo3d-flight` (system) **Pseudo-3D flight ground**: Call a mount on the top-down map and the ground zooms, turns and tilts into a perspective, scanline-scaled plane with a horizon sky band. Files: elements/pseudo3d-flight/module/README.md, elements/pseudo3d-flight/module/pseudo3d-flight.js, elements/pseudo3d-flight/starter/README.md, elements/pseudo3d-flight/starter/index.html
 - `threat-range` (add-on) **Enemy threat range**: One key or button paints every tile any enemy could move to or strike this turn as a red tinted zone with a crisp marching outline. Files: elements/threat-range/module/README.md, elements/threat-range/module/threat-range.js
 - `vision-cones` (add-on) **Stealth vision cones**: Guards see through view cones clipped by walls (a ray-cast visibility polygon, the same rays that decide who is seen). Files: elements/vision-cones/module/README.md, elements/vision-cones/module/vision-cones.js
-
-## UI & text
-
-- `big-banner` (add-on) **Big banner text**: Phase, wave and result moments ('PLAYER PHASE', 'WAVE 2', 'STAGE CLEAR', 'VICTORY') get large chunky shaded letters that slide in over a translucent… Files: elements/big-banner/module/README.md, elements/big-banner/module/big-banner.js
-- `damage-pop` (add-on) **Modern damage numbers**: 2020s damage numbers: each hit arcs out of the target and lands, crits pop with a big overshoot, a burst and a short shake. Files: elements/damage-pop/module/README.md, elements/damage-pop/module/damage-pop.js
-- `draining-hp-bar` (add-on) **Draining HP bar**: A hit drops the fill at once while a pale loss segment holds where the health was, then drains down; quick hits extend the hold and merge into one segment. Files: elements/draining-hp-bar/module/README.md, elements/draining-hp-bar/module/draining-hp-bar.js
-- `keyword-tooltips` (add-on) **Keyword tooltips**: Rich text whose keywords (statuses, stats, terrain, rules) open a tooltip on mouse hover, touch long-press or tap and keyboard focus: icon, title. Files: elements/keyword-tooltips/module/README.md, elements/keyword-tooltips/module/keyword-tooltips.js
-- `minimap` (add-on) **Minimap**: A corner map of the level that the player fills in by exploring: the tile grid (or collision boxes) baked once into a cached image per zoom. Files: elements/minimap/module/README.md, elements/minimap/module/minimap.js
-- `pixel-font` (add-on) **Pixel bitmap font**: Every letter on a low-res canvas drawn from an original 1-bit bitmap font at whole pixels, so text is as crisp as the sprites at any scale. Files: elements/pixel-font/module/README.md, elements/pixel-font/module/pixel-font.js
-- `radial-slowmo` (add-on) **Radial menu with slow motion**: Hold a key, the right mouse button or a touch button (or long-press the screen) and a ring of 4-8 slots (weapons, items, spells) springs open around the hero… Files: elements/radial-slowmo/module/README.md, elements/radial-slowmo/module/radial-slowmo.js
-- `springy-ui` (add-on) **Springy UI motion**: Motion design for the windows and menus a game already draws: panels open with an elastic pop, slide or unfold and close faster than they open. Files: elements/springy-ui/module/README.md, elements/springy-ui/module/springy-ui.js
-- `title-menu` (add-on) **Title screen & menu flow**: A title screen built on the game's own art (its name as a bold pixel logo with a glint, a tagline, PRESS START), a menu (continue, new game, options, quit). Files: elements/title-menu/module/README.md, elements/title-menu/module/title-menu.js
-- `toasts` (add-on) **Toasts & unlock pop-ups**: Achievement, quest-update and item-get notices slide in from a screen edge, stack and glide, leave on a visible timer line. Files: elements/toasts/module/README.md, elements/toasts/module/toasts.js
-- `turn-order-bar` (add-on) **Turn-order bar**: A strip of small portraits showing who acts next: the current actor sits first in a gold frame and bounces, the next 6-10 units follow in team-coloured frames. Files: elements/turn-order-bar/module/README.md, elements/turn-order-bar/module/turn-order-bar.js
-- `window-cursor` (add-on) **Bevelled window + pointer cursor**: A drop-in replacement for plain text boxes and menus: bevelled gradient windows that grow from their centre when they open. Files: elements/window-cursor/module/README.md, elements/window-cursor/module/window-cursor.js
-- `world-hud` (add-on) **World-space HUD**: HUD pieces that live in the world and follow the camera: a ring under every unit's feet with an HP arc whose pale loss segment drains after a hit. Files: elements/world-hud/module/README.md, elements/world-hud/module/world-hud.js
 
 ## Generated art
 
@@ -126,6 +128,16 @@ Every published element: `id` (use it with `scripts/get.mjs`), kind, name and wh
 - `tilt-shift` (add-on) **Tilt-shift miniature**: A horizontal band of the finished picture stays pixel-exact while the blur grows smoothly above and below it, colours lift a little. Files: elements/tilt-shift/module/README.md, elements/tilt-shift/module/tilt-shift.js
 - `torch-meter` (add-on) **Torchlight risk meter**: The party's light runs from 100 down to 0 while it walks and comes back when a torch is lit. Files: elements/torch-meter/module/README.md, elements/torch-meter/module/torch-meter.js
 
+## Audio & rhythm
+
+- `adaptive-music` (add-on) **Adaptive music**: Layered music that follows the game's state over chip music: each chip channel is a stem (bass, drums, melody, a tense danger line), drums come in for fights. Files: elements/adaptive-music/module/README.md, elements/adaptive-music/module/adaptive-music.js
+- `beat-judge` (add-on) **Beat judge**: A beat clock and an input reviewer for rhythm actions: every press the game accepts is rated Perfect, Good or Miss against the nearest beat. Files: elements/beat-judge/module/README.md, elements/beat-judge/module/beat-judge.js
+- `call-response` (add-on) **Call-and-response cues**: A cue engine for rhythm moments: a caller shows a rhythm on the beat and the player repeats it a set number of beats later. Files: elements/call-response/module/README.md, elements/call-response/module/call-response.js
+- `chip-music` (add-on) **Chip music**: A four-channel chip band synthesized in Web Audio from pattern data: two pulse leads with duty cycle, a stepped triangle bass and a noise drum kit. Files: elements/chip-music/module/README.md, elements/chip-music/module/chip-music.js
+- `procedural-sfx` (add-on) **Procedural sound effects**: Fourteen game sounds (hit, crit, coin, jump, land, footstep, menu move / confirm / cancel, explosion, laser, power-up, heal, hurt) synthesized live with Web… Files: elements/procedural-sfx/module/README.md, elements/procedural-sfx/module/procedural-sfx.js
+- `rhythm-stage` (system) **One-button rhythm stage**: A call-and-response rhythm mini-game on one key: a character calls a rhythm in one bar and the player answers it on the same beats one bar later. Files: elements/rhythm-stage/module/README.md, elements/rhythm-stage/module/rhythm-stage.js, elements/rhythm-stage/starter/README.md, elements/rhythm-stage/starter/art/forge-art.js, elements/rhythm-stage/starter/beat-judge.js, elements/rhythm-stage/starter/chip-music.js, elements/rhythm-stage/starter/index.html
+- `timing-bar` (add-on) **Timing-bar minigame**: Any 'skill check' moment (picking a lock, a timed attack bonus, forging, reeling in a fish) opens a small window with a bar. Files: elements/timing-bar/module/README.md, elements/timing-bar/module/timing-bar.js
+
 ## Foundations
 
 - `parallax-layers` (add-on) **Multi-layer parallax backdrop**: A flat single background becomes 3-6 generated, original pixel-art layers (dithered sky, clouds or a cave ceiling, far range, back range, a tree / cliff /… Files: elements/parallax-layers/module/README.md, elements/parallax-layers/module/parallax-layers.js
@@ -134,14 +146,6 @@ Every published element: `id` (use it with `scripts/get.mjs`), kind, name and wh
 - `seeded-replay` (add-on) **Seeded replay & ghost**: Records every run as its seed plus the player's raw input on each fixed step, and plays it back through the game's own step function to the identical end… Files: elements/seeded-replay/module/README.md, elements/seeded-replay/module/seeded-replay.js
 - `touch-controls` (add-on) **Touch controls with edge-latched input**: A pixel-style D-pad or virtual stick with A/B buttons and a START pill appears on phones, below the game canvas. Files: elements/touch-controls/module/README.md, elements/touch-controls/module/touch-controls.js
 - `webgl-post` (add-on) **WebGL post-process pipeline**: The game keeps drawing on its own 2D canvas; each frame that canvas becomes a texture on a WebGL layer laid exactly over it. Files: elements/webgl-post/module/README.md, elements/webgl-post/module/webgl-post.js
-
-## Audio & rhythm
-
-- `adaptive-music` (add-on) **Adaptive music**: Layered music that follows the game's state over chip music: each chip channel is a stem (bass, drums, melody, a tense danger line), drums come in for fights. Files: elements/adaptive-music/module/README.md, elements/adaptive-music/module/adaptive-music.js
-- `beat-judge` (add-on) **Beat judge**: A beat clock and an input reviewer for rhythm actions: every press the game accepts is rated Perfect, Good or Miss against the nearest beat. Files: elements/beat-judge/module/README.md, elements/beat-judge/module/beat-judge.js
-- `chip-music` (add-on) **Chip music**: A four-channel chip band synthesized in Web Audio from pattern data: two pulse leads with duty cycle, a stepped triangle bass and a noise drum kit. Files: elements/chip-music/module/README.md, elements/chip-music/module/chip-music.js
-- `procedural-sfx` (add-on) **Procedural sound effects**: Fourteen game sounds (hit, crit, coin, jump, land, footstep, menu move / confirm / cancel, explosion, laser, power-up, heal, hurt) synthesized live with Web… Files: elements/procedural-sfx/module/README.md, elements/procedural-sfx/module/procedural-sfx.js
-- `timing-bar` (add-on) **Timing-bar minigame**: Any 'skill check' moment (picking a lock, a timed attack bonus, forging, reeling in a fish) opens a small window with a bar. Files: elements/timing-bar/module/README.md, elements/timing-bar/module/timing-bar.js
 
 ## Dialogue & story
 
