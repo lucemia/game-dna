@@ -1212,6 +1212,36 @@
    "ok": true
   },
   {
+   "url": "/site/preview/dna/ad-shell/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/ad-shell/",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/drop-sort/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/drop-sort/",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/pick-door/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/pick-door/",
+   "w": 390,
+   "ok": true
+  },
+  {
    "url": "/site/preview/",
    "w": 1280,
    "ok": true
@@ -1262,26 +1292,6 @@
    "ok": true
   },
   {
-   "url": "/site/preview/dna/ad-shell/",
-   "w": 1280,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/dna/ad-shell/",
-   "w": 390,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/dna/drop-sort/",
-   "w": 1280,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/dna/drop-sort/",
-   "w": 390,
-   "ok": true
-  },
-  {
    "url": "/site/preview/dna/grapple-swing/",
    "w": 1280,
    "ok": true
@@ -1292,12 +1302,22 @@
    "ok": true
   },
   {
-   "url": "/site/preview/dna/pick-door/",
+   "url": "/site/preview/dna/pin-rescue/",
    "w": 1280,
    "ok": true
   },
   {
-   "url": "/site/preview/dna/pick-door/",
+   "url": "/site/preview/dna/pin-rescue/",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/power-tower/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/power-tower/",
    "w": 390,
    "ok": true
   }
@@ -2158,6 +2178,9 @@
   "/elements/pick-door/module/pick-door.js": [
    "200"
   ],
+  "/elements/pin-rescue/demo/index.html": [
+   "200"
+  ],
   "/elements/pixel-font/demo/index.html": [
    "200"
   ],
@@ -2177,6 +2200,9 @@
    "200"
   ],
   "/elements/platformer-feel/module/platformer-feel.js": [
+   "200"
+  ],
+  "/elements/power-tower/demo/index.html": [
    "200"
   ],
   "/elements/procedural-sfx/demo/index.html": [
@@ -2845,6 +2871,9 @@
   "/site/assets/frames/pick-door-poster.webp": [
    "200"
   ],
+  "/site/assets/frames/pin-rescue-poster.webp": [
+   "200"
+  ],
   "/site/assets/frames/pixel-font-poster.webp": [
    "200"
   ],
@@ -2852,6 +2881,9 @@
    "200"
   ],
   "/site/assets/frames/platformer-feel-poster.webp": [
+   "200"
+  ],
+  "/site/assets/frames/power-tower-poster.webp": [
    "200"
   ],
   "/site/assets/frames/procedural-sfx-poster.webp": [
@@ -3937,6 +3969,18 @@
   "/site/assets/moments/pick-door-D.webp": [
    "200"
   ],
+  "/site/assets/moments/pin-rescue-A.webp": [
+   "200"
+  ],
+  "/site/assets/moments/pin-rescue-B.webp": [
+   "200"
+  ],
+  "/site/assets/moments/pin-rescue-C.webp": [
+   "200"
+  ],
+  "/site/assets/moments/pin-rescue-D.webp": [
+   "200"
+  ],
   "/site/assets/moments/pixel-font-A.webp": [
    "200"
   ],
@@ -3971,6 +4015,18 @@
    "200"
   ],
   "/site/assets/moments/platformer-feel-D.webp": [
+   "200"
+  ],
+  "/site/assets/moments/power-tower-A.webp": [
+   "200"
+  ],
+  "/site/assets/moments/power-tower-B.webp": [
+   "200"
+  ],
+  "/site/assets/moments/power-tower-C.webp": [
+   "200"
+  ],
+  "/site/assets/moments/power-tower-D.webp": [
    "200"
   ],
   "/site/assets/moments/procedural-sfx-A.webp": [
@@ -4879,6 +4935,9 @@
   "/site/preview/dna/pick-door/": [
    "200"
   ],
+  "/site/preview/dna/pin-rescue/": [
+   "200"
+  ],
   "/site/preview/dna/pixel-font/": [
    "200"
   ],
@@ -4886,6 +4945,9 @@
    "200"
   ],
   "/site/preview/dna/platformer-feel/": [
+   "200"
+  ],
+  "/site/preview/dna/power-tower/": [
    "200"
   ],
   "/site/preview/dna/procedural-sfx/": [

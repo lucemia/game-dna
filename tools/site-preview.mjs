@@ -158,6 +158,8 @@ export function buildPreview(X) {
   const OG_SRC = path.join(ROOT, 'tools', 'showcase', 'og');
   const OG_IMG = new Set(fs.existsSync(OG_SRC) ? fs.readdirSync(OG_SRC).filter(f => f.endsWith('.jpg')).map(f => f.slice(0, -4)) : []);
   for (const f of OG_IMG) { fs.mkdirSync(path.join(OUT, 'og'), { recursive: true }); fs.copyFileSync(path.join(OG_SRC, f + '.jpg'), path.join(OUT, 'og', f + '.jpg')); }
+  // share videos (silent 1:1 demos linked from posts, e.g. rhythm-stage-1x1.mp4): tools/showcase/og/*.mp4 -> preview/og/
+  for (const f of (fs.existsSync(OG_SRC) ? fs.readdirSync(OG_SRC) : []).filter(f => f.endsWith('.mp4'))) { fs.mkdirSync(path.join(OUT, 'og'), { recursive: true }); fs.copyFileSync(path.join(OG_SRC, f), path.join(OUT, 'og', f)); }
   console.log(`showcase share cards: ${OG_IMG.size} images (${[...OG_IMG].filter(x => x !== 'home' && !x.startsWith('blog-')).length} elements, home, ${[...OG_IMG].filter(x => x.startsWith('blog-')).length} blog), origin ${SITE_ORIGIN}`);
   const ogFile = ogId => 'og/' + (OG_IMG.has(ogId) ? ogId : 'home') + '.jpg';
   const canonImg = ogId => CANON_BASE + ogFile(ogId);   // the share card on the public origin (JSON-LD image)

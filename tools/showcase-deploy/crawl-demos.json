@@ -2530,6 +2530,46 @@
    "url": "/elements/pick-door/demo/index.html",
    "w": 390,
    "ok": true
+  },
+  {
+   "url": "/site/preview/dna/pin-rescue/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/pin-rescue/",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/power-tower/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/power-tower/",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/elements/pin-rescue/demo/index.html",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/elements/pin-rescue/demo/index.html",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/elements/power-tower/demo/index.html",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/elements/power-tower/demo/index.html",
+   "w": 390,
+   "ok": true
   }
  ],
  "requests": {
@@ -3388,6 +3428,9 @@
   "/elements/pick-door/module/pick-door.js": [
    "200"
   ],
+  "/elements/pin-rescue/demo/index.html": [
+   "200"
+  ],
   "/elements/pixel-font/demo/index.html": [
    "200"
   ],
@@ -3407,6 +3450,9 @@
    "200"
   ],
   "/elements/platformer-feel/module/platformer-feel.js": [
+   "200"
+  ],
+  "/elements/power-tower/demo/index.html": [
    "200"
   ],
   "/elements/procedural-sfx/demo/index.html": [
@@ -5158,6 +5204,18 @@
   "/site/assets/moments/pick-door-D.webp": [
    "200"
   ],
+  "/site/assets/moments/pin-rescue-A.webp": [
+   "200"
+  ],
+  "/site/assets/moments/pin-rescue-B.webp": [
+   "200"
+  ],
+  "/site/assets/moments/pin-rescue-C.webp": [
+   "200"
+  ],
+  "/site/assets/moments/pin-rescue-D.webp": [
+   "200"
+  ],
   "/site/assets/moments/pixel-font-A.webp": [
    "200"
   ],
@@ -5192,6 +5250,18 @@
    "200"
   ],
   "/site/assets/moments/platformer-feel-D.webp": [
+   "200"
+  ],
+  "/site/assets/moments/power-tower-A.webp": [
+   "200"
+  ],
+  "/site/assets/moments/power-tower-B.webp": [
+   "200"
+  ],
+  "/site/assets/moments/power-tower-C.webp": [
+   "200"
+  ],
+  "/site/assets/moments/power-tower-D.webp": [
    "200"
   ],
   "/site/assets/moments/procedural-sfx-A.webp": [
@@ -6100,6 +6170,9 @@
   "/site/preview/dna/pick-door/": [
    "200"
   ],
+  "/site/preview/dna/pin-rescue/": [
+   "200"
+  ],
   "/site/preview/dna/pixel-font/": [
    "200"
   ],
@@ -6107,6 +6180,9 @@
    "200"
   ],
   "/site/preview/dna/platformer-feel/": [
+   "200"
+  ],
+  "/site/preview/dna/power-tower/": [
    "200"
   ],
   "/site/preview/dna/procedural-sfx/": [

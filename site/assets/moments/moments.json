@@ -2955,6 +2955,50 @@
    "h": 360
   }
  ],
+ "pin-rescue": [
+  {
+   "t": 2600,
+   "params": [],
+   "state": "The autoplay hand glides to the lava pin first: the bait, before anyone has touched the tower.",
+   "query": "t=2600&freeze=1",
+   "img": "pin-rescue-A.webp",
+   "page": "starter",
+   "w": 185,
+   "h": 400
+  },
+  {
+   "t": 5700,
+   "params": [],
+   "state": "The funny fail: lava around the lamplighter, scorched with smoke, and the Oops! card naming the cause.",
+   "query": "t=5700&freeze=1",
+   "img": "pin-rescue-B.webp",
+   "page": "starter",
+   "w": 185,
+   "h": 400
+  },
+  {
+   "t": 10000,
+   "params": [],
+   "state": "Floor 1 won on the retry: the sunstones in her lantern bag, the cheer pose and confetti.",
+   "query": "t=10000&freeze=1",
+   "img": "pin-rescue-C.webp",
+   "page": "starter",
+   "w": 185,
+   "h": 400
+  },
+  {
+   "t": 7000,
+   "params": [
+    "level=2"
+   ],
+   "state": "Floor 2: water poured on lava turns to stone with steam.",
+   "query": "t=7000&freeze=1&level=2",
+   "img": "pin-rescue-D.webp",
+   "page": "starter",
+   "w": 185,
+   "h": 400
+  }
+ ],
  "pixel-font": [
   {
    "t": 3500,
@@ -3078,6 +3122,50 @@
    "query": "t=10000&freeze=1",
    "img": "platformer-feel-D.webp",
    "w": 457,
+   "h": 400
+  }
+ ],
+ "power-tower": [
+  {
+   "t": 2000,
+   "params": [],
+   "state": "The ad demo's hand drags Tinwick (5) toward the sock serpent (6): the bait.",
+   "query": "t=2000&freeze=1",
+   "img": "power-tower-A.webp",
+   "page": "starter",
+   "w": 185,
+   "h": 400
+  },
+  {
+   "t": 4700,
+   "params": [],
+   "state": "The Oops card: \"Bonk! Bigger number wins.\", sock serpent 6 vs Tinwick 5, Try again.",
+   "query": "t=4700&freeze=1",
+   "img": "power-tower-B.webp",
+   "page": "starter",
+   "w": 185,
+   "h": 400
+  },
+  {
+   "t": 14300,
+   "params": [],
+   "state": "Tower 1 cleared: Tinwick (26) cheering in the boss room under confetti, the win card.",
+   "query": "t=14300&freeze=1",
+   "img": "power-tower-C.webp",
+   "page": "starter",
+   "w": 185,
+   "h": 400
+  },
+  {
+   "t": 6533,
+   "params": [
+    "level=3"
+   ],
+   "state": "Tower 3: the twin gears fly into Tinwick, x2: they double his number.",
+   "query": "t=6533&freeze=1&level=3",
+   "img": "power-tower-D.webp",
+   "page": "starter",
+   "w": 185,
    "h": 400
   }
  ],
