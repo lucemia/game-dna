@@ -29,7 +29,7 @@ Pipfizz and Loopkin are invented for this demo; they are not real companies. CTA
 
 ## Generic network rules followed
 
-These are the rules the major networks (for example Unity Ads and Meta Audience Network) publish for HTML5 playables in
+These are the rules the major ad networks publish for HTML5 playables in
 general; the exact current spec of the chosen network still has to be checked (not verified here, 2026-12-03):
 
 - one self-contained HTML file: every script, the art (WebP data URIs) and the config inline; no external requests,
