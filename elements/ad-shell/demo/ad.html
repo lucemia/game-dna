@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-<title>Tall Order - interactive ad mini-game</title>
+<title>Tall Order - instant mini-game</title>
 <style>
   html, body { margin: 0; height: 100%; background: #f4b6ae; overflow: hidden; touch-action: none; -webkit-user-select: none; user-select: none; }
   #game { display: block; width: 100%; height: auto; }
@@ -975,7 +975,7 @@ window.ADSHELL_ART_META = {"stand": {"w": 378, "h": 209, "parts": 1}, "layer-ber
 
 </script>
 <script>
-window.ADSHELL_CONFIG = {"format":"gamedna-adshell/1","note":"Shell config as data. Brands are invented; a brand changes only this data (name, colours, texts, CTA). Checked by checks/config-check.mjs (GameDNA_AdShell.lint).","params":{"sessionMs":30000,"capMs":60000,"prerollMs":1400,"handMs":600,"idleMs":3000,"maxTries":3,"ctaDelayMs":600,"attract":"on","frame":"fit","budgetBytes":5242880},"brands":{"bramblecrumb":{"brand":{"name":"Bramblecrumb Bakery","tagline":"Layer cakes baked every morning","monogram":"B","colors":{"primary":"#d9506d","accent":"#ffc94a","ink":"#4a2230","cream":"#fff6ea","bg":["#ffe7da","#f4b6ae"]}},"cta":{"label":"Order your cake","url":"https://example.com/bramblecrumb/order"},"texts":{"win":"Sweet stack!","fail":"So close!","time":"Time's up!"}},"kettlebloom":{"brand":{"name":"Kettlebloom Tea Room","tagline":"Tea and cake by the window","monogram":"K","colors":{"primary":"#3f8f7a","accent":"#ffd166","ink":"#1f3a34","cream":"#f7fbf4","bg":["#e3f3e8","#a9d8c6"]}},"cta":{"label":"Book a table","url":"https://example.com/kettlebloom/book"},"texts":{"win":"Perfect tea cake!","fail":"Almost!","time":"Time's up!"}}}};
+window.ADSHELL_CONFIG = {"format":"gamedna-adshell/1","note":"Shell config as data. Brands are invented; a brand changes only this data (name, colours, texts, CTA). Checked by checks/config-check.mjs (GameDNA_AdShell.lint).","params":{"sessionMs":30000,"capMs":60000,"prerollMs":1400,"handMs":600,"idleMs":3000,"maxTries":3,"ctaDelayMs":600,"attract":"on","frame":"fit","budgetBytes":5242880},"brands":{"bramblecrumb":{"brand":{"name":"Bramblecrumb Bakery","tagline":"Layer cakes baked every morning","monogram":"B","colors":{"primary":"#d9506d","accent":"#ffc94a","ink":"#4a2230","cream":"#fff6ea","bg":["#ffe7da","#f4b6ae"]}},"cta":{"label":"Order your cake","url":"https://example.com/bramblecrumb/order"},"texts":{"win":"Sweet stack!","fail":"So close!","time":"Time's up!","adTag":"Mini-game"}},"kettlebloom":{"brand":{"name":"Kettlebloom Tea Room","tagline":"Tea and cake by the window","monogram":"K","colors":{"primary":"#3f8f7a","accent":"#ffd166","ink":"#1f3a34","cream":"#f7fbf4","bg":["#e3f3e8","#a9d8c6"]}},"cta":{"label":"Book a table","url":"https://example.com/kettlebloom/book"},"texts":{"win":"Perfect tea cake!","fail":"Almost!","time":"Time's up!","adTag":"Mini-game"}}}};
 (function () {
   'use strict';
   var q = new URLSearchParams(location.search);

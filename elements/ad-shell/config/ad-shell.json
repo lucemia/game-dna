@@ -22,7 +22,7 @@
         "colors": { "primary": "#d9506d", "accent": "#ffc94a", "ink": "#4a2230", "cream": "#fff6ea", "bg": ["#ffe7da", "#f4b6ae"] }
       },
       "cta": { "label": "Order your cake", "url": "https://example.com/bramblecrumb/order" },
-      "texts": { "win": "Sweet stack!", "fail": "So close!", "time": "Time's up!" }
+      "texts": { "win": "Sweet stack!", "fail": "So close!", "time": "Time's up!", "adTag": "Mini-game" }
     },
     "kettlebloom": {
       "brand": {
@@ -32,7 +32,7 @@
         "colors": { "primary": "#3f8f7a", "accent": "#ffd166", "ink": "#1f3a34", "cream": "#f7fbf4", "bg": ["#e3f3e8", "#a9d8c6"] }
       },
       "cta": { "label": "Book a table", "url": "https://example.com/kettlebloom/book" },
-      "texts": { "win": "Perfect tea cake!", "fail": "Almost!", "time": "Time's up!" }
+      "texts": { "win": "Perfect tea cake!", "fail": "Almost!", "time": "Time's up!", "adTag": "Mini-game" }
     }
   }
 }

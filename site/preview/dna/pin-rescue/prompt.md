@@ -30,7 +30,7 @@ README example names are placeholders.
 
 ## Element 1: Pull-the-pin rescue (`pin-rescue.js`, `GameDNA_PinRescue`)
 
-Adds a pull-the-pin rescue floor: a cut-away tower of chambers where pins hold back sand, water, lava, treasure and small foes; a tap slides a pin out and the materials fall and mix by fixed-step cell rules (water + lava = stone, lava burns foes and the hero, sand buries foes, treasure that reaches the hero is hers). A win needs the hero alive with enough treasure and nothing moving; a fail has a cause and an instant retry. Floors are data; the same rules prove every floor headless (a winning order exists, a wrong order fails). Interactive-ad touches: a tutorial hand, an idle hint, a fail-once-then-win autoplay.
+Adds a pull-the-pin rescue floor: a cut-away tower of chambers where pins hold back sand, water, lava, treasure and small foes; a tap slides a pin out and the materials fall and mix by fixed-step cell rules (water + lava = stone, lava burns foes and the hero, sand buries foes, treasure that reaches the hero is hers). A win needs the hero alive with enough treasure and nothing moving; a fail has a cause and an instant retry. Floors are data; the same rules prove every floor headless (a winning order exists, a wrong order fails). Instant mini-game touches: a tutorial hand, an idle hint, a fail-once-then-win autoplay.
 
 **Parameters chosen:** `pullMs` = 260, `foeEvery` = 5, `collectPerStep` = 3, `hintMs` = 3000, `hints` = on, `settleMs` = 400, `auto` = off.
 

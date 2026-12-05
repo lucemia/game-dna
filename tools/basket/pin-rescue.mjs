@@ -3,7 +3,7 @@
 // (Coordinator copy: elements/pin-rescue/basket-hint.mjs.)
 export default {
   stage: 'systems',
-  does: 'Adds a pull-the-pin rescue floor: a cut-away tower of chambers where pins hold back sand, water, lava, treasure and small foes; a tap slides a pin out and the materials fall and mix by fixed-step cell rules (water + lava = stone, lava burns foes and the hero, sand buries foes, treasure that reaches the hero is hers). A win needs the hero alive with enough treasure and nothing moving; a fail has a cause and an instant retry. Floors are data; the same rules prove every floor headless (a winning order exists, a wrong order fails). Interactive-ad touches: a tutorial hand, an idle hint, a fail-once-then-win autoplay.',
+  does: 'Adds a pull-the-pin rescue floor: a cut-away tower of chambers where pins hold back sand, water, lava, treasure and small foes; a tap slides a pin out and the materials fall and mix by fixed-step cell rules (water + lava = stone, lava burns foes and the hero, sand buries foes, treasure that reaches the hero is hers). A win needs the hero alive with enough treasure and nothing moving; a fail has a cause and an instant retry. Floors are data; the same rules prove every floor headless (a winning order exists, a wrong order fails). Instant mini-game touches: a tutorial hand, an idle hint, a fail-once-then-win autoplay.',
   params: {
     pullMs: 'create `params.pullMs`', foeEvery: 'create `params.foeEvery`', collectPerStep: 'create `params.collectPerStep`', hintMs: 'create `params.hintMs`',
     hints: 'create `params.hints`', settleMs: 'create `params.settleMs`', auto: 'create `auto` (your autoplay flag picks the mode)'

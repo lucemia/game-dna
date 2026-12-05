@@ -4,10 +4,10 @@
   "kind": "system",
   "name": "Pull-the-pin rescue",
   "family": "pin-rescue",
-  "category": "Playable ad hooks",
-  "oneLiner": "A cut-away tower of chambers where brass pins hold back sand, water, lava, sunstones and bramble imps: tap a pin and it slides out, then everything falls and mixes by fixed-step cell rules (water + lava = stone, lava burns imps and the hero, sand buries imps, sunstones that reach the hero's room stream into her lantern bag). Pull in the right order and she cheers under falling confetti; pull wrong and she ends up comically scorched or startled by an imp, with an instant retry. Floors are plain data and the same rules prove every floor: at least one pin order wins, a wrong order fails, the solution and the funny fail-first 'bait' order are checked headless in node. An interactive-ad mini-game: a tutorial hand, an idle hint after 3 s, a fail-once-then-win autoplay, 2-15 s per attempt.",
+  "category": "Instant mini-games",
+  "oneLiner": "A cut-away tower of chambers where brass pins hold back sand, water, lava, sunstones and bramble imps: tap a pin and it slides out, then everything falls and mixes by fixed-step cell rules (water + lava = stone, lava burns imps and the hero, sand buries imps, sunstones that reach the hero's room stream into her lantern bag). Pull in the right order and she cheers under falling confetti; pull wrong and she ends up comically scorched or startled by an imp, with an instant retry. Floors are plain data and the same rules prove every floor: at least one pin order wins, a wrong order fails, the solution and the funny fail-first 'bait' order are checked headless in node. An instant mini-game: a tutorial hand, an idle hint after 3 s, a fail-once-then-win autoplay, 2-15 s per attempt.",
   "fits": [
-    "interactive ad mini-games and playable ad hooks (one screen, one tap per move, a win or a funny fail in seconds)",
+    "instant mini-games (one screen, one tap per move, a win or a funny fail in seconds)",
     "short physics-puzzle levels inside a bigger game (a vault to open, a treasure room)",
     "community level jams: floors are JSON and a headless checker proves each one",
     "teaching cause and effect: order matters, materials react"
@@ -112,7 +112,7 @@
       "params": {}
     },
     {
-      "name": "Ad attract: fail once, then win",
+      "name": "Attract demo: fail once, then win",
       "params": {
         "auto": "bait"
       }

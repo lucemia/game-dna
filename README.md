@@ -281,14 +281,14 @@ All of them, by category. Click **play** for the element's page with its live de
 
 </details>
 
-<details><summary><b>Playable ad hooks</b> (5)</summary>
+<details><summary><b>Instant mini-games</b> (5)</summary>
 
 | Element | What it does | Demo |
 |---|---|---|
-| **Ad playable shell** | Turns any small game into an interactive ad without touching its rules: a brand frame (portrait first, landscape side panels), a short brand pre-roll. | [play](https://game-dna.pages.dev/site/preview/dna/ad-shell/) |
-| **Falling-item sort** | A one-screen sorting mini-game of the kind used as a playable ad hook: items fall in lanes toward 2-4 bins, swipe or tap to send each into the right bin. *(starter game)* | [play](https://game-dna.pages.dev/site/preview/dna/drop-sort/) |
+| **Falling-item sort** | A one-screen sorting mini-game you understand in seconds: items fall in lanes toward 2-4 bins, swipe or tap to send each into the right bin. *(starter game)* | [play](https://game-dna.pages.dev/site/preview/dna/drop-sort/) |
+| **Instant-play shell** | Turns any small game into a short instant-play session without touching its rules: a frame around the canvas (portrait first, landscape side panels). | [play](https://game-dna.pages.dev/site/preview/dna/ad-shell/) |
 | **Number climb tower** | A cut-away toy cabinet of floors where every cubby holds a foe or a pick-up with a power number and the hero has his own: drag him into a cubby. *(starter game)* | [play](https://game-dna.pages.dev/site/preview/dna/power-tower/) |
-| **Pick a door (playable ad hook)** ✦ | An interactive ad mini-game you can put between two scenes of any game: two or three doors stand in a lantern-lit stone hall. | [play](https://game-dna.pages.dev/site/preview/dna/pick-door/) |
+| **Pick a door** ✦ | An instant mini-game you can put between two scenes of any game: two or three doors stand in a lantern-lit stone hall. | [play](https://game-dna.pages.dev/site/preview/dna/pick-door/) |
 | **Pull-the-pin rescue** | A cut-away tower of chambers where brass pins hold back sand, water, lava, sunstones and bramble imps: tap a pin and it slides out. *(starter game)* | [play](https://game-dna.pages.dev/site/preview/dna/pin-rescue/) |
 
 </details>

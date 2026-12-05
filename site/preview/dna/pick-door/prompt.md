@@ -1,4 +1,4 @@
-# Add Pick a door (playable ad hook) to my game
+# Add Pick a door to my game
 
 Add the game element below to MY existing game, which you have not seen. It is a finished module file given with this prompt:
 
@@ -8,7 +8,7 @@ README example names are placeholders.
 
 ## Where it goes in my game (my choice; follow it exactly)
 
-- **Pick a door (playable ad hook):** Show the doors exactly: every time the player has won something and the game moves on to the next stage (a cleared wave, a won fight, a cleared room, also after the last one before the win screen); not when a fight starts, not at the title start, game over or restart.
+- **Pick a door:** Show the doors exactly: every time the player has won something and the game moves on to the next stage (a cleared wave, a won fight, a cleared room, also after the last one before the win screen); not when a fight starts, not at the title start, game over or restart.
 
 ## Shared premises
 
@@ -24,17 +24,17 @@ README example names are placeholders.
 
 1. **Read the game first.** Write down (file, function) where these live: loop/update step; draw pass and its order (background, actors, effects, HUD); input; where damage/HP changes are applied; where turns, actions or selections are chosen and played; HUD windows and their rects; camera; battle/scene start and end; and every caller from premise 7.
 2. **Check the prerequisites** below against those notes. If one is missing, add the smallest working version and tell me.
-3. **Integrate one element at a time** (foundations, systems, UI, effects): (1) Pick a door (playable ad hook) [systems].
+3. **Integrate one element at a time** (foundations, systems, UI, effects): (1) Pick a door [systems].
 4. **After each element, check the game still runs:** `node --check` each touched script (inline: copy to a temp .js), reload if you have a browser, run its self-check. Then the next.
 5. Then the cross-element wiring and the merged checks.
 
 ## Prerequisites my game must already have
 
-- **Pick a door (playable ad hook):** the one place where the game moves on to the next stage after a win (not at a fight start, title start, game over or restart): open() there; the move-on runs from onDone; onOutcome(outcome, info): the game's own heal, gold / score and damage functions (with its death check); the game's fixed update step in every scene (also ?t= fast-forward and ?auto=1), also while the doors are open; keydown and pointerdown routed to key() / tap() first (native px); the native view size; HUD rects to keep clear.
+- **Pick a door:** the one place where the game moves on to the next stage after a win (not at a fight start, title start, game over or restart): open() there; the move-on runs from onDone; onOutcome(outcome, info): the game's own heal, gold / score and damage functions (with its death check); the game's fixed update step in every scene (also ?t= fast-forward and ?auto=1), also while the doors are open; keydown and pointerdown routed to key() / tap() first (native px); the native view size; HUD rects to keep clear.
 
-## Element 1: Pick a door (playable ad hook) (`pick-door.js`, `GameDNA_PickDoor`)
+## Element 1: Pick a door (`pick-door.js`, `GameDNA_PickDoor`)
 
-A playable ad hook between two scenes: `open()` pauses the world and raises a lantern-lit stone hall with two or three doors; each hides an outcome from plain data (a reward: chest of gold, tonic, gem, the way out; a trap: spikes, flame jet, falling rocks; a funny fail: boxing glove, bucket of water, broom closet). One tap or arrows + Z opens a door; the outcome plays out and the game applies it with its OWN heal, gold and damage functions in `onOutcome(outcome, info)`. A wrong door is boarded up and the player picks again; the right door ends the choice and `onDone(result)` runs the game's old move-on. After 3 s without input a hand points at a door; with `autoplay: true` the module fails once in a funny way, then picks the right door.
+An instant mini-game between two scenes: `open()` pauses the world and raises a lantern-lit stone hall with two or three doors; each hides an outcome from plain data (a reward: chest of gold, tonic, gem, the way out; a trap: spikes, flame jet, falling rocks; a funny fail: boxing glove, bucket of water, broom closet). One tap or arrows + Z opens a door; the outcome plays out and the game applies it with its OWN heal, gold and damage functions in `onOutcome(outcome, info)`. A wrong door is boarded up and the player picks again; the right door ends the choice and `onDone(result)` runs the game's old move-on. After 3 s without input a hand points at a door; with `autoplay: true` the module fails once in a funny way, then picks the right door.
 
 **Show the doors exactly: every time the player has won something and the game moves on to the next stage (a cleared wave, a won fight, a cleared room, also after the last one before the win screen); not when a fight starts, not at the title start, game over or restart.**
 
@@ -60,9 +60,9 @@ A playable ad hook between two scenes: `open()` pauses the world and raises a la
 
 ## Merged acceptance checks (screenshot if you can; otherwise describe the trace)
 
-- [Pick a door (playable ad hook)] At these moments (every time the player has won something and the game moves on to the next stage (a cleared wave, a won fight, a cleared room, also after the last one before the win screen); not when a fight starts, not at the title start, game over or restart): the world pauses, two or three doors rise in a lantern-lit hall; arrows move the glow, Z or a tap opens a door.
-- [Pick a door (playable ad hook)] The outcome plays out and the game's own HP / gold change by its amount; a wrong door is boarded up and another can be picked; the right door goes on to the next scene. After 3 s without input a hand points at a door.
-- [Pick a door (playable ad hook)] `?t=<ms>&freeze=1` gives the same frame every time; `?auto=1` still ends (maybe differently, never stalled), no console errors.
+- [Pick a door] At these moments (every time the player has won something and the game moves on to the next stage (a cleared wave, a won fight, a cleared room, also after the last one before the win screen); not when a fight starts, not at the title start, game over or restart): the world pauses, two or three doors rise in a lantern-lit hall; arrows move the glow, Z or a tap opens a door.
+- [Pick a door] The outcome plays out and the game's own HP / gold change by its amount; a wrong door is boarded up and another can be picked; the right door goes on to the next scene. After 3 s without input a hand points at a door.
+- [Pick a door] `?t=<ms>&freeze=1` gives the same frame every time; `?auto=1` still ends (maybe differently, never stalled), no console errors.
 - [combined] My game's autoplay (if any) still finishes a whole game; a full battle or turn cycle and a restart run with no console errors; at 500 px wide, no horizontal scroll.
 
 ## Self-check without a browser (report each)
@@ -70,9 +70,9 @@ A playable ad hook between two scenes: `open()` pauses the world and raises a la
 - Each module file is byte-identical to the one given: `pick-door.js` sha256 `c5086bb52f69e1f4...` (`shasum -a 256`).
 - No function removed or renamed (compare name lists before/after).
 - Every identifier you call exists where called; each instance exists before first use.
-- [Pick a door (playable ad hook)] Grep `open(`: it replaces the move-on at each of these moments (every time the player has won something and the game moves on to the next stage (a cleared wave, a won fight, a cleared room, also after the last one before the win screen); not when a fight starts, not at the title start, game over or restart) on every path; the move-on runs only from `onDone`. Grep `create(`: once.
-- [Pick a door (playable ad hook)] Grep `update(`: every fixed step including while busy; the freeze loop calls that step; the busy gate sits before the autopilot.
-- [Pick a door (playable ad hook)] Walk one opening: `open()` -> doors rise 0.4 s -> Z -> door opens 0.7 s -> `onOutcome` -> wrong: boarded 0.5 s, pick again -> right: WELL PICKED! 1 s -> fade 0.4 s -> `onDone` -> the next scene.
+- [Pick a door] Grep `open(`: it replaces the move-on at each of these moments (every time the player has won something and the game moves on to the next stage (a cleared wave, a won fight, a cleared room, also after the last one before the win screen); not when a fight starts, not at the title start, game over or restart) on every path; the move-on runs only from `onDone`. Grep `create(`: once.
+- [Pick a door] Grep `update(`: every fixed step including while busy; the freeze loop calls that step; the busy gate sits before the autopilot.
+- [Pick a door] Walk one opening: `open()` -> doors rise 0.4 s -> Z -> door opens 0.7 s -> `onOutcome` -> wrong: boarded 0.5 s, pick again -> right: WELL PICKED! 1 s -> fade 0.4 s -> `onDone` -> the next scene.
 - **Mandatory traces** (write each step: function, values): (1) one full autoplay battle or turn cycle through the new code, from start to the next turn or the end; (2) one enemy phase or enemy action. If my game has no autoplay, trace the same path from player input.
 - Say how each caller listed in step 1 still works.
 - Report which of my functions you changed for each element, and anything you could not do.

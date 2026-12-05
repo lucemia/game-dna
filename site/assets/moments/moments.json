@@ -66,7 +66,7 @@
   {
    "t": 17000,
    "params": [],
-   "state": "End card after the win: \"Sweet stack!\", ONE call-to-action button and a small Replay link (an invented bakery).",
+   "state": "End card after the win: \"Sweet stack!\", ONE big button and a small Replay link (an invented bakery theme).",
    "query": "t=17000&freeze=1",
    "img": "ad-shell-C.webp",
    "w": 185,
@@ -77,7 +77,7 @@
    "params": [
     "brand=kettlebloom"
    ],
-   "state": "The same ad under a second invented brand: its colours, name and its own call to action.",
+   "state": "The same session under a second theme, a tea room: its colours, name and its own end-card button.",
    "query": "t=17000&freeze=1&brand=kettlebloom",
    "img": "ad-shell-D.webp",
    "w": 185,
@@ -1260,7 +1260,7 @@
    "params": [
     "skin=juice"
    ],
-   "state": "The invented juice brand skin mid-round on a long streak (x4, +400 pops): the same round, other items and bins.",
+   "state": "The Juice stand theme mid-round on a long streak (x4, +400 pops): the same round, other items and bins.",
    "query": "t=30000&freeze=1&skin=juice",
    "img": "drop-sort-B.webp",
    "w": 225,
@@ -1271,7 +1271,7 @@
    "params": [
     "skin=recycle"
    ],
-   "state": "The invented recycling skin with four wheelie bins.",
+   "state": "The Recycling theme with four wheelie bins.",
    "query": "t=30000&freeze=1&skin=recycle",
    "img": "drop-sort-C.webp",
    "w": 225,
@@ -3129,7 +3129,7 @@
   {
    "t": 2000,
    "params": [],
-   "state": "The ad demo's hand drags Tinwick (5) toward the sock serpent (6): the bait.",
+   "state": "The autoplay demo's hand drags Tinwick (5) toward the sock serpent (6): the bait.",
    "query": "t=2000&freeze=1",
    "img": "power-tower-A.webp",
    "page": "starter",

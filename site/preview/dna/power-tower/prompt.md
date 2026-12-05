@@ -30,7 +30,7 @@ README example names are placeholders.
 
 ## Element 1: Number climb tower (`power-tower.js`, `GameDNA_PowerTower`)
 
-Adds a number climb tower (an interactive ad mini-game): a cut-away tower of 2-4 floors where every room holds a foe or a pick-up with a number and the hero has his own; drag the hero into a room: a bigger number wins and adds the foe's number to his, equal or smaller is a funny defeat; pick-ups add, multiply, shield or divide (or your own pure rule); a padlocked room opens when the floor below is clear; beating the top-floor boss wins. Levels are plain data and a headless solver proves each (a winning order, a losing order, a losing bait, no overflow). A tutorial hand, an idle hint that always points at a move that still wins, a bait-then-solve autoplayer with a visible dragging hand; deterministic 60 Hz steps.
+Adds a number climb tower (an instant mini-game): a cut-away tower of 2-4 floors where every room holds a foe or a pick-up with a number and the hero has his own; drag the hero into a room: a bigger number wins and adds the foe's number to his, equal or smaller is a funny defeat; pick-ups add, multiply, shield or divide (or your own pure rule); a padlocked room opens when the floor below is clear; beating the top-floor boss wins. Levels are plain data and a headless solver proves each (a winning order, a losing order, a losing bait, no overflow). A tutorial hand, an idle hint that always points at a move that still wins, a bait-then-solve autoplayer with a visible dragging hand; deterministic 60 Hz steps.
 
 **Parameters chosen:** `hintMs` = 3000, `fightMs` = 1040, `hopMs` = 400, `botDragMs` = 720, `hints` = on, `auto` = off.
 

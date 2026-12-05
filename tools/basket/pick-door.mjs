@@ -4,7 +4,7 @@
 export default {
   stage: 'systems',
   lead: 'Show the doors exactly: {{when}}.',
-  does: 'A playable ad hook between two scenes: `open()` pauses the world and raises a lantern-lit stone hall with two or three doors; each hides an outcome from plain data (a reward: chest of gold, tonic, gem, the way out; a trap: spikes, flame jet, falling rocks; a funny fail: boxing glove, bucket of water, broom closet). One tap or arrows + Z opens a door; the outcome plays out and the game applies it with its OWN heal, gold and damage functions in `onOutcome(outcome, info)`. A wrong door is boarded up and the player picks again; the right door ends the choice and `onDone(result)` runs the game\'s old move-on. After 3 s without input a hand points at a door; with `autoplay: true` the module fails once in a funny way, then picks the right door.',
+  does: 'An instant mini-game between two scenes: `open()` pauses the world and raises a lantern-lit stone hall with two or three doors; each hides an outcome from plain data (a reward: chest of gold, tonic, gem, the way out; a trap: spikes, flame jet, falling rocks; a funny fail: boxing glove, bucket of water, broom closet). One tap or arrows + Z opens a door; the outcome plays out and the game applies it with its OWN heal, gold and damage functions in `onOutcome(outcome, info)`. A wrong door is boarded up and the player picks again; the right door ends the choice and `onDone(result)` runs the game\'s old move-on. After 3 s without input a hand points at a door; with `autoplay: true` the module fails once in a funny way, then picks the right door.',
   params: {
     when: 'when the doors show (shown at the top)',
     sets: 'door sets: `built-in` = omit `sets`; else the game\'s own sets as data (README "Door set data")',
@@ -43,7 +43,7 @@ export default {
   ],
   offers: {
     'ui-rects': { title: 'door hall', text: '`doors.layout()` gives the hall and door rects while it is open; other overlays should wait while `doors.busy()`.' },
-    'events': { title: 'outcome events', text: '`onOutcome(o, info)` (reward, trap, funny with its amount) and `onDone(result)` (right door, tries): put toasts, damage numbers or an ad end card next to the game\'s own code there.' }
+    'events': { title: 'outcome events', text: '`onOutcome(o, info)` (reward, trap, funny with its amount) and `onDone(result)` (right door, tries): put toasts, damage numbers or an end card next to the game\'s own code there.' }
   },
   wants: {
     'ui-rects': { title: 'UI rects', text: 'Return them from `uiRects()` so the hall stays clear of them.', check: 'The hall never covers the HUD.' },

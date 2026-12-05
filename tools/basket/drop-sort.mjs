@@ -2,7 +2,7 @@
 // Never name a host's functions here. {{key}} = parameter value chosen for this combo. (Coordinator: copy to tools/basket/drop-sort.mjs.)
 export default {
   stage: 'systems',
-  does: 'Adds a falling-item sort round in a fixed 360 x 640 portrait field (an interactive ad mini-game): items fall in lanes toward 2-4 bins; swipe or tap to send each into the right bin; right bins bounce and score with a streak multiplier, wrong bins buzz, show a red X and spit the item back out (a chance lost); streaks speed the fall up along a speed curve; a 30-45 s round ends with a score card (0-3 stars) and an instant replay. Items, bins, labels, colours, brand and art are a skin (plain data), rules are data; a headless checker proves perfect play earns 3 stars and random swipes 0. Seeded, frame-stepped; an autoplayer (perfect, the ad demo with one funny miss, random, passive).',
+  does: 'Adds a falling-item sort round in a fixed 360 x 640 portrait field (an instant mini-game): items fall in lanes toward 2-4 bins; swipe or tap to send each into the right bin; right bins bounce and score with a streak multiplier, wrong bins buzz, show a red X and spit the item back out (a chance lost); streaks speed the fall up along a speed curve; a 30-45 s round ends with a score card (0-3 stars) and an instant replay. Items, bins, labels, colours, names and art are a theme skin (plain data), rules are data; a headless checker proves perfect play earns 3 stars and random swipes 0. Seeded, frame-stepped; an autoplayer (perfect, the fail-first demo with one funny miss, random, passive).',
   params: {
     roundSec: 'create `params.roundSec` (30-45)', strikes: 'create `params.strikes` (0 = no strike-out)', speed: 'create `params.speed` (fall speed x)'
   },

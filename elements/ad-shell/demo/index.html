@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ad playable shell - Game DNA P-00</title>
+<title>Instant-play shell - Game DNA P-00</title>
 <style>
   :root { --ink: #2b1d26; --sub: #6d5a63; --card: #fffaf4; --line: #ead9cf; --accent: #d9506d; --bg1: #f7ede6; --bg2: #efdcd2; }
   * { box-sizing: border-box; }
@@ -45,27 +45,27 @@
 <body>
 <div class="wrap">
   <div class="side">
-    <h1>Ad playable shell</h1>
-    <p class="lead">Wraps any small game into an interactive ad: a brand pre-roll, a tutorial hand on the core action, an idle hint after 3 s, a fail-first demo, a session timer, a funny fail with instant retry and an end card with one call to action. It starts only when the ad container is ready and visible, and pauses when it is not. The brands here are invented.</p>
+    <h1>Instant-play shell</h1>
+    <p class="lead">Wraps any small game into a short instant-play session: a themed pre-roll, a tutorial hand on the core action, an idle hint after 3 s, a fail-first demo, a session timer, a funny fail with instant retry and an end card with one button. It starts only when its page is ready and visible, and pauses when it is not. The two themes here are invented.</p>
     <div class="card">
       <h2>Settings</h2>
-      <div class="row"><label for="brand">Brand</label><select id="brand"><option value="bramblecrumb">Bramblecrumb Bakery</option><option value="kettlebloom">Kettlebloom Tea Room</option></select><span></span></div>
+      <div class="row"><label for="brand">Theme</label><select id="brand"><option value="bramblecrumb">Bramblecrumb Bakery</option><option value="kettlebloom">Kettlebloom Tea Room</option></select><span></span></div>
       <div class="row"><label for="session">Session</label><input id="session" type="range" min="15" max="60" step="5" value="30"><output id="sessionOut">30 s</output></div>
       <div class="row"><label for="tries">Tries</label><input id="tries" type="range" min="1" max="5" step="1" value="3"><output id="triesOut">3</output></div>
       <div class="row"><label for="attract">Fail-first demo</label><select id="attract"><option value="on">On: fails once, then wins</option><option value="off">Off: straight to play</option></select><span></span></div>
       <div class="row"><label for="orient">Preview</label><select id="orient"><option value="portrait">Phone, portrait</option><option value="landscape">Phone, landscape</option></select><span></span></div>
       <div class="btns">
-        <button id="restart">Restart the ad</button>
-        <button id="view" class="ghost" aria-pressed="false">Scroll the ad out of view</button>
+        <button id="restart">Restart the session</button>
+        <button id="view" class="ghost" aria-pressed="false">Scroll the game out of view</button>
       </div>
     </div>
     <div class="card">
-      <h2>Ad rules, live</h2>
+      <h2>Session rules, live</h2>
       <ul class="rules" id="rules"></ul>
     </div>
   </div>
   <div class="stage">
-    <div class="frame"><iframe id="ad" title="Interactive ad preview" width="390" height="844"></iframe></div>
+    <div class="frame"><iframe id="ad" title="Instant-play preview" width="390" height="844"></iframe></div>
     <div class="cap" id="cap">Tap or click inside to play</div>
   </div>
 </div>
@@ -92,7 +92,7 @@
     var p = new URLSearchParams();
     p.set('brand', $('brand').value); p.set('session', $('session').value); p.set('tries', $('tries').value); p.set('attract', $('attract').value);
     ['t', 'freeze', 'auto', 'viewable'].forEach(function (k) { if (q.get(k) != null) p.set(k, q.get(k)); });
-    size(); viewable = true; $('view').setAttribute('aria-pressed', 'false'); $('view').textContent = 'Scroll the ad out of view';
+    size(); viewable = true; $('view').setAttribute('aria-pressed', 'false'); $('view').textContent = 'Scroll the game out of view';
     ad.src = 'ad.html?' + p.toString();
   }
   ['brand', 'session', 'tries', 'attract', 'orient'].forEach(function (k) { $(k).addEventListener('change', load); });
@@ -102,7 +102,7 @@
   $('view').addEventListener('click', function () {
     var w = ad.contentWindow; if (!w || !w.mraid || !w.mraid.setViewable) return;
     viewable = !viewable; w.mraid.setViewable(viewable);
-    $('view').setAttribute('aria-pressed', String(!viewable)); $('view').textContent = viewable ? 'Scroll the ad out of view' : 'Bring the ad back into view';
+    $('view').setAttribute('aria-pressed', String(!viewable)); $('view').textContent = viewable ? 'Scroll the game out of view' : 'Bring the game back into view';
   });
   window.addEventListener('resize', size);
   function li(state, title, note) {
@@ -112,16 +112,16 @@
   function rulesTick() {
     var w = ad.contentWindow, s = null, m = null;
     try { s = w.__shell && w.__shell.state(); m = w.mraid; } catch (e) { }
-    if (!s) { rules.innerHTML = li(null, 'Loading the ad', ''); return; }
+    if (!s) { rules.innerHTML = li(null, 'Loading the game', ''); return; }
     var handAt = s.handFirstT != null ? (s.handFirstT / 1000).toFixed(1) + ' s' : null;
     if (!sizeCache) try { sizeCache = w.__shell.sizeReport(); } catch (e) { }
     var kb = sizeCache ? Math.round(sizeCache.bytes / 1024) : null;
     rules.innerHTML = [
-      li(s.ready && s.startT != null ? true : null, 'Starts only when the container is ready and visible', s.mraid ? 'MRAID ' + (s.mraidVersion || '') + (s.viewable ? ', visible' : ', not visible: the game is paused') : 'no MRAID: the page itself is the container'),
+      li(s.ready && s.startT != null ? true : null, 'Starts only when the container is ready and visible', s.mraid ? 'host container ' + (s.mraidVersion || '') + (s.viewable ? ', visible' : ', not visible: the game is paused') : 'no host container: the page itself is the container'),
       li(handAt ? s.handFirstT <= 5000 : null, 'First prompt within 5 s', handAt ? 'the hand appeared at ' + handAt : 'waiting for the hand'),
       li(s.idleHints > 0 ? true : null, 'Idle hint after 3 s without input', s.idleHints > 0 ? 'shown ' + s.idleHints + ' time' + (s.idleHints > 1 ? 's' : '') : 'play once, then wait 3 s'),
-      li(s.endReason ? true : null, 'Session ends with one call to action', s.endReason ? 'end card: ' + s.endReason + ', button "' + s.cta.label + '"' : (Math.max(0, Math.ceil((s.sessionMs - s.playMs) / 1000))) + ' s of play left'),
-      li(s.ctaOpens === 0 || s.taps >= 2 ? true : false, 'Never opens the store on the first tap', 'store opens: ' + s.ctaOpens + (s.blockedOpens ? ', ignored early taps: ' + s.blockedOpens : '') + (m && m.opened && m.opened.length ? ' (' + m.opened[m.opened.length - 1] + ')' : '')),
+      li(s.endReason ? true : null, 'Session ends on a card with one button', s.endReason ? 'end card: ' + s.endReason + ', button "' + s.cta.label + '"' : (Math.max(0, Math.ceil((s.sessionMs - s.playMs) / 1000))) + ' s of play left'),
+      li(s.ctaOpens === 0 || s.taps >= 2 ? true : false, 'Never opens the link on the first tap', 'link opens: ' + s.ctaOpens + (s.blockedOpens ? ', ignored early taps: ' + s.blockedOpens : '') + (m && m.opened && m.opened.length ? ' (' + m.opened[m.opened.length - 1] + ')' : '')),
       li(kb != null ? sizeCache.ok : null, 'One self-contained file under 5 MB', kb != null ? kb + ' KB, ' + (sizeCache.external.length ? sizeCache.external.length + ' external files' : 'no external files') : '')
     ].join('');
   }

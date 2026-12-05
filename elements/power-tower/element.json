@@ -4,10 +4,10 @@
   "kind": "system",
   "name": "Number climb tower",
   "family": "power-tower",
-  "category": "Playable ad hooks",
-  "oneLiner": "A cut-away toy cabinet of floors where every cubby holds a foe or a pick-up with a power number and the hero has his own: drag him into a cubby; a bigger number wins and adds the foe's number to his, equal or smaller is a funny bonk. Batteries add, twin gears multiply, a bottle-cap shield blocks one bonk, rusty oil divides; a padlocked cubby opens when the floor below is clear; beat the boss on top. Levels are plain data and a headless solver proves every one: a winning order, a losing order, a bait order that loses, no number overflow, padlocks refused, 2-15 s for a player who knows the order. An interactive-ad mini-game: a tutorial hand on the first drag, an idle hint after 3 s, a fail-once-then-win autoplay, instant retry.",
+  "category": "Instant mini-games",
+  "oneLiner": "A cut-away toy cabinet of floors where every cubby holds a foe or a pick-up with a power number and the hero has his own: drag him into a cubby; a bigger number wins and adds the foe's number to his, equal or smaller is a funny bonk. Batteries add, twin gears multiply, a bottle-cap shield blocks one bonk, rusty oil divides; a padlocked cubby opens when the floor below is clear; beat the boss on top. Levels are plain data and a headless solver proves every one: a winning order, a losing order, a bait order that loses, no number overflow, padlocks refused, 2-15 s for a player who knows the order. An instant mini-game: a tutorial hand on the first drag, an idle hint after 3 s, a fail-once-then-win autoplay, instant retry.",
   "fits": [
-    "interactive ad mini-games and playable ad hooks (one screen, one drag per move, a win or a funny fail in seconds)",
+    "instant mini-games (one screen, one drag per move, a win or a funny fail in seconds)",
     "short ordering puzzles inside a bigger game (a tower to clear before a boss, a bonus floor)",
     "community level jams: levels are JSON and a headless solver proves each one",
     "teaching comparison and order of operations (add before you multiply, take the trap while you are small)"
@@ -47,7 +47,7 @@
   ],
   "variants": [
     { "name": "Standard (default)", "params": {} },
-    { "name": "Ad attract: fail once, then win", "params": { "auto": "bait" } },
+    { "name": "Attract demo: fail once, then win", "params": { "auto": "bait" } },
     { "name": "Snappy fights", "params": { "fightMs": 700, "hopMs": 260 } },
     { "name": "Patient hints for small children", "params": { "hintMs": 2000 } },
     { "name": "Purist: no hints", "params": { "hints": "off" } }

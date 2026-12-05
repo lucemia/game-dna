@@ -1,4 +1,4 @@
-# Add Ad playable shell to the Sort Rush starter
+# Add Instant-play shell to the Sort Rush starter
 
 `index.html` is a complete game built on the Falling-item sort element; build on it. `index.README.md` documents its extension points. Add:
 
@@ -12,9 +12,9 @@
 4. **Keep everything working:** `?auto=1`, `?t=<ms>&freeze=1`, `?seed=`, `?skin=`, `?speed=`, keys P (autoplay), Z (start, play again), arrows / A D, Down / Space, 1-4, K (skin), Esc, M, swipes and taps on the canvas. Addons advance only in the `update` hook (never on real time), so `?t=` fast-forward shows them; consume no game key.
 5. Keep the native resolution and integer scaling; anything new you draw or name is original (no real game, character, place or brand names).
 
-## Ad playable shell
+## Instant-play shell
 
-Turns any small game into an interactive ad without touching its rules: a brand frame (portrait first, landscape side panels), a short brand pre-roll, a tutorial hand on the core action within 5 s, an idle hint 3 s after the last input, an optional fail-first attract demo (the game's autoplayer loses once in a funny way, then wins), a session timer with tries left, an "Oops!" banner with instant retry, and an end card with ONE call to action. It follows the ad container: starts only after MRAID ready and while viewable, pauses the game when hidden, opens the CTA through mraid.open and never on the session's first tap; no close button of its own. Config is data with a checker; a size report holds the single file under 5 MB.
+Turns any small game into a short instant-play session without touching its rules: a frame around the canvas (portrait first, landscape side panels), a short themed pre-roll, a tutorial hand on the core action within 5 s, an idle hint 3 s after the last input, an optional fail-first attract demo (the game's autoplayer loses once in a funny way, then wins), a session timer with tries left, an "Oops!" banner with instant retry, and an end card with ONE button. It follows its host page: starts only once the host is ready and the game is in view, pauses the game when hidden, opens the end-card link through the host and never on the session's first tap; no close button of its own. Config is data with a checker; a size report holds the single file under 5 MB.
 
 **Parameters:** `sessionMs` = 45000, `maxTries` = 3, `attract` = off, `frame` = off, `idleMs` = 3000, `ctaLabel` = Play the full game, `ctaUrl` = https://example.com/.
 
@@ -28,20 +28,20 @@ Turns any small game into an interactive ad without touching its rules: a brand 
 
 - The game runs during the pre-roll or while hidden -> the gate does not run every step, or it was pushed after boot.
 - The hand points at an empty spot -> `hint()` must return NATIVE canvas px (backing-store px), not logical or css px.
-- A store opens on the first tap -> only the shell opens the CTA; add no link of your own.
+- A link opens on the first tap -> only the shell opens the end-card link; add no link of your own.
 - A key or touch pressed during the pre-roll does nothing when play starts -> the game's input was filtered with `ad.blocking()` or cleared in `onStart` / `onRetry`; the gate already stops the world, so keep the game's input handlers as they were.
-- Sort Rush only: the starter keeps its own layout (`frame: 'off'`: its brand strip and side cards already frame the field); a 40 s round needs `sessionMs` 45000 to reach its score card; the starter's `?auto=1` demo (one funny wrong sort, then a win) is the fail-first demo, so `attract` stays off and no `onDemo` is passed. Add no new actions, rules or timings.
+- Sort Rush only: the starter keeps its own layout (`frame: 'off'`: its name strip and side cards already frame the field); a 40 s round needs `sessionMs` 45000 to reach its score card; the starter's `?auto=1` demo (one funny wrong sort, then a win) is the fail-first demo, so `attract` stays off and no `onDemo` is passed. Add no new actions, rules or timings.
 
 ## Checks
 
-- [Ad playable shell] Play starts by itself within about 1.5 s, a hand points at the core action within 5 s; after a press and 3 s idle the hand returns.
-- [Ad playable shell] Lose: "Oops!" and a tap retries; after the last try, the session time or a win, the end card shows ONE call-to-action button and the shell's small Replay link (keep `params.replay` on; Replay is not a second CTA); the first tap of the session never opens the store.
-- [Ad playable shell] `?auto=1` ends exactly as before (end card on top), `?t=&freeze=1` stills match play, no console errors, 390 x 844 and 1280 x 720 without overlaps or sideways scroll.
+- [Instant-play shell] Play starts by itself within about 1.5 s, a hand points at the core action within 5 s; after a press and 3 s idle the hand returns.
+- [Instant-play shell] Lose: "Oops!" and a tap retries; after the last try, the session time or a win, the end card shows ONE end-card button and the shell's small Replay link (keep `params.replay` on; Replay is not a second button); the first tap of the session never opens the link.
+- [Instant-play shell] `?auto=1` ends exactly as before (end card on top), `?t=&freeze=1` stills match play, no console errors, 390 x 844 and 1280 x 720 without overlaps or sideways scroll.
 - `?auto=1` still plays seed 7 to the score card (a win, 3 stars), with the addons working on every relevant event; `?t=<ms>&freeze=1` shows them mid-game; no built-in duplicates; no console errors.
 
 ## Self-check without a browser
 
 - Each module file is byte-identical to the one given: `ad-shell.js` sha256 `1fd7f965b36fbf5b...`.
 - `node --check` your addon script (copy an inline script to a temp .js). Outside the registration slot, the starter is unchanged (diff it).
-- [Ad playable shell] The gate is the only new thing that stops the game; `ad.draw()` runs last in every scene; one `cta` object with a verb label and an https URL; no `useCustomClose`, no close button of your own.
+- [Instant-play shell] The gate is the only new thing that stops the game; `ad.draw()` runs last in every scene; one `cta` object with a verb label and an https URL; no `useCustomClose`, no close button of your own.
 - Trace one autoplay event from the hit site (`onSort` during an autoplay run: one right sort, and the demo's wrong sort of the second item) through your addon hooks to the draw, and say which hooks you added.

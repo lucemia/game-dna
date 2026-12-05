@@ -2,12 +2,12 @@
   "id": "pick-door",
   "code": "P-03",
   "kind": "addon",
-  "name": "Pick a door (playable ad hook)",
+  "name": "Pick a door",
   "family": "pick-door",
-  "oneLiner": "An interactive ad mini-game you can put between two scenes of any game: two or three doors stand in a lantern-lit stone hall, each hiding an outcome from plain data (a reward, a trap or a funny fail). One tap opens a door, the outcome plays out (a chest of gold, a tonic, the way out; spikes, a flame jet, falling rocks; a boxing glove on a spring, a bucket of water, a broom closet), and the game applies it with its own heal, gold and damage code. A wrong door is boarded up and the player picks again; the right door goes on to the next scene. A hand points at a door after 3 s without input, and the autoplayer fails once in a funny way before it picks the right door.",
+  "oneLiner": "An instant mini-game you can put between two scenes of any game: two or three doors stand in a lantern-lit stone hall, each hiding an outcome from plain data (a reward, a trap or a funny fail). One tap opens a door, the outcome plays out (a chest of gold, a tonic, the way out; spikes, a flame jet, falling rocks; a boxing glove on a spring, a bucket of water, a broom closet), and the game applies it with its own heal, gold and damage code. A wrong door is boarded up and the player picks again; the right door goes on to the next scene. A hand points at a door after 3 s without input, and the autoplayer fails once in a funny way before it picks the right door.",
   "fits": [
     "between two scenes of any game: after a wave, a fight, a level, a room",
-    "playable ad hooks and interactive brand ads (a product quiz: pick the right product)",
+    "instant mini-games and themed quizzes (pick the right item)",
     "roguelite branching moments where the choice is a gamble rather than a map",
     "casual and hyper-casual games, top-down adventures, side-view battles, platformers"
   ],
@@ -46,7 +46,7 @@
     { "key": "dim", "label": "Dim behind", "type": "range", "min": 0, "max": 0.9, "step": 0.05, "default": 0.6 }
   ],
   "variants": [
-    { "name": "Ad hook (fail once, then win)", "params": { "retry": "on", "autoPick": "failFirst" } },
+    { "name": "Fail once, then win", "params": { "retry": "on", "autoPick": "failFirst" } },
     { "name": "One gamble (no second pick)", "params": { "retry": "off", "autoPick": "random" } },
     { "name": "Fixed order (doors as written)", "params": { "shuffle": "off" } },
     { "name": "Pixel console", "params": { "look": "pixel" } },
