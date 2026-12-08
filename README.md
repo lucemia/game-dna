@@ -5,6 +5,8 @@ English | [繁體中文](README.zh-TW.md)
 **100+ game elements for your coding agent. Pick one, bring your browser game, and the agent wires it into your code,
 from damage numbers to dynamic lights.**
 
+### ▶ [Open the gallery](https://game-dna.pages.dev) · [Watch the 35 s video](https://game-dna.pages.dev/site/preview/#video)
+
 <p align="center">
 <a href="https://game-dna.pages.dev/site/preview/dna/damage-pop/"><img src="docs/media/before-after.gif" width="720" alt="The same small battle game before and after a coding agent added the damage-pop element"></a>
 </p>
@@ -19,9 +21,9 @@ That downloads only the skill (three small files, about a second). The same skil
 (clones the whole repo, about 300 MB); as a Claude Code plugin: `/plugin marketplace add lucemia/game-dna`, then
 `/plugin install game-dna@game-dna`. Then, in your game's folder, ask: *"add damage numbers and a little hit-stop to my game"*.
 
-### ▶ [Open the gallery](https://game-dna.pages.dev)
+⭐ **Star the repo to get new elements — a new batch lands every week.**
 
-[![license](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![elements](https://img.shields.io/badge/elements-100%2B-orange)](https://game-dna.pages.dev/site/preview/) [![cold-tested](https://img.shields.io/badge/cold--tested-on_unseen_games-brightgreen)](https://game-dna.pages.dev/site/preview/tests/) [![live demo](https://img.shields.io/badge/live_demo-game--dna.pages.dev-ff69b4)](https://game-dna.pages.dev/site/preview/)
+[![GitHub stars](https://img.shields.io/github/stars/lucemia/game-dna?style=flat&logo=github)](https://github.com/lucemia/game-dna/stargazers) [![license](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![elements](https://img.shields.io/badge/elements-100%2B-orange)](https://game-dna.pages.dev/site/preview/) [![cold-tested](https://img.shields.io/badge/cold--tested-on_unseen_games-brightgreen)](https://game-dna.pages.dev/site/preview/tests/) [![live demo](https://img.shields.io/badge/live_demo-game--dna.pages.dev-ff69b4)](https://game-dna.pages.dev/site/preview/)
 
 <p align="center">
 <a href="https://game-dna.pages.dev/site/preview/#video"><img src="docs/media/promo-cover.jpg" width="720" alt="Watch the Game DNA promo video (35 s)"></a>

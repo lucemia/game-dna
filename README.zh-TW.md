@@ -4,6 +4,8 @@
 
 **給 coding agent 用的 100+ 個遊戲元素。挑一個，拿出你的網頁遊戲，agent 就會把它接進你的程式碼，從傷害數字到動態光源都有。**
 
+### ▶ [打開展示館](https://game-dna.pages.dev) · [看 35 秒影片](https://game-dna.pages.dev/site/preview/#video)
+
 <p align="center">
 <a href="https://game-dna.pages.dev/site/preview/dna/damage-pop/"><img src="docs/media/before-after.gif" width="720" alt="同一個戰鬥小遊戲，coding agent 加上 damage-pop 元素之前和之後"></a>
 </p>
@@ -18,12 +20,12 @@ npx skills add https://game-dna.pages.dev
 或裝成 Claude Code plugin：`/plugin marketplace add lucemia/game-dna`，再 `/plugin install game-dna@game-dna`。
 裝好後在遊戲資料夾裡說：*「幫我的遊戲加上傷害數字和一點 hit-stop」*。
 
-### ▶ [打開展示館](https://game-dna.pages.dev)
+⭐ **幫 repo 按顆星，新元素上架就看得到：每週都會上一批。**
 
-[![license](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![elements](https://img.shields.io/badge/elements-100%2B-orange)](https://game-dna.pages.dev/site/preview/) [![cold-tested](https://img.shields.io/badge/cold--tested-on_unseen_games-brightgreen)](https://game-dna.pages.dev/site/preview/tests/) [![live demo](https://img.shields.io/badge/live_demo-game--dna.pages.dev-ff69b4)](https://game-dna.pages.dev/site/preview/)
+[![GitHub stars](https://img.shields.io/github/stars/lucemia/game-dna?style=flat&logo=github)](https://github.com/lucemia/game-dna/stargazers) [![license](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![elements](https://img.shields.io/badge/elements-100%2B-orange)](https://game-dna.pages.dev/site/preview/) [![cold-tested](https://img.shields.io/badge/cold--tested-on_unseen_games-brightgreen)](https://game-dna.pages.dev/site/preview/tests/) [![live demo](https://img.shields.io/badge/live_demo-game--dna.pages.dev-ff69b4)](https://game-dna.pages.dev/site/preview/)
 
 <p align="center">
-<a href="https://game-dna.pages.dev/site/preview/#video"><img src="docs/media/promo-cover.jpg" width="720" alt="Game DNA 宣傳影片（31 秒）"></a>
+<a href="https://game-dna.pages.dev/site/preview/#video"><img src="docs/media/promo-cover.jpg" width="720" alt="Game DNA 宣傳影片（35 秒）"></a>
 </p>
 
 <p align="center">
