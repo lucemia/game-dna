@@ -213,6 +213,8 @@ edits = {'robots_meta': 0, 'internal_links_removed': 0, 'share_urls_rewritten': 
 PREVIEW_ORIGIN = 'https://game-dna-preview.pages.dev'
 SHARE_ORIGIN = ORIGIN if PUBLIC else PREVIEW_ORIGIN
 CANON_URL = re.compile(r'(<link rel="canonical" href=")https?://[^/"]+(/site/preview/)')
+# hreflang alternates (en, zh-Hant-TW, x-default; tools/site-preview.mjs) name the canonical origin too
+HREFLANG_URL = re.compile(r'(<link rel="alternate" hreflang="[^"]+" href=")https?://[^/"]+(/site/preview/)')
 LDJSON = re.compile(r'(<script type="application/ld\+json">)(.*?)(</script>)', re.S)
 LD_URL = re.compile(r'(")https?://[^/"]+(/site/preview/)')
 SHARE_URL = re.compile(r'(<meta (?:property|name)="(?:og:url|og:image|twitter:image)" content=")https?://[^/"]+(/site/preview/)')
@@ -231,6 +233,7 @@ for r in sorted(need):
         edits['share_urls_rewritten'] += n
         s, n = CANON_URL.subn(lambda m: m.group(1) + CANON + m.group(2), s)
         edits['canonical_urls_rewritten'] += n
+        s = HREFLANG_URL.sub(lambda m: m.group(1) + CANON + m.group(2), s)
         s = LDJSON.sub(lambda m: m.group(1) + LD_URL.sub(lambda u: u.group(1) + CANON + u.group(2), m.group(2)) + m.group(3), s)
         if PUBLIC:
             s, n = re.subn(r'\s*<meta name="robots" content="[^"]*">', '', s)
@@ -288,10 +291,20 @@ if PUBLIC:
         gen = re.search(r'class="sc-gen" title="([^"]*)"', m.group(2))
         cards[m.group(1)] = (H.unescape(nm.group(1)) if nm else m.group(1), H.unescape(gen.group(1)) if gen else None)
     dna = sorted(e for e in os.listdir(os.path.join(A.out, 'site/preview/dna')) if os.path.exists(os.path.join(A.out, 'site/preview/dna', e, 'index.html')))
-    urls = [f'{ORIGIN}/site/preview/'] + [f'{ORIGIN}/site/preview/dna/{e}/' for e in dna] + \
-           [f'{ORIGIN}/site/preview/{p}/' for p in ('start', 'basket', 'styles', 'tests', 'about', 'blog/how-game-dna-works')]
-    W('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-      ''.join(f'  <url><loc>{u}</loc></url>\n' for u in urls) + '</urlset>\n')
+    rels = [''] + [f'dna/{e}/' for e in dna] + [f'{p}/' for p in ('start', 'basket', 'styles', 'tests', 'about', 'blog/how-game-dna-works')]
+    # every page in both languages (site/preview/ and site/preview/zh-tw/), each <url> listing both as xhtml:link
+    # alternates plus x-default (= English); a zh page is listed only when it ships
+    sm = []
+    for r in rels:
+        en, zh = f'{ORIGIN}/site/preview/{r}', f'{ORIGIN}/site/preview/zh-tw/{r}'
+        has_zh = os.path.exists(os.path.join(A.out, 'site/preview/zh-tw', r, 'index.html'))
+        alts = f'<xhtml:link rel="alternate" hreflang="en" href="{en}"/>' + (f'<xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="{zh}"/>' if has_zh else '') + \
+            f'<xhtml:link rel="alternate" hreflang="x-default" href="{en}"/>'
+        sm.append(f'  <url><loc>{en}</loc>{alts}</url>\n')
+        if has_zh:
+            sm.append(f'  <url><loc>{zh}</loc>{alts}</url>\n')
+    W('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' +
+      ''.join(sm) + '</urlset>\n')
     W('llms.txt', '# Game DNA\n\n> A library of playable game elements (hit effects, battle systems, lights, menus, 3D scenes) for '
       'browser games built with an AI coding agent. Each element has a playable demo, a small module file (MIT) and a prompt '
       'that tells a coding agent how to add the element to a game it has never seen.\n\n'

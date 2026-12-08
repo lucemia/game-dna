@@ -19,6 +19,10 @@ JSON-LD (every .html in OUT), following Google Search Central's structured-data 
   SoftwareSourceCode / CreativeWork  (no Google rich result; schema.org) name, description, url; codeRepository,
             license absolute
   Person    name required, url recommended
+hreflang (both languages, tools/site-preview.mjs): every showcase page has exactly one alternate each for en, zh-Hant-TW
+and x-default; x-default = en; the alternate of the page's own <html lang> is its canonical; every alternate names a page
+that ships and lists the same three alternates back (reciprocal); with a sitemap.xml, each <url>'s xhtml:link alternates
+equal its page's.
 Exit 1 on any error; warnings are printed but do not fail.
 """
 import json, os, re, struct, sys, urllib.parse
@@ -118,6 +122,9 @@ def as_date(s):
 
 
 canon_of = {}   # page URL -> canonical
+alts_of = {}    # page URL -> {hreflang: url}
+ALT = re.compile(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]+)">')
+HTML_LANG = re.compile(r'<html lang="([^"]+)"')
 for d, _, fs in os.walk(OUT):
     for f in fs:
         if not f.endswith('.html'):
@@ -141,6 +148,19 @@ for d, _, fs in os.walk(OUT):
                 if rel == 'index.html' and c != ORIGIN + '/site/preview/':
                     err(rel, f'root redirect canonical {c}')
                 canon_of[ORIGIN + '/' + rel[:-len('index.html')]] = c
+            if showcase:
+                pairs = ALT.findall(s); langs = [l for l, _ in pairs]; al = dict(pairs)
+                stats['hreflang_pages'] = stats.get('hreflang_pages', 0) + 1
+                if sorted(langs) != ['en', 'x-default', 'zh-Hant-TW']:
+                    err(rel, f'hreflang alternates {langs} (need en, zh-Hant-TW, x-default once each)')
+                elif al['x-default'] != al['en']:
+                    err(rel, f'x-default {al["x-default"]} is not the en page {al["en"]}')
+                hl = (HTML_LANG.search(s) or [None, None])[1]
+                if hl not in ('en', 'zh-Hant-TW'):
+                    err(rel, f'<html lang> {hl!r}')
+                elif len(cans) == 1 and al.get(hl) != cans[0]:
+                    err(rel, f'hreflang {hl} {al.get(hl)} is not the canonical {cans[0]}')
+                alts_of[ORIGIN + '/' + rel[:-len('index.html')]] = al
         elif len(cans) > 1:
             err(rel, f'{len(cans)} canonical links')
         for m in re.finditer(r'<script type="application/ld\+json">(.*?)</script>', s, re.S):
@@ -216,6 +236,16 @@ for d, _, fs in os.walk(OUT):
                     if not n.get('name'):
                         err(rel, 'Person without name')
 
+# hreflang: every alternate ships and points back with the same set
+for u, al in alts_of.items():
+    for l, v in al.items():
+        if not v.startswith(ORIGIN + '/'):
+            err(u, f'hreflang {l} {v} not on {ORIGIN}'); continue
+        if not os.path.isfile(local(v)):
+            err(u, f'hreflang {l} {v} names no shipped page'); continue
+        if v in alts_of and alts_of[v] != al:
+            err(u, f'hreflang {l} {v} is not reciprocal: it lists {alts_of[v]}')
+stats['hreflang_pairs_checked'] = sum(len(a) for a in alts_of.values())
 # sitemap <-> canonicals
 sm = os.path.join(OUT, 'sitemap.xml')
 if os.path.exists(sm):
@@ -224,6 +254,10 @@ if os.path.exists(sm):
     for u in locs:
         if canon_of.get(u) != u:
             err('sitemap.xml', f'{u}: page canonical {canon_of.get(u)}')
+    for m in re.finditer(r'<url><loc>([^<]+)</loc>(.*?)</url>', open(sm).read(), re.S):
+        xl = dict(re.findall(r'<xhtml:link rel="alternate" hreflang="([^"]+)" href="([^"]+)"/>', m.group(2)))
+        if m.group(1) in alts_of and xl != alts_of[m.group(1)]:
+            err('sitemap.xml', f'{m.group(1)}: xhtml:link alternates {xl} differ from the page {alts_of[m.group(1)]}')
     for u, c in canon_of.items():
         if u.startswith(ORIGIN + '/site/preview/') and c not in locs:
             err('sitemap.xml', f'canonical {c} not in the sitemap')

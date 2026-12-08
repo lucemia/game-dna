@@ -6,6 +6,16 @@
   var reduced = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   var touch = window.matchMedia && matchMedia('(hover: none)').matches;
   var hasIO = 'IntersectionObserver' in window;
+  // ---------- language: zh pages (site/preview/zh-tw/) carry window.SC_I18N (tools/showcase/i18n/zh-TW.json "js");
+  // English is the key and the fallback. ROOT = path from this page's folder back to the repo root's site/preview/.
+  var I18N = window.SC_I18N || null;
+  function t(s, v) { var o = (I18N && I18N[s] != null) ? I18N[s] : s; if (v) Object.keys(v).forEach(function (k) { o = o.split('{' + k + '}').join(String(v[k])); }); return o; }
+  var ZH = H.lang === 'zh-Hant-TW';
+  // language switch: the visitor's last choice is remembered only to highlight it; nothing redirects
+  var LANG_KEY = 'gamedna.lang';
+  document.addEventListener('click', function (ev) { var a = ev.target.closest && ev.target.closest('.sc-lang a[data-lang]'); if (a) { try { localStorage.setItem(LANG_KEY, a.getAttribute('data-lang')); } catch (e) { } } });
+  (function () { var pref = null; try { pref = localStorage.getItem(LANG_KEY); } catch (e) { }
+    if (pref) document.querySelectorAll('.sc-lang a[data-lang="' + pref + '"]').forEach(function (a) { a.classList.add('pref'); }); })();
 
   // ---------- toast + copy ----------
   var toastEl;
@@ -24,8 +34,8 @@
   window.GameDNATrack = track;
   function fetchText(url) { return fetch(url).then(function (r) { if (!r.ok) throw new Error(url); return r.text(); }); }
   function copy(textP, label, btn) {
-    var done = function () { toast(label + ' copied: paste it to your agent'); if (btn) { btn.classList.add('done'); setTimeout(function () { btn.classList.remove('done'); }, 1400); } };
-    var fail = function () { toast('Copy failed: open the file and copy it by hand'); };
+    var done = function () { toast(t('{label} copied: paste it to your agent', { label: label })); if (btn) { btn.classList.add('done'); setTimeout(function () { btn.classList.remove('done'); }, 1400); } };
+    var fail = function () { toast(t('Copy failed: open the file and copy it by hand')); };
     try {
       if (navigator.clipboard && window.ClipboardItem) {
         var blob = textP.then(function (t) { return new Blob([t], { type: 'text/plain' }); });
@@ -43,7 +53,7 @@
     var b = ev.target.closest('[data-copy-url]'); if (!b) return;
     var u = b.getAttribute('data-copy-url'), kit = (u.match(/combos\/([^\/]+)\.md$/) || [])[1];
     track(kit ? 'copy-kit-prompt' : 'copy-prompt', kit || pageEl || u);
-    copy(fetchText(u), b.getAttribute('data-label') || 'Text', b);
+    copy(fetchText(u), b.getAttribute('data-label') || t('Text'), b);
   });
 
   // ---------- loop thumbnails (frames/<id>.webp strips): poster when near view, loop on hover / in view ----------
@@ -123,7 +133,7 @@
       hero.style.setProperty('--glow', 'var(--fam-' + it.fam + ')');
       [].forEach.call(dots.children, function (d, j) { d.setAttribute('aria-current', j === idx ? 'true' : 'false'); });
       cap.innerHTML = '<span class="sc-hero-dot" data-fam="' + it.fam + '"></span><span class="sc-hero-txt"><a class="sc-hero-name" href="' + it.href + '">' + esc(it.name) + '</a><span class="sc-hero-line">' + esc(it.line) + '</span></span>' +
-        '<a class="sc-btn sm" href="' + it.href + '">' + (it.play ? 'Play' : 'Open') + ' <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8h10m-4-4 4 4-4 4"/></svg></a>';
+        '<a class="sc-btn sm" href="' + it.href + '">' + (it.play ? t('Play') : t('Open')) + ' <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8h10m-4-4 4 4-4 4"/></svg></a>';
       cap.classList.remove('swap'); void cap.offsetWidth; cap.classList.add('swap');
       play(next, it);
       var nx = list[(idx + 1) % list.length]; (new Image()).src = base + nx.id + '-poster.webp';
@@ -189,7 +199,7 @@
   // ---------- prompt fold ----------
   document.querySelectorAll('[data-fold]').forEach(function (box) {
     var b = box.querySelector('.sc-fold-btn'); if (!b) return;
-    b.addEventListener('click', function () { var o = box.classList.toggle('open'); b.setAttribute('aria-expanded', o ? 'true' : 'false'); b.textContent = o ? 'Show less' : 'Show the whole prompt'; });
+    b.addEventListener('click', function () { var o = box.classList.toggle('open'); b.setAttribute('aria-expanded', o ? 'true' : 'false'); b.textContent = o ? t('Show less') : t('Show the whole prompt'); });
   });
 
   // ---------- framed demos (showcase mode): trim, then size the frame to the demo's whole content ----------
@@ -274,7 +284,7 @@
   document.querySelectorAll('[data-sound]').forEach(function (btn) {
     var f = btn.closest('.sc-demo').querySelector('.sc-demo-frame'), sel = btn.getAttribute('data-sound');
     function label() { try { var t = (f.contentDocument.querySelector(sel) || {}).textContent || ''; var on = /^\s*Sound on/i.test(t);
-      btn.setAttribute('aria-pressed', on ? 'true' : 'false'); btn.querySelector('.lab').textContent = on ? 'Sound on' : 'Turn sound on'; } catch (e) { } }
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false'); btn.querySelector('.lab').textContent = on ? t('Sound on') : t('Turn sound on'); } catch (e) { } }
     btn.addEventListener('click', function () { try { var el = f.contentDocument.querySelector(sel); if (el) el.click(); } catch (e) { } setTimeout(label, 250); setTimeout(label, 900); });
     f.addEventListener('load', function () { setTimeout(label, 300); });
   });
@@ -322,19 +332,19 @@
   function bkSave() { try { localStorage.setItem(BK_KEY, JSON.stringify(bk)); } catch (e) { } bkSync(); bkListeners.forEach(function (f) { f(); }); }
   function bkSync() {
     document.querySelectorAll('[data-bk-count]').forEach(function (b) { b.textContent = bk.ids.length; b.hidden = !bk.ids.length; });
-    document.querySelectorAll('[data-sc-add]').forEach(function (b) { var on = bk.ids.indexOf(b.getAttribute('data-sc-add')) >= 0; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); var l = b.querySelector('.lab'); if (l) l.textContent = on ? 'In your basket' : 'Add to basket'; });
+    document.querySelectorAll('[data-sc-add]').forEach(function (b) { var on = bk.ids.indexOf(b.getAttribute('data-sc-add')) >= 0; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); var l = b.querySelector('.lab'); if (l) l.textContent = on ? t('In your basket') : t('Add to basket'); });
   }
   function bkToggle(id, reqAttr) {
     var i = bk.ids.indexOf(id);
-    if (i >= 0) { bk.ids.splice(i, 1); toast('Removed from your basket'); }
+    if (i >= 0) { bk.ids.splice(i, 1); toast(t('Removed from your basket')); }
     else { var req = (window.SC_EL && SC_EL[id] && SC_EL[id].req) || (reqAttr ? reqAttr.split(',') : []), added = [];
       req.forEach(function (r) { if (bk.ids.indexOf(r) < 0) { bk.ids.push(r); added.push(r); } }); bk.ids.push(id); track('add-to-basket', id);
-      toast(added.length ? 'Added, with the element it needs' : 'Added to your basket'); }
+      toast(added.length ? t('Added, with the element it needs') : t('Added to your basket')); }
     bkSave();
   }
   document.addEventListener('click', function (ev) {
     var a = ev.target.closest('[data-sc-add]'); if (a) { bkToggle(a.getAttribute('data-sc-add'), a.getAttribute('data-req')); return; }
-    var st = ev.target.closest('[data-sc-style]'); if (st) { bk.style = st.getAttribute('data-sc-style'); bkSave(); toast('Style set for your basket: ' + st.getAttribute('data-name')); }
+    var st = ev.target.closest('[data-sc-style]'); if (st) { bk.style = st.getAttribute('data-sc-style'); bkSave(); toast(t('Style set for your basket: {name}', { name: st.getAttribute('data-name') })); }
   });
   window.addEventListener('storage', function (e) { if (e.key === BK_KEY) { bk = bkGet(); bkSync(); bkListeners.forEach(function (f) { f(); }); } });
   bkSync();
@@ -352,13 +362,13 @@
     if (q.e) { bk.ids = q.e.split(',').filter(function (id) { return EL[id]; }); bk.starter = q.starter === '1'; bkSave(); }
     function system() { return bk.ids.filter(function (id) { return EL[id].k === 'system'; })[0]; }
     function reason(m) {
-      if (/both system elements/.test(m)) return 'both are complete game systems; a basket holds one';
-      if (/own the same system/.test(m)) return 'they do the same job; pick one';
-      if (/^time:/.test(m)) return 'one runs turn by turn, the other on a running clock';
-      if (/^coords:/.test(m)) return 'they need different views of the world';
-      if (/starter-only/.test(m)) return 'it needs the ready-made game of a system element';
-      if (/--starter/.test(m)) return 'there is no ready-made game to start from';
-      return 'they cannot be combined as they are';
+      if (/both system elements/.test(m)) return t('both are complete game systems; a basket holds one');
+      if (/own the same system/.test(m)) return t('they do the same job; pick one');
+      if (/^time:/.test(m)) return t('one runs turn by turn, the other on a running clock');
+      if (/^coords:/.test(m)) return t('they need different views of the world');
+      if (/starter-only/.test(m)) return t('it needs the ready-made game of a system element');
+      if (/--starter/.test(m)) return t('there is no ready-made game to start from');
+      return t('they cannot be combined as they are');
     }
     function names(m) { return bk.ids.filter(function (id) { return m.indexOf(id) >= 0; }).map(function (id) { return EL[id].n; }); }
     function render() {
@@ -367,7 +377,7 @@
       [].slice.call($('bk-tray').querySelectorAll('.sc-bk-item')).forEach(function (x) { x.remove(); });
       bk.ids.forEach(function (id) {
         var it = document.createElement('div'); it.className = 'sc-bk-item'; it.setAttribute('data-fam', EL[id].f);
-        it.innerHTML = '<span class="sc-dot"></span><a href="../dna/' + id + '/">' + EL[id].n.replace(/&/g, '&amp;').replace(/</g, '&lt;') + '</a><button type="button" data-sc-add="' + id + '" aria-label="Remove">×</button>';
+        it.innerHTML = '<span class="sc-dot"></span><a href="../dna/' + id + '/">' + EL[id].n.replace(/&/g, '&amp;').replace(/</g, '&lt;') + '</a><button type="button" data-sc-add="' + id + '" aria-label="' + t('Remove') + '">×</button>';
         $('bk-tray').appendChild(it);
       });
       $('bk-helix').innerHTML = bk.ids.length ? helix(bk.ids.map(function (id) { return EL[id].f; })) : '';
@@ -377,8 +387,8 @@
       if (!bk.ids.length) { chk.textContent = ''; } else {
         var r = GameDNACombine.run(D, { ids: bk.ids, starter: !!(bk.starter && sys), checkOnly: true });
         var errs = r.report.filter(function (x) { return x.level === 'ERROR'; });
-        if (!errs.length) { chk.textContent = bk.ids.length + (bk.ids.length > 1 ? ' elements that fit together' : ' element, ready'); chk.classList.add('ok'); }
-        else { chk.textContent = errs.map(function (x) { var n = names(x.msg); return (n.length ? n.join(' and ') + ': ' : '') + reason(x.msg) + '.'; }).filter(function (v, i, a) { return a.indexOf(v) === i; }).join(' '); chk.classList.add('bad'); }
+        if (!errs.length) { chk.textContent = bk.ids.length > 1 ? t('{n} elements that fit together', { n: bk.ids.length }) : t('1 element, ready'); chk.classList.add('ok'); }
+        else { chk.textContent = errs.map(function (x) { var n = names(x.msg); return (n.length ? (ZH ? n.reduce(function (a, b) { return t('{a} and {b}', { a: a, b: b }); }) + '：' : n.join(' and ') + ': ') : '') + reason(x.msg) + (ZH ? '。' : '.'); }).filter(function (v, i, a) { return a.indexOf(v) === i; }).join(' '); chk.classList.add('bad'); }
       }
       $('bk-gen').disabled = !bk.ids.length;
       if (last && last.key !== key()) { last = null; $('bk-out').hidden = true; $('bk-copy').disabled = $('bk-zip').disabled = true; }
@@ -398,26 +408,26 @@
       var sys = system(), opt = { ids: bk.ids, starter: !!(bk.starter && sys) };
       var pre = GameDNACombine.run(D, Object.assign({ checkOnly: true }, opt));
       var r = GameDNACombine.run(D, Object.assign({ force: !!pre.errors }, opt));
-      if (!r.written) { toast('These elements cannot share one prompt; remove one'); return; }
+      if (!r.written) { toast(t('These elements cannot share one prompt; remove one')); return; }
       var md = properNames(plain(r.md), bk.ids.map(function (id) { return EL[id].n; })), sp = bk.style && ST[bk.style] ? plain(ST[bk.style].prompt.trim()) + '\n\n' : '';
       last = { key: key(), md: sp + md, files: r.files };
       var op = [], all = last.md.split('\n'); for (var i = 0; i < all.length && op.length < 30 && !DEV.test(all[i]); i++) op.push(all[i]);
-      $('bk-pre').textContent = op.join('\n').replace(/\s+$/, '') + '\n\n… ' + (all.length - op.length) + ' more lines in the copy and the zip'; $('bk-meta').textContent = 'COMBO.md · ' + last.md.split('\n').length + ' lines' + (pre.errors ? ' · written anyway, see the note above' : '');
+      $('bk-pre').textContent = op.join('\n').replace(/\s+$/, '') + '\n\n' + t('… {n} more lines in the copy and the zip', { n: all.length - op.length }); $('bk-meta').textContent = t('COMBO.md · {n} lines', { n: last.md.split('\n').length }) + (pre.errors ? t(' · written anyway, see the note above') : '');
       $('bk-out').hidden = false; $('bk-copy').disabled = $('bk-zip').disabled = false;
       $('bk-out').scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'nearest' });
     }
     function zip() {
       if (!last || !window.GameDNAZip) return;
       var files = last.files.slice(); if (bk.style && ST[bk.style]) files.push({ name: 'skins/skin-api.js', path: 'skins/skin-api.js' }, { name: 'skins/' + ST[bk.style].file.split('/').pop(), path: ST[bk.style].file });
-      Promise.all(files.map(function (f) { return fetch('../../../' + f.path).then(function (r) { if (!r.ok) throw new Error(f.name); return r.arrayBuffer(); }).then(function (b) { return { name: f.name, data: new Uint8Array(b) }; }); }))
+      Promise.all(files.map(function (f) { return fetch((ZH ? '../../../../' : '../../../') + f.path).then(function (r) { if (!r.ok) throw new Error(f.name); return r.arrayBuffer(); }).then(function (b) { return { name: f.name, data: new Uint8Array(b) }; }); }))
         .then(function (got) {
           var blob = GameDNAZip.make([{ name: 'COMBO.md', data: last.md }].concat(got)), a = document.createElement('a');
           a.href = URL.createObjectURL(blob); a.download = 'game-dna-' + bk.ids.length + '-elements.zip'; document.body.appendChild(a); a.click(); track('download-zip', bk.ids.join(','));
-          setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 1000); toast('Zip with ' + (got.length + 1) + ' files');
-        }).catch(function () { toast('Zip failed: open the site from a web server'); });
+          setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 1000); toast(t('Zip with {n} files', { n: got.length + 1 }));
+        }).catch(function () { toast(t('Zip failed: open the site from a web server')); });
     }
     $('bk-gen').addEventListener('click', generate);
-    $('bk-copy').addEventListener('click', function () { if (last) { track('copy-basket-prompt', bk.ids.join(',')); copy(Promise.resolve(last.md), 'Prompt', $('bk-copy')); } });
+    $('bk-copy').addEventListener('click', function () { if (last) { track('copy-basket-prompt', bk.ids.join(',')); copy(Promise.resolve(last.md), t('Prompt'), $('bk-copy')); } });
     $('bk-zip').addEventListener('click', zip);
     $('bk-clear').addEventListener('click', function () { bk.ids = []; bk.starter = false; bkSave(); });
     $('bk-starter').addEventListener('change', function () { bk.starter = this.checked; bkSave(); });
