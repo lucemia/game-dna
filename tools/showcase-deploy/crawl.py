@@ -37,7 +37,7 @@ BASE = f'http://127.0.0.1:{PORT}'
 
 def showcase_pages():
     d = os.path.join(ROOT, START.strip('/'))
-    pages = [START, START + 'about/', START + 'styles/', START + 'basket/', START + 'start/', START + 'tests/']
+    pages = [START, START + 'elements/', START + 'about/', START + 'styles/', START + 'basket/', START + 'start/', START + 'tests/']
     blog = os.path.join(d, 'blog')
     if os.path.isdir(blog):
         pages += [f'{START}blog/{b}/' for b in sorted(os.listdir(blog)) if os.path.exists(os.path.join(blog, b, 'index.html'))]

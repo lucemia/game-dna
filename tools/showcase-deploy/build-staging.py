@@ -145,6 +145,18 @@ add('skins/skin-api.js', 'basket-zip-style')
 for m in re.finditer(r'"file":"(skins/[^"]+)"', styles_src):
     add(m.group(1), 'basket-zip-style')
 
+# the lantern-road home page loads these from script, by a path built at run time (stage.js MODS + DATA.mods), so neither
+# the crawl list nor the static scan sees them: name them here and stop when one is missing (the 2026-11-27 lesson)
+for mod in ('webgl-post', 'dynamic-lights', 'bloom-glow', 'parallax-layers', 'camera-director', 'weather-particles', 'modern-particles', 'sprite-stacking'):
+    r = f'elements/{mod}/module/{mod}.js'
+    if not os.path.isfile(os.path.join(REPO, r)):
+        sys.exit(f'home page: {r} is missing')
+    add(r, 'home-stage')
+q2 = os.path.join(REPO, 'site/preview/assets/q2')
+for need_f in ('q2.css', 'q2.js', 'stage.js', 'stills/title.webp', 'art/hero.png', 'art/ground.png', 'fonts/fraunces.woff2'):
+    if not os.path.isfile(os.path.join(q2, need_f)):
+        sys.exit(f'home page: site/preview/assets/q2/{need_f} is missing (run node tools/build-site.mjs --preview)')
+
 # licence text for the bundled three.js (the .min.js banner alone is not the full MIT notice)
 add('vendor/three@0.149.0/LICENSE', 'licence')
 
@@ -284,14 +296,14 @@ shutil.copy2(os.path.join(REPO, 'LICENSE'), os.path.join(A.out, 'LICENSE'))
 
 if PUBLIC:
     import html as H
-    home = open(os.path.join(A.out, 'site/preview/index.html'), encoding='utf-8').read()
+    home = open(os.path.join(A.out, 'site/preview/elements/index.html'), encoding='utf-8').read()   # the element list (the home page is the lantern road)
     cards = {}   # id -> (name, AI-art title or None), from the gallery cards
-    for m in re.finditer(r'<a class="sc-card[^"]*" href="\./dna/([^/"]+)/"[^>]*>(.*?)</a>', home, re.S):
+    for m in re.finditer(r'<a class="sc-card[^"]*" href="\.\./dna/([^/"]+)/"[^>]*>(.*?)</a>', home, re.S):
         nm = re.search(r'class="sc-card-name">([^<]*)<', m.group(2))
         gen = re.search(r'class="sc-gen" title="([^"]*)"', m.group(2))
         cards[m.group(1)] = (H.unescape(nm.group(1)) if nm else m.group(1), H.unescape(gen.group(1)) if gen else None)
     dna = sorted(e for e in os.listdir(os.path.join(A.out, 'site/preview/dna')) if os.path.exists(os.path.join(A.out, 'site/preview/dna', e, 'index.html')))
-    rels = [''] + [f'dna/{e}/' for e in dna] + [f'{p}/' for p in ('start', 'basket', 'styles', 'tests', 'about', 'blog/how-game-dna-works')]
+    rels = ['', 'elements/'] + [f'dna/{e}/' for e in dna] + [f'{p}/' for p in ('start', 'basket', 'styles', 'tests', 'about', 'blog/how-game-dna-works')]
     # every page in both languages (site/preview/ and site/preview/zh-tw/), each <url> listing both as xhtml:link
     # alternates plus x-default (= English); a zh page is listed only when it ships
     sm = []

@@ -1,13 +1,73 @@
 {
- "base": "http://127.0.0.1:53920",
+ "base": "http://127.0.0.1:58681",
  "visited": [
   {
+   "url": "/site/preview/",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/elements/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/about/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/about/",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/elements/",
+   "w": 390,
+   "ok": true
+  },
+  {
    "url": "/site/preview/styles/",
    "w": 1280,
    "ok": true
   },
   {
    "url": "/site/preview/styles/",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/basket/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/start/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/start/",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/basket/",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/tests/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/tests/",
    "w": 390,
    "ok": true
   },
@@ -28,6 +88,16 @@
   },
   {
    "url": "/site/preview/dna/active-time-battle/",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/ad-shell/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/ad-shell/",
    "w": 390,
    "ok": true
   },
@@ -62,12 +132,12 @@
    "ok": true
   },
   {
-   "url": "/site/preview/dna/battle-transition/",
+   "url": "/site/preview/dna/art-direction-lock/",
    "w": 390,
    "ok": true
   },
   {
-   "url": "/site/preview/dna/art-direction-lock/",
+   "url": "/site/preview/dna/battle-transition/",
    "w": 390,
    "ok": true
   },
@@ -77,7 +147,17 @@
    "ok": true
   },
   {
+   "url": "/site/preview/dna/beat-pose/",
+   "w": 1280,
+   "ok": true
+  },
+  {
    "url": "/site/preview/dna/beat-judge/",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/beat-pose/",
    "w": 390,
    "ok": true
   },
@@ -148,6 +228,16 @@
   },
   {
    "url": "/site/preview/dna/bullet-patterns/",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/call-response/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/call-response/",
    "w": 390,
    "ok": true
   },
@@ -164,6 +254,11 @@
   {
    "url": "/site/preview/dna/card-art/",
    "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/card-battle/",
+   "w": 1280,
    "ok": true
   },
   {
@@ -173,17 +268,12 @@
   },
   {
    "url": "/site/preview/dna/card-battle/",
-   "w": 1280,
+   "w": 390,
    "ok": true
   },
   {
    "url": "/site/preview/dna/chip-music/",
    "w": 1280,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/dna/card-battle/",
-   "w": 390,
    "ok": true
   },
   {
@@ -287,23 +377,33 @@
    "ok": true
   },
   {
+   "url": "/site/preview/dna/draining-hp-bar/",
+   "w": 1280,
+   "ok": true
+  },
+  {
    "url": "/site/preview/dna/dissolve-defeat/",
    "w": 390,
    "ok": true
   },
   {
-   "url": "/site/preview/dna/draining-hp-bar/",
-   "w": 1280,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/dna/dungeon-floors/",
+   "url": "/site/preview/dna/drop-sort/",
    "w": 1280,
    "ok": true
   },
   {
    "url": "/site/preview/dna/draining-hp-bar/",
    "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/drop-sort/",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/dungeon-floors/",
+   "w": 1280,
    "ok": true
   },
   {
@@ -367,6 +467,11 @@
    "ok": true
   },
   {
+   "url": "/site/preview/dna/grapple-swing/",
+   "w": 1280,
+   "ok": true
+  },
+  {
    "url": "/site/preview/dna/four-move-battle/",
    "w": 390,
    "ok": true
@@ -377,6 +482,11 @@
    "ok": true
   },
   {
+   "url": "/site/preview/dna/grapple-swing/",
+   "w": 390,
+   "ok": true
+  },
+  {
    "url": "/site/preview/dna/grid-range-path/",
    "w": 390,
    "ok": true
@@ -387,23 +497,23 @@
    "ok": true
   },
   {
+   "url": "/site/preview/dna/hit-sparks/",
+   "w": 1280,
+   "ok": true
+  },
+  {
    "url": "/site/preview/dna/hex-territory-war/",
    "w": 390,
    "ok": true
   },
   {
-   "url": "/site/preview/dna/hit-sparks/",
+   "url": "/site/preview/dna/hit-stop-shake/",
    "w": 1280,
    "ok": true
   },
   {
    "url": "/site/preview/dna/hit-sparks/",
    "w": 390,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/dna/hit-stop-shake/",
-   "w": 1280,
    "ok": true
   },
   {
@@ -444,16 +554,16 @@
   {
    "url": "/site/preview/dna/kart-racer-3d/",
    "w": 1280,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/dna/kart-racer-3d/",
-   "w": 390,
    "ok": true
   },
   {
    "url": "/site/preview/dna/keyword-tooltips/",
    "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/kart-racer-3d/",
+   "w": 390,
    "ok": true
   },
   {
@@ -464,16 +574,16 @@
   {
    "url": "/site/preview/dna/level-select-map/",
    "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/level-select-map/",
+   "w": 390,
    "ok": true
   },
   {
    "url": "/site/preview/dna/level-up-growth/",
    "w": 1280,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/dna/level-select-map/",
-   "w": 390,
    "ok": true
   },
   {
@@ -552,23 +662,23 @@
    "ok": true
   },
   {
-   "url": "/site/preview/dna/meta-progression/",
-   "w": 390,
-   "ok": true
-  },
-  {
    "url": "/site/preview/dna/modern-particles/",
    "w": 390,
    "ok": true
   },
   {
-   "url": "/site/preview/dna/motion-inputs/",
-   "w": 1280,
+   "url": "/site/preview/dna/meta-progression/",
+   "w": 390,
    "ok": true
   },
   {
    "url": "/site/preview/dna/motion-inputs/",
    "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/motion-inputs/",
+   "w": 1280,
    "ok": true
   },
   {
@@ -597,17 +707,17 @@
    "ok": true
   },
   {
-   "url": "/site/preview/dna/on-map-skirmish/",
-   "w": 1280,
-   "ok": true
-  },
-  {
    "url": "/site/preview/dna/normal-maps/",
    "w": 1280,
    "ok": true
   },
   {
    "url": "/site/preview/dna/on-map-skirmish/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/on-map-skirmish/",
    "w": 390,
    "ok": true
   },
@@ -623,12 +733,12 @@
   },
   {
    "url": "/site/preview/dna/painted-portraits/",
-   "w": 390,
+   "w": 1280,
    "ok": true
   },
   {
    "url": "/site/preview/dna/painted-portraits/",
-   "w": 1280,
+   "w": 390,
    "ok": true
   },
   {
@@ -667,17 +777,12 @@
    "ok": true
   },
   {
-   "url": "/site/preview/dna/physics-debris/",
-   "w": 1280,
-   "ok": true
-  },
-  {
    "url": "/site/preview/dna/parallax-layers/",
    "w": 390,
    "ok": true
   },
   {
-   "url": "/site/preview/dna/pixel-font/",
+   "url": "/site/preview/dna/physics-debris/",
    "w": 1280,
    "ok": true
   },
@@ -687,6 +792,31 @@
    "ok": true
   },
   {
+   "url": "/site/preview/dna/pick-door/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/pick-door/",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/pin-rescue/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/pixel-font/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/pin-rescue/",
+   "w": 390,
+   "ok": true
+  },
+  {
    "url": "/site/preview/dna/pixel-font/",
    "w": 390,
    "ok": true
@@ -707,7 +837,7 @@
    "ok": true
   },
   {
-   "url": "/site/preview/dna/procedural-sfx/",
+   "url": "/site/preview/dna/power-tower/",
    "w": 1280,
    "ok": true
   },
@@ -718,6 +848,16 @@
   },
   {
    "url": "/site/preview/dna/procedural-sfx/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/power-tower/",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/procedural-sfx/",
    "w": 390,
    "ok": true
   },
@@ -742,6 +882,16 @@
    "ok": true
   },
   {
+   "url": "/site/preview/dna/radial-slowmo/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/radial-slowmo/",
+   "w": 390,
+   "ok": true
+  },
+  {
    "url": "/site/preview/dna/rank-positions/",
    "w": 1280,
    "ok": true
@@ -757,7 +907,27 @@
    "ok": true
   },
   {
+   "url": "/site/preview/dna/rhythm-grade/",
+   "w": 1280,
+   "ok": true
+  },
+  {
    "url": "/site/preview/dna/raycast-dungeon/",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/rhythm-stage/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/rhythm-grade/",
+   "w": 390,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/rhythm-stage/",
    "w": 390,
    "ok": true
   },
@@ -784,16 +954,16 @@
   {
    "url": "/site/preview/dna/save-slots/",
    "w": 1280,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/dna/save-slots/",
-   "w": 390,
    "ok": true
   },
   {
    "url": "/site/preview/dna/screen-distortion/",
    "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/save-slots/",
+   "w": 390,
    "ok": true
   },
   {
@@ -957,17 +1127,12 @@
    "ok": true
   },
   {
-   "url": "/site/preview/dna/tilt-shift/",
-   "w": 1280,
-   "ok": true
-  },
-  {
    "url": "/site/preview/dna/threat-range/",
    "w": 390,
    "ok": true
   },
   {
-   "url": "/site/preview/dna/time-rewind/",
+   "url": "/site/preview/dna/tilt-shift/",
    "w": 1280,
    "ok": true
   },
@@ -978,22 +1143,27 @@
   },
   {
    "url": "/site/preview/dna/time-rewind/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/time-rewind/",
    "w": 390,
    "ok": true
   },
   {
    "url": "/site/preview/dna/timing-bar/",
    "w": 1280,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/dna/timing-bar/",
-   "w": 390,
    "ok": true
   },
   {
    "url": "/site/preview/dna/title-menu/",
    "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/timing-bar/",
+   "w": 390,
    "ok": true
   },
   {
@@ -1077,17 +1247,17 @@
    "ok": true
   },
   {
-   "url": "/site/preview/dna/vertical-shooter/",
-   "w": 1280,
-   "ok": true
-  },
-  {
    "url": "/site/preview/dna/verlet-cloth/",
    "w": 390,
    "ok": true
   },
   {
    "url": "/site/preview/dna/vertical-shooter/",
+   "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/vertical-shooter/",
    "w": 390,
    "ok": true
   },
@@ -1097,23 +1267,23 @@
    "ok": true
   },
   {
-   "url": "/site/preview/dna/vision-cones/",
-   "w": 390,
-   "ok": true
-  },
-  {
    "url": "/site/preview/dna/water-surface/",
    "w": 1280,
    "ok": true
   },
   {
-   "url": "/site/preview/dna/water-surface/",
+   "url": "/site/preview/dna/vision-cones/",
    "w": 390,
    "ok": true
   },
   {
    "url": "/site/preview/dna/weather-particles/",
    "w": 1280,
+   "ok": true
+  },
+  {
+   "url": "/site/preview/dna/water-surface/",
+   "w": 390,
    "ok": true
   },
   {
@@ -1137,16 +1307,16 @@
    "ok": true
   },
   {
-   "url": "/site/preview/dna/window-cursor/",
-   "w": 1280,
-   "ok": true
-  },
-  {
    "url": "/site/preview/dna/wfc-town-3d/",
    "w": 390,
    "ok": true
   },
   {
+   "url": "/site/preview/dna/window-cursor/",
+   "w": 1280,
+   "ok": true
+  },
+  {
    "url": "/site/preview/dna/world-hud/",
    "w": 1280,
    "ok": true
@@ -1158,166 +1328,6 @@
   },
   {
    "url": "/site/preview/dna/world-hud/",
-   "w": 390,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/dna/beat-pose/",
-   "w": 1280,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/dna/beat-pose/",
-   "w": 390,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/dna/call-response/",
-   "w": 1280,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/dna/call-response/",
-   "w": 390,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/dna/radial-slowmo/",
-   "w": 1280,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/dna/radial-slowmo/",
-   "w": 390,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/dna/rhythm-grade/",
-   "w": 1280,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/dna/rhythm-grade/",
-   "w": 390,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/dna/rhythm-stage/",
-   "w": 1280,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/dna/rhythm-stage/",
-   "w": 390,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/dna/ad-shell/",
-   "w": 1280,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/dna/ad-shell/",
-   "w": 390,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/dna/drop-sort/",
-   "w": 1280,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/dna/drop-sort/",
-   "w": 390,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/dna/pick-door/",
-   "w": 1280,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/dna/pick-door/",
-   "w": 390,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/",
-   "w": 1280,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/",
-   "w": 390,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/about/",
-   "w": 1280,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/about/",
-   "w": 390,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/basket/",
-   "w": 1280,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/basket/",
-   "w": 390,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/start/",
-   "w": 1280,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/start/",
-   "w": 390,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/tests/",
-   "w": 1280,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/tests/",
-   "w": 390,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/dna/grapple-swing/",
-   "w": 1280,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/dna/grapple-swing/",
-   "w": 390,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/dna/pin-rescue/",
-   "w": 1280,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/dna/pin-rescue/",
-   "w": 390,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/dna/power-tower/",
-   "w": 1280,
-   "ok": true
-  },
-  {
-   "url": "/site/preview/dna/power-tower/",
    "w": 390,
    "ok": true
   }
@@ -1581,6 +1591,9 @@
   "/elements/bloom-glow/demo/index.html": [
    "200"
   ],
+  "/elements/bloom-glow/module/bloom-glow.js": [
+   "200"
+  ],
   "/elements/boss-telegraphs/demo/index.html": [
    "200"
   ],
@@ -1743,6 +1756,9 @@
   "/elements/dynamic-lights/demo/index.html": [
    "200"
   ],
+  "/elements/dynamic-lights/module/dynamic-lights.js": [
+   "200"
+  ],
   "/elements/expedition-crawl/demo/index.html": [
    "200"
   ],
@@ -1870,6 +1886,9 @@
    "200"
   ],
   "/elements/modern-particles/demo/index.html": [
+   "200"
+  ],
+  "/elements/modern-particles/module/modern-particles.js": [
    "200"
   ],
   "/elements/motion-inputs/demo/arena.js": [
@@ -2517,7 +2536,13 @@
   "/elements/weather-particles/demo/index.html": [
    "200"
   ],
+  "/elements/weather-particles/module/weather-particles.js": [
+   "200"
+  ],
   "/elements/webgl-post/demo/index.html": [
+   "200"
+  ],
+  "/elements/webgl-post/module/webgl-post.js": [
    "200"
   ],
   "/elements/wfc-town-3d/demo/index.html": [
@@ -3090,6 +3115,9 @@
   "/site/assets/frames/world-hud-poster.webp": [
    "200"
   ],
+  "/site/assets/hero/card-battle-poster.webp": [
+   "200"
+  ],
   "/site/assets/hero/card-battle.webp": [
    "200"
   ],
@@ -3097,6 +3125,12 @@
    "200"
   ],
   "/site/assets/hero/damage-pop.webp": [
+   "200"
+  ],
+  "/site/assets/hero/grapple-swing-poster.webp": [
+   "200"
+  ],
+  "/site/assets/hero/grapple-swing.webp": [
    "200"
   ],
   "/site/assets/hero/kart-racer-3d-poster.webp": [
@@ -4695,6 +4729,15 @@
   "/site/preview/": [
    "200"
   ],
+  "/site/preview//assets/fonts.css": [
+   "200"
+  ],
+  "/site/preview//assets/fonts/inter-latin.woff2": [
+   "200"
+  ],
+  "/site/preview//assets/fonts/jetbrains-mono-latin.woff2": [
+   "200"
+  ],
   "/site/preview/about/": [
    "200"
   ],
@@ -4705,6 +4748,144 @@
    "200"
   ],
   "/site/preview/assets/fonts/jetbrains-mono-latin.woff2": [
+   "200"
+  ],
+  "/site/preview/assets/q2/art/atelier.png": [
+   "200"
+  ],
+  "/site/preview/assets/q2/art/beacon.png": [
+   "200"
+  ],
+  "/site/preview/assets/q2/art/bells.png": [
+   "200"
+  ],
+  "/site/preview/assets/q2/art/board.png": [
+   "200"
+  ],
+  "/site/preview/assets/q2/art/booth.png": [
+   "200"
+  ],
+  "/site/preview/assets/q2/art/cart.png": [
+   "200"
+  ],
+  "/site/preview/assets/q2/art/chapel-glass.png": [
+   "200"
+  ],
+  "/site/preview/assets/q2/art/chapel.png": [
+   "200"
+  ],
+  "/site/preview/assets/q2/art/chimes.png": [
+   "200"
+  ],
+  "/site/preview/assets/q2/art/column.png": [
+   "200"
+  ],
+  "/site/preview/assets/q2/art/drill.png": [
+   "200"
+  ],
+  "/site/preview/assets/q2/art/fence.png": [
+   "200"
+  ],
+  "/site/preview/assets/q2/art/forge.png": [
+   "200"
+  ],
+  "/site/preview/assets/q2/art/gate.png": [
+   "200"
+  ],
+  "/site/preview/assets/q2/art/grind.png": [
+   "200"
+  ],
+  "/site/preview/assets/q2/art/ground.png": [
+   "200"
+  ],
+  "/site/preview/assets/q2/art/hero.png": [
+   "200"
+  ],
+  "/site/preview/assets/q2/art/inn.png": [
+   "200"
+  ],
+  "/site/preview/assets/q2/art/milestone.png": [
+   "200"
+  ],
+  "/site/preview/assets/q2/art/pillar.png": [
+   "200"
+  ],
+  "/site/preview/assets/q2/art/pines.png": [
+   "200"
+  ],
+  "/site/preview/assets/q2/art/pinwheel.png": [
+   "200"
+  ],
+  "/site/preview/assets/q2/art/post.png": [
+   "200"
+  ],
+  "/site/preview/assets/q2/art/ridge.png": [
+   "200"
+  ],
+  "/site/preview/assets/q2/art/scribe.png": [
+   "200"
+  ],
+  "/site/preview/assets/q2/art/shrine.png": [
+   "200"
+  ],
+  "/site/preview/assets/q2/art/signpost.png": [
+   "200"
+  ],
+  "/site/preview/assets/q2/art/sledge.png": [
+   "200"
+  ],
+  "/site/preview/assets/q2/art/stall.png": [
+   "200"
+  ],
+  "/site/preview/assets/q2/art/stump.png": [
+   "200"
+  ],
+  "/site/preview/assets/q2/art/sundial.png": [
+   "200"
+  ],
+  "/site/preview/assets/q2/art/target.png": [
+   "200"
+  ],
+  "/site/preview/assets/q2/art/tower.png": [
+   "200"
+  ],
+  "/site/preview/assets/q2/art/tripod.png": [
+   "200"
+  ],
+  "/site/preview/assets/q2/art/wagon.png": [
+   "200"
+  ],
+  "/site/preview/assets/q2/art/wall.png": [
+   "200"
+  ],
+  "/site/preview/assets/q2/art/watch.png": [
+   "200"
+  ],
+  "/site/preview/assets/q2/art/well.png": [
+   "200"
+  ],
+  "/site/preview/assets/q2/art/yard.png": [
+   "200"
+  ],
+  "/site/preview/assets/q2/fonts/fraunces-italic.woff2": [
+   "200"
+  ],
+  "/site/preview/assets/q2/fonts/fraunces.woff2": [
+   "200"
+  ],
+  "/site/preview/assets/q2/fonts/noto-serif-tc.woff2": [
+   "200"
+  ],
+  "/site/preview/assets/q2/q2.css": [
+   "200"
+  ],
+  "/site/preview/assets/q2/q2.js": [
+   "200"
+  ],
+  "/site/preview/assets/q2/stage.js": [
+   "200"
+  ],
+  "/site/preview/assets/q2/stills/title.webp": [
    "200"
   ],
   "/site/preview/assets/showcase.css": [
@@ -5094,6 +5275,9 @@
   "/site/preview/dna/world-hud/": [
    "200"
   ],
+  "/site/preview/elements/": [
+   "200"
+  ],
   "/site/preview/media/promo-poster.jpg": [
    "200"
   ],
@@ -5136,6 +5320,62 @@
  },
  "visible": [
   {
+   "page": "/site/preview/elements/",
+   "w": 1280,
+   "frame": "/site/preview/elements/",
+   "hit": "Codex",
+   "ctx": "glish, written for a game your agent has never seen. Paste it into Claude Code, Codex, Cursor or any coding agent.  JS damage-pop.js 56 KB \u00b7 one file \u00b7 no dependenci"
+  },
+  {
+   "page": "/site/preview/elements/",
+   "w": 390,
+   "frame": "/site/preview/elements/",
+   "hit": "Codex",
+   "ctx": "glish, written for a game your agent has never seen. Paste it into Claude Code, Codex, Cursor or any coding agent.  JS damage-pop.js 56 KB \u00b7 one file \u00b7 no dependenci"
+  },
+  {
+   "page": "/site/preview/basket/",
+   "w": 1280,
+   "frame": "/site/preview/basket/",
+   "hit": "judge",
+   "ctx": "ming-bar minigame Add-on Procedural sound effects Add-on Chip music Add-on Beat judge Add-on Adaptive music Add-on One-button rhythm stage Starter game Call-and-resp"
+  },
+  {
+   "page": "/site/preview/start/",
+   "w": 1280,
+   "frame": "/site/preview/start/",
+   "hit": "Codex",
+   "ctx": " need a browser game (one HTML file is enough) and a coding agent: Claude Code, Codex, Cursor or similar.  1 Pick an element  Play a few demos and choose one that fi"
+  },
+  {
+   "page": "/site/preview/start/",
+   "w": 390,
+   "frame": "/site/preview/start/",
+   "hit": "Codex",
+   "ctx": " need a browser game (one HTML file is enough) and a coding agent: Claude Code, Codex, Cursor or similar.  1 Pick an element  Play a few demos and choose one that fi"
+  },
+  {
+   "page": "/site/preview/basket/",
+   "w": 390,
+   "frame": "/site/preview/basket/",
+   "hit": "judge",
+   "ctx": "ming-bar minigame Add-on Procedural sound effects Add-on Chip music Add-on Beat judge Add-on Adaptive music Add-on One-button rhythm stage Starter game Call-and-resp"
+  },
+  {
+   "page": "/site/preview/tests/",
+   "w": 1280,
+   "frame": "/site/preview/tests/",
+   "hit": "judge",
+   "ctx": " effects\t7.8 1 round\t6/6\t 2 rounds  Chip music\t7.6 4 rounds\t6/9\t 2 rounds  Beat judge\t7.7 2 rounds\t6/6\t 1 round  Adaptive music\t7.8 2 rounds\t6/9\t 2 rounds  One-butto"
+  },
+  {
+   "page": "/site/preview/tests/",
+   "w": 390,
+   "frame": "/site/preview/tests/",
+   "hit": "judge",
+   "ctx": " effects\t7.8 1 round\t6/6\t 2 rounds  Chip music\t7.6 4 rounds\t6/9\t 2 rounds  Beat judge\t7.7 2 rounds\t6/6\t 1 round  Adaptive music\t7.8 2 rounds\t6/9\t 2 rounds  One-butto"
+  },
+  {
    "page": "/site/preview/blog/how-game-dna-works/",
    "w": 1280,
    "frame": "/site/preview/blog/how-game-dna-works/",
@@ -5252,14 +5492,14 @@
    "w": 1280,
    "frame": "/site/preview/dna/beat-judge/",
    "hit": "judge",
-   "ctx": " works Start Basket \u2605 Star on GitHub Play a demo Game DNA / Audio & rhythm Beat judge  A beat judge that rates every press Perfect, Good or Miss, with a calibration "
+   "ctx": "tart Basket EN / \u7e41\u4e2d \u2605 Star on GitHub Play a demo Game DNA / Audio & rhythm Beat judge  A beat judge that rates every press Perfect, Good or Miss, with a calibration "
   },
   {
    "page": "/site/preview/dna/beat-judge/",
    "w": 1280,
    "frame": "/site/preview/dna/beat-judge/",
    "hit": "judge",
-   "ctx": "asket \u2605 Star on GitHub Play a demo Game DNA / Audio & rhythm Beat judge  A beat judge that rates every press Perfect, Good or Miss, with a calibration for audio lag."
+   "ctx": " / \u7e41\u4e2d \u2605 Star on GitHub Play a demo Game DNA / Audio & rhythm Beat judge  A beat judge that rates every press Perfect, Good or Miss, with a calibration for audio lag."
   },
   {
    "page": "/site/preview/dna/beat-judge/",
@@ -5276,18 +5516,25 @@
    "ctx": "t. It is written for a game your agent has never seen. Give it the module (beat-judge.js) and its README. Play your game. The prompt ends with checks your agent can "
   },
   {
-   "page": "/site/preview/dna/beat-judge/",
-   "w": 390,
-   "frame": "/site/preview/dna/beat-judge/",
+   "page": "/site/preview/dna/beat-pose/",
+   "w": 1280,
+   "frame": "/elements/beat-pose/demo/index.html",
    "hit": "judge",
-   "ctx": "Skip to content Game DNA Play a demo Game DNA / Audio & rhythm Beat judge  A beat judge that rates every press Perfect, Good or Miss, with a calibration "
+   "ctx": "to start Autoplay: on Stop the music Fumble a beat (X) BEAT SOURCE Band music + judge Own tempo clock Tempo (own clock) 116 bpm GROOVE Amount 1.00 Squash on the beat"
   },
   {
    "page": "/site/preview/dna/beat-judge/",
    "w": 390,
    "frame": "/site/preview/dna/beat-judge/",
    "hit": "judge",
-   "ctx": "ip to content Game DNA Play a demo Game DNA / Audio & rhythm Beat judge  A beat judge that rates every press Perfect, Good or Miss, with a calibration for audio lag."
+   "ctx": "Skip to content Game DNA EN / \u7e41\u4e2d Play a demo Game DNA / Audio & rhythm Beat judge  A beat judge that rates every press Perfect, Good or Miss, with a calibration "
+  },
+  {
+   "page": "/site/preview/dna/beat-judge/",
+   "w": 390,
+   "frame": "/site/preview/dna/beat-judge/",
+   "hit": "judge",
+   "ctx": "ntent Game DNA EN / \u7e41\u4e2d Play a demo Game DNA / Audio & rhythm Beat judge  A beat judge that rates every press Perfect, Good or Miss, with a calibration for audio lag."
   },
   {
    "page": "/site/preview/dna/beat-judge/",
@@ -5304,6 +5551,13 @@
    "ctx": "t. It is written for a game your agent has never seen. Give it the module (beat-judge.js) and its README. Play your game. The prompt ends with checks your agent can "
   },
   {
+   "page": "/site/preview/dna/beat-pose/",
+   "w": 390,
+   "frame": "/elements/beat-pose/demo/index.html",
+   "hit": "judge",
+   "ctx": "to start Autoplay: on Stop the music Fumble a beat (X) BEAT SOURCE Band music + judge Own tempo clock Tempo (own clock) 116 bpm GROOVE Amount 1.00 Squash on the beat"
+  },
+  {
    "page": "/site/preview/dna/normal-maps/",
    "w": 390,
    "frame": "/elements/normal-maps/demo/index.html",
@@ -5316,20 +5570,6 @@
    "frame": "/elements/normal-maps/demo/index.html",
    "hit": "Codex",
    "ctx": "ame post with its lantern out, so a game can show an inactive lamp) is a single Codex edit of the lamppost. Regenerating means: make your own sprite with the style l"
-  },
-  {
-   "page": "/site/preview/dna/beat-pose/",
-   "w": 1280,
-   "frame": "/elements/beat-pose/demo/index.html",
-   "hit": "judge",
-   "ctx": "to start Autoplay: on Stop the music Fumble a beat (X) BEAT SOURCE Band music + judge Own tempo clock Tempo (own clock) 116 bpm GROOVE Amount 1.00 Squash on the beat"
-  },
-  {
-   "page": "/site/preview/dna/beat-pose/",
-   "w": 390,
-   "frame": "/elements/beat-pose/demo/index.html",
-   "hit": "judge",
-   "ctx": "to start Autoplay: on Stop the music Fumble a beat (X) BEAT SOURCE Band music + judge Own tempo clock Tempo (own clock) 116 bpm GROOVE Amount 1.00 Squash on the beat"
   },
   {
    "page": "/site/preview/dna/rhythm-grade/",
@@ -5372,66 +5612,23 @@
    "frame": "/site/preview/dna/rhythm-grade/",
    "hit": "judge",
    "ctx": "ions) turn-based or action games that already judge an action on the beat (Beat judge) any level, wave or song that should end on a short, readable verdict  Tested: "
-  },
-  {
-   "page": "/site/preview/",
-   "w": 1280,
-   "frame": "/site/preview/",
-   "hit": "Codex",
-   "ctx": "glish, written for a game your agent has never seen. Paste it into Claude Code, Codex, Cursor or any coding agent.  JS damage-pop.js 56 KB \u00b7 one file \u00b7 no dependenci"
-  },
-  {
-   "page": "/site/preview/",
-   "w": 390,
-   "frame": "/site/preview/",
-   "hit": "Codex",
-   "ctx": "glish, written for a game your agent has never seen. Paste it into Claude Code, Codex, Cursor or any coding agent.  JS damage-pop.js 56 KB \u00b7 one file \u00b7 no dependenci"
-  },
-  {
-   "page": "/site/preview/basket/",
-   "w": 1280,
-   "frame": "/site/preview/basket/",
-   "hit": "judge",
-   "ctx": "ming-bar minigame Add-on Procedural sound effects Add-on Chip music Add-on Beat judge Add-on Adaptive music Add-on One-button rhythm stage Starter game Call-and-resp"
-  },
-  {
-   "page": "/site/preview/basket/",
-   "w": 390,
-   "frame": "/site/preview/basket/",
-   "hit": "judge",
-   "ctx": "ming-bar minigame Add-on Procedural sound effects Add-on Chip music Add-on Beat judge Add-on Adaptive music Add-on One-button rhythm stage Starter game Call-and-resp"
-  },
-  {
-   "page": "/site/preview/start/",
-   "w": 1280,
-   "frame": "/site/preview/start/",
-   "hit": "Codex",
-   "ctx": " need a browser game (one HTML file is enough) and a coding agent: Claude Code, Codex, Cursor or similar.  1 Pick an element  Play a few demos and choose one that fi"
-  },
-  {
-   "page": "/site/preview/start/",
-   "w": 390,
-   "frame": "/site/preview/start/",
-   "hit": "Codex",
-   "ctx": " need a browser game (one HTML file is enough) and a coding agent: Claude Code, Codex, Cursor or similar.  1 Pick an element  Play a few demos and choose one that fi"
-  },
-  {
-   "page": "/site/preview/tests/",
-   "w": 1280,
-   "frame": "/site/preview/tests/",
-   "hit": "judge",
-   "ctx": " effects\t7.8 1 round\t6/6\t 2 rounds  Chip music\t7.6 4 rounds\t6/9\t 2 rounds  Beat judge\t7.7 2 rounds\t6/6\t 1 round  Adaptive music\t7.8 2 rounds\t6/9\t 2 rounds  One-butto"
-  },
-  {
-   "page": "/site/preview/tests/",
-   "w": 390,
-   "frame": "/site/preview/tests/",
-   "hit": "judge",
-   "ctx": " effects\t7.8 1 round\t6/6\t 2 rounds  Chip music\t7.6 4 rounds\t6/9\t 2 rounds  Beat judge\t7.7 2 rounds\t6/6\t 1 round  Adaptive music\t7.8 2 rounds\t6/9\t 2 rounds  One-butto"
   }
  ],
  "external": [],
- "failed": [],
+ "failed": [
+  {
+   "page": "/site/preview/elements/",
+   "w": 1280,
+   "url": "http://127.0.0.1:58681/site/preview/media/promo.mp4",
+   "err": "net::ERR_ABORTED"
+  },
+  {
+   "page": "/site/preview/elements/",
+   "w": 390,
+   "url": "http://127.0.0.1:58681/site/preview/media/promo.mp4",
+   "err": "net::ERR_ABORTED"
+  }
+ ],
  "console": [],
  "pageerror": []
 }

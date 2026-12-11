@@ -2,8 +2,8 @@
  "note": "zh-TW translation coverage, written by tools/site-preview.mjs; missing strings fall back to English (warning, never an error)",
  "pages": {
   "home": {
-   "needed": 103,
-   "translated": 103,
+   "needed": 105,
+   "translated": 105,
    "missing": []
   },
   "element": {

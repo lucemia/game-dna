@@ -13,6 +13,7 @@
 // Uses only existing images (site/assets/hero, frames, moments) and the element demos; nothing new is generated.
 import fs from 'node:fs';
 import path from 'node:path';
+import { buildLantern } from './quest2-sample.mjs';
 
 // showcase-only category merge: family letter -> the family it is shown under (colour, chips, breadcrumbs)
 const MERGE_SMALL_FAMILIES = true;   // false = show every family as it is (the merge may be dropped once new elements land)
@@ -143,6 +144,7 @@ function aiArtDemos(ROOT, ids) {
   return out;
 }
 
+const HOME_HEAD = {};
 export function buildPreview(X) {
   const { ROOT, SITE, E, BY, COMBOS, FAMILIES, PITCH, HERO_LOOPS, MOMENTS, defaultPrompt, Core, BASKET_DATA, esc, md2html, mdSection, criticLine, lastCritic, hasIssue, MODEL, PERF3D, TIME, COORDS, COORD_LABEL, LAYER, RELEASE_DATE, LOGO, ICON, helixStatic, stripAttrs, firstClause, S } = X;
   const OUT = path.join(SITE, 'preview');
@@ -241,7 +243,7 @@ ${internal ? '' : ANALYTICS_TAG}${head}</head>
 <a class="sc-skip" href="#main">${T('Skip to content')}</a>
 <header class="sc-top"><div class="sc-wrap">
 <a class="sc-brand" href="${P}">${LOGO}<span>Game DNA</span></a>
-<nav class="sc-nav" aria-label="${T('Main')}">${internal ? `<a href="${P}internal/">Build records</a><a href="${P}">Showcase</a>` : `<a href="${P}#gallery">${T('Elements')}</a><a href="${P}styles/">${T('Styles')}</a><a href="${P}#how">${T('How it works')}</a><a href="${P}start/">${T('Start')}</a><a class="sc-bk-link" href="${P}basket/">${T('Basket')}<b data-bk-count hidden></b></a>`}</nav>
+<nav class="sc-nav" aria-label="${T('Main')}">${internal ? `<a href="${P}internal/">Build records</a><a href="${P}">Showcase</a>` : `<a href="${P}elements/#gallery">${T('Elements')}</a><a href="${P}styles/">${T('Styles')}</a><a href="${P}elements/#how">${T('How it works')}</a><a href="${P}start/">${T('Start')}</a><a class="sc-bk-link" href="${P}basket/">${T('Basket')}<b data-bk-count hidden></b></a>`}</nav>
 ${sw}${internal ? '' : `<a class="sc-gh-link" href="${REPO_URL}" rel="noopener" aria-label="${T('Star Game DNA on GitHub')}">${GH_MARK}<span>${T('★ Star on GitHub')}</span></a>`}
 ${internal ? '' : `<a class="sc-btn sc-btn-hot sm sc-top-cta" href="${P}dna/${CHOSEN}/">${ICON.play}<span>${T('Play a demo')}</span></a>`}
 </div></header>
@@ -251,7 +253,7 @@ ${body}
 <footer class="sc-foot"><div class="sc-wrap">
 <div class="sc-foot-brand">${LOGO}<span>Game DNA</span></div>
 <p>${T('Playable game elements for games you make with an AI coding agent. Original art only; not affiliated with any game company.')}</p>
-<nav class="sc-foot-links" aria-label="${T('More')}"><a href="${P}#gallery">${T('All elements')}</a><a href="${P}basket/">${T('Basket')}</a><a href="${P}styles/">${T('Art styles')}</a><a href="${P}start/">${T('Start in 5 minutes')}</a><a href="${P}tests/">${T('How we test')}</a><a href="${P}blog/how-game-dna-works/">${T('How Game DNA works (blog)')}</a><a href="${P}about/">${T('About &amp; credits')}</a></nav>
+<nav class="sc-foot-links" aria-label="${T('More')}"><a href="${P}elements/#gallery">${T('All elements')}</a><a href="${P}basket/">${T('Basket')}</a><a href="${P}styles/">${T('Art styles')}</a><a href="${P}start/">${T('Start in 5 minutes')}</a><a href="${P}tests/">${T('How we test')}</a><a href="${P}blog/how-game-dna-works/">${T('How Game DNA works (blog)')}</a><a href="${P}about/">${T('About &amp; credits')}</a></nav>
 <nav class="sc-foot-links sc-foot-gh" aria-label="GitHub"><a href="${REPO_URL}" rel="noopener">${GH_MARK}GitHub</a><a href="${ISSUE_REQUEST}" rel="noopener">${T('Request an element')}</a><a href="${ISSUE_BROKE}" rel="noopener">${T('Report a problem')}</a></nav>
 </div></footer>
 ${scripts.map(x => `<script src="${x.replace('@', AP)}"></script>`).join('\n')}${scripts.length ? '\n' : ''}${zhJs}<script src="${AP}assets/showcase.js"></script>
@@ -349,7 +351,7 @@ ${inner}
   // home
   {
     PT = 'home';
-    const P = './';
+    const P = '../';   // the element list lives at elements/ since G182; the home page is the lantern road (buildLantern below)
     const chosen = BY[CHOSEN];
     const hero = HERO_IDS.filter(id => BY[id] && HERO_LOOPS[id]).map(id => { const e = BY[id]; return { id, name: e.name, line: pitch(e), fam: e.sfam, n: HERO_LOOPS[id].n, step: HERO_LOOPS[id].step, href: elHref(id, P), play: true }; });
     const h0 = hero[0];
@@ -390,7 +392,7 @@ pops.spawn(<span class="s">'imp'</span>, <span class="n">47</span>, <span class=
 <div class="sc-kit-out">
 <div class="sc-term sc-kit-prompt"><div class="sc-term-bar"><i></i><i></i><i></i><span>COMBO.md · ${lines(k.md)} lines</span></div><pre>${esc(excerpt)}</pre></div>
 <div class="sc-kit-side"><p class="sc-big">${T('{n} elements → <b>1 prompt</b>', { n: els.length })}</p><p class="sc-muted">${k.starter ? T('The basket checks that they fit together, orders them, and writes one prompt plus a zip of the module files, starting from a ready-made game.') : T('The basket checks that they fit together, orders them, and writes one prompt plus a zip of the module files.')}</p>
-<div class="sc-btns"><a class="sc-btn sc-btn-hot" href="${P}basket/#${basketHash(k.ids, k.starter)}">${ICON.plus}${T('Open in the basket')}</a><button type="button" class="sc-btn" data-copy-url="${SH(P, `combos/${k.slug}.md`)}" data-label="${T('Combined prompt')}">${ICON.copy}${T('Copy the prompt')}</button></div></div>
+<div class="sc-btns"><a class="sc-btn sc-btn-hot" href="${P}basket/#${basketHash(k.ids, k.starter)}">${ICON.plus}${T('Open in the basket')}</a><button type="button" class="sc-btn" data-copy-url="${L.zh ? A(P) : P}combos/${k.slug}.md" data-label="${T('Combined prompt')}">${ICON.copy}${T('Copy the prompt')}</button></div></div>
 </div>
 </div>`;
     }).join('');
@@ -454,7 +456,14 @@ ${kitPanels}
       { '@type': 'ItemList', '@id': CB + '#elements', name: T('Game DNA elements'), numberOfItems: E.length,
         itemListElement: E.map((e, i) => ({ '@type': 'ListItem', position: i + 1, url: CB + `dna/${e.id}/`, name: e.name })), ...lang }
     ];
-    write(L.pre + 'index.html', shell({ rel: '', title: T(HOME_TITLE), desc: hd, body, jsonld: homeLd }));
+    const listLd = [{ '@type': 'CollectionPage', '@id': CB + 'elements/#page', name: T('All elements · Game DNA'), url: CB + 'elements/', isPartOf: { '@id': CANON_BASE + '#website' }, ...lang }, homeLd[2]];
+    write(L.pre + 'elements/index.html', shell({ rel: 'elements/', title: T('All elements · Game DNA'), desc: T('Every Game DNA element in one list: filter by family, play the demos, copy the prompts.'), body, jsonld: listLd }));
+    // the home page: the lantern road. Its <head> carries what every showcase page has (canonical, alternates, share
+    // card, JSON-LD, analytics): taken from the shell so the two stay the same.
+    const seo = shell({ rel: '', title: T(HOME_TITLE), desc: hd, body: '', jsonld: homeLd.slice(0, 2) });
+    HOME_HEAD[L.zh ? 'zh' : 'en'] = { title: T(HOME_TITLE), desc: hd,
+      head: seo.slice(seo.indexOf('<link rel="canonical"'), seo.indexOf('</head>')).split('\n').filter(l => l && !/rel="stylesheet"/.test(l)).join('\n') + '\n' };
+    if (L.zh) buildLantern({ out: OUT, assets: path.join(OUT, 'assets', 'q2'), title: { en: HOME_HEAD.en.title, zh: HOME_HEAD.zh.title }, desc: { en: HOME_HEAD.en.desc, zh: HOME_HEAD.zh.desc }, head: { en: HOME_HEAD.en.head, zh: HOME_HEAD.zh.head } });
   }
 
   // =====================================================================================================================
@@ -490,7 +499,7 @@ ${kitPanels}
     const body = `<section class="sc-el-top" data-fam="${e.sfam}" style="--glow:var(--fam-${e.sfam})">
 <div class="sc-aurora" aria-hidden="true"></div>
 <div class="sc-wrap">
-<nav class="sc-crumbs" aria-label="${T('Breadcrumb')}"><a href="${P}">Game DNA</a><span>/</span><a href="${P}#gallery">${esc(T(SFAM_NAME[e.sfam]))}</a>${aiArt(e) ? `<span class="sc-el-tag" title="${T('Some pictures in this demo were made with an AI image generator (see below the demo)')}">${T('✦ AI art')}</span>` : ''}</nav>
+<nav class="sc-crumbs" aria-label="${T('Breadcrumb')}"><a href="${P}">Game DNA</a><span>/</span><a href="${P}elements/#gallery">${esc(T(SFAM_NAME[e.sfam]))}</a>${aiArt(e) ? `<span class="sc-el-tag" title="${T('Some pictures in this demo were made with an AI image generator (see below the demo)')}">${T('✦ AI art')}</span>` : ''}</nav>
 <div class="sc-el-head">
 <div><h1>${esc(e.name)}</h1>${zsub ? `<p class="sc-el-sub">${esc(zsub)}</p>` : ''}<p class="sc-lede">${L.zh ? (zone ? esc(zone) : `<span lang="en">${esc(pitchEn(e))}</span> ${TBD}`) : esc(pitch(e))} ${e.kind === 'system' ? T('A complete starter game you can extend.') : T('An add-on for any game.')}</p>${altsOf(e).map(a => `<p class="sc-el-alt">${T('Alternative:')} <a href="${elHref(a, P)}">${esc(BY[a].name)}</a> <span>${T('(the same job done another way; pick one)')}</span></p>`).join('')}</div>
 <div class="sc-btns"><button type="button" class="sc-btn sc-btn-hot" data-copy-url="${pm}" data-label="${T('Prompt')}">${ICON.copy}${T('Copy prompt')}</button><button type="button" class="sc-btn" data-sc-add="${id}"${e.requires.length ? ` data-req="${e.requires.join(',')}"` : ''}>${ICON.plus}<span class="lab">${T('Add to basket')}</span></button></div>
@@ -622,7 +631,7 @@ ${L.zh ? '<p class="sc-muted sc-prompt-lang">prompt 以英文寫給 agent，直�
 <article id="privacy"><h2>${T('Privacy')}</h2><p>${T('No cookies, no sign-up, no ads. To learn which elements are useful, the site counts page views (Cloudflare Web Analytics and GoatCounter, both cookieless) and three actions: copying a prompt, downloading a zip or module, and adding an element to the basket. Each action is sent as its name and the element or kit id only; nothing about you is stored. The basket lives in your own browser.')}</p></article>
 <article><h2>${T('Not affiliated')}</h2><p>${T('Game DNA is not affiliated with, endorsed by or connected to any game company. Element names are plain descriptions of common game mechanics.')}</p></article>
 </div>
-<div class="sc-cta rv"><div><h3>${T('Try one')}</h3><p class="sc-muted">${T('Every element has a demo you can play right now.')}</p></div><a class="sc-btn sc-btn-hot lg" href="${P}#gallery">${ICON.play}${T('Browse the elements')}</a></div>
+<div class="sc-cta rv"><div><h3>${T('Try one')}</h3><p class="sc-muted">${T('Every element has a demo you can play right now.')}</p></div><a class="sc-btn sc-btn-hot lg" href="${P}elements/#gallery">${ICON.play}${T('Browse the elements')}</a></div>
 </div></section>`;
     write(L.pre + 'about/index.html', shell({ rel: 'about/', title: T('About · Game DNA'), desc: T('What Game DNA is, credits and licences.'), body }));
   }
@@ -674,7 +683,7 @@ ${L.zh ? '<p class="sc-muted sc-prompt-lang">prompt 以英文寫給 agent，直�
 </div>
 <h2 style="margin-top:40px">${T('Good first picks')}</h2>
 <div class="sc-grid sc-grid-sm">${picks}</div>
-<p class="sc-sub"><a href="${P}#gallery">${T('All elements')}</a> · <a href="${P}tests/">${T('How we test them')}</a></p>
+<p class="sc-sub"><a href="${P}elements/#gallery">${T('All elements')}</a> · <a href="${P}tests/">${T('How we test them')}</a></p>
 </div></section>`;
     write(L.pre + 'start/index.html', shell({ rel: 'start/', title: T('Start in 5 minutes · Game DNA'), desc: T('Pick a Game DNA element, copy its prompt, paste it to your coding agent with your game, then check the result.'), body }));
   }
@@ -692,7 +701,7 @@ ${L.zh ? '<p class="sc-muted sc-prompt-lang">prompt 以英文寫給 agent，直�
     const missing = [...src.matchAll(/\]\((\.\.\/\.\.\/[^)]*)\)/g)].map(m => m[1].slice(P.length)).filter(u => !/^(tests|start|basket|styles|about)\/$/.test(u) && !(u.startsWith('dna/') && BY[u.split('/')[1]]));
     if (missing.length) throw new Error('blog post links to missing showcase pages: ' + missing.join(', '));
     const body = `<article class="sc-sec sc-tight sc-post"><div class="sc-wrap">
-<p class="sc-eyebrow"><a href="${P}#how">${T('How it works')}</a> · ${T('Method')}</p>
+<p class="sc-eyebrow"><a href="${P}elements/#how">${T('How it works')}</a> · ${T('Method')}</p>
 <h1 class="sc-post-h1">${esc(T(title))}</h1>
 <p class="sc-post-meta">David Chen · <time datetime="${BLOG_PUBLISHED}">${L.zh ? BLOG_PUBLISHED.replace(/^(\d+)-0?(\d+)-0?(\d+)$/, '$1 年 $2 月 $3 日') : new Date(BLOG_PUBLISHED + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })}</time> · ${T('about 6 minutes to read')}</p>${L.zh && !zhPost ? '\n<p class="sc-muted"><span class="sc-tbd">尚未翻譯</span> 這篇文章目前只有英文版。</p>' : ''}
 ${(() => { const h = 'kart-racer-3d', HL = HERO_LOOPS[h]; return `<figure class="sc-post-hero"><a href="${P}dna/${h}/" aria-label="${T('Play the {name} demo', { name: esc(BY[h].name) })}" style="background-image:url('${A(P)}../assets/hero/${h}-poster.webp')">${HL ? `<span class="sc-post-loop" style="background-image:url('${A(P)}../assets/hero/${h}.webp');background-size:${HL.n * 100}% 100%;animation-duration:${HL.n * (HL.step || 120)}ms;animation-timing-function:steps(${HL.n}, jump-none)"></span>` : ''}</a><figcaption>${T('{name}, one of the 100+ elements, running in its demo.', { name: esc(BY[h].name) })} <a href="${P}dna/${h}/">${T('Play it')}</a>${L.zh ? '' : '.'}</figcaption></figure>`; })()}

@@ -57,7 +57,7 @@ for u in locs:
         code = str(ex)
     if code != 200:
         add('sitemap', f'{u} {code}')
-    if '/internal' in path or '/elements/' in path:
+    if '/internal' in path or path.startswith('/elements/'):   # demos and modules at the root; the showcase list page /site/preview/elements/ is a page
         add('sitemap', f'{u} not a showcase page')
 # GEO files: every URL they name ships (same origin as the sitemap)
 origin = locs[0].split('/site/preview/')[0] if locs else ''
