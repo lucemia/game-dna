@@ -79,7 +79,7 @@ const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(
 const unesc = s => String(s).replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&');
 const T = (s, v) => Object.keys(v || {}).reduce((o, k) => o.split('{' + k + '}').join(String(v[k])), s);
 const pad2 = n => String(n).padStart(2, '0');
-const rel = (fromFile, to) => { let r = path.relative(path.dirname(fromFile), to).split(path.sep).join('/'); return r.startsWith('.') ? r : './' + r; };
+const rel = (fromFile, to) => { let r = path.relative(path.dirname(fromFile), to).split(path.sep).join('/'); return r === '' ? '.' : r.startsWith('.') ? r : './' + r; };   /* same folder: '.', so rel() + '/' is './' and not './/' */
 
 function parseSource(lang) {
   const file = path.join(ROOT, LANGS[lang].src), h = fs.readFileSync(file, 'utf8');
