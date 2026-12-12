@@ -638,9 +638,10 @@ MON.brute = {
     var P = Prims(), b = ps.f % 2, hl = ps.hurt ? -3 : 0, lean = ps.atk === 2 ? 3 : ps.atk === 1 ? -1 : 0;
     P.c(20, 46, 6.8, 17, 58, 5.6, 'body', 0, 0); P.e(15, 60, 7, 3, 'body', 2, 3);
     P.c(33, 46, 6.8, 36, 58, 5.6, 'body', 3, 3); P.e(38, 60, 7, 3, 'body', 5, 3);
-    P.c(14 + hl, 26 + b, 5.6, 9 + hl, 41, 4.6, 'body', -4, -4); P.e(9 + hl, 44, 5.2, 4.6, 'body', -3, 4);
+    P.c(15 + hl, 27 + b, 4.4, 11 + hl, 40, 3.6, 'far', -6, -6); P.e(11 + hl, 43, 4.2, 3.8, 'far', -5, 3);
     P.e(27 + hl + lean * 0.5, 31 + b, 15.5, 13.5, 'body', 4, 12, { g: 6 });
     P.e(31 + hl + lean * 0.5, 37 + b, 9, 7.5, 'belly', 10, 5, { g: 6 });
+    P.e(34 + hl + lean * 0.5, 27 + b, 7.5, 5.5, 'body', 11, 5, { g: 6 });
     P.p([[14, 42], [41, 42], [39, 53], [29, 49], [19, 54]], 'cloth', 12, [0, 0.25, 1]);
     P.c(14, 42, 1.8, 41, 42, 1.8, 'leather', 13, 13);
     var hx = 33 + hl + lean, hy = 14 + b + (ps.hurt ? 1 : 0);
@@ -656,14 +657,14 @@ MON.brute = {
     P.c(sx + 1, sy + 1, 5.6, ex, ey, 4.6, 'body', 12, 14);
     P.c(c1[0], c1[1], 2, c2[0], c2[1], 5, 'wood', 17, 17);
     P.e(ex, ey + 2, 5, 4.6, 'body', 18, 4);
-    var M = mats(tint, { wood: { tex: function (x, y) { return h2s(x, y, 9) > 0.86 ? -0.4 : 0; } } });
+    var M = mats(tint, { wood: { tex: function (x, y) { return h2s(x, y, 9) > 0.86 ? -0.4 : 0; } }, far: { r: ramp(tint), bias: -0.3 } });   // far: the arm away from the party, in shade
     return renderVolume(60, 64, P, M, function (g) {
       var x = Math.round(hx), y = Math.round(hy);
       if (ps.hurt) { stamp(g, ['kk.', '..k'], x - 3, y - 1, { k: '#1a1024' }); stamp(g, ['.kk', 'k..'], x + 2, y - 1, { k: '#1a1024' }); }
-      else { stamp(g, ['kkk', 'Rrk'], x - 4, y - 2, { k: '#1a1024', R: '#ff5040', r: '#ffd0a0' }); stamp(g, ['kkk', 'Rrk'], x + 2, y - 2, { k: '#1a1024', R: '#ff5040', r: '#ffd0a0' }); }
+      else { stamp(g, ['kkk', 'krR'], x - 4, y - 2, { k: '#1a1024', R: '#ff5040', r: '#ffd0a0' }); stamp(g, ['kkk', 'krR'], x + 2, y - 2, { k: '#1a1024', R: '#ff5040', r: '#ffd0a0' }); }
       stamp(g, ps.atk === 2 ? ['kkkkkkk', 'kRRRRRk', 'w.kkk.w'] : ['kkkkkk', 'w....w', 'w....w'], x - 2, y + 4, { k: '#2a1024', w: '#fffaf0', R: '#8a1a2a' });
       // scar + nipples-free chest shading strokes
-      line(g, x - 14, y + 16 + b, x - 9, y + 13 + b, [ramp(tint)[1]]);
+      line(g, x - 9, y + 17 + b, x - 4, y + 14 + b, [ramp(tint)[1]]);
       line(g, x - 6, y + 22 + b, x - 1, y + 21 + b, [ramp(tint)[1]]);
     });
   }

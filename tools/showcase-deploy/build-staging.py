@@ -275,7 +275,7 @@ if PUBLIC:
 else:
     W('_headers', '/*\n  X-Robots-Tag: noindex, nofollow\n')
     W('robots.txt', 'User-agent: *\nDisallow: /\n')
-W('_redirects', '/ /site/preview/ 302\n')
+W('_redirects', '/ /site/preview/ 302\n/zh-tw /site/preview/zh-tw/ 302\n/zh-tw/ /site/preview/zh-tw/ 302\n')   # short Traditional Chinese address for posts
 # 404 page: without it Pages serves the root index.html for every unknown path (SPA fallback), so /site/preview/internal/
 # answered 200. A real 404.html (noindex) makes unknown paths 404.
 W('404.html', '<!doctype html><html lang="en"><head><meta charset="utf-8">' + ROBOTS +
